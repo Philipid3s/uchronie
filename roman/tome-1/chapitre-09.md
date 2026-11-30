@@ -15,7 +15,7 @@ Suor Giuseppina la renvoya chez elle le mardi, à trois heures de l'après-midi,
 
 — Tu dors, dit-elle. Tu manges. Tu reviens demain à six heures. Si je te vois avant, je te fais porter à la chapelle avec les autres, et tu n'auras pas volé ta place.
 
-Efisia descendit avec son père. Antonio avait les mains enveloppées de gaze jusqu'aux poignets, deux gros paquets blancs qu'il tenait devant lui, un peu écartés du corps, comme on porte des choses qui ne sont pas à soi. Ils ne parlèrent pas. Ils prirent le chemin de la veille, celui de la charrette, à l'envers : la montée de Sant'Anna, le largo Carlo Felice, la via Sardegna. Efisia reconnut la marche, devant l'église, où elle avait senti le pouls s'arrêter. Elle ne ralentit pas. Son père ne pouvait pas savoir que c'était là, et elle ne le lui dit pas.
+Efisia descendit avec son père. Antonio avait les mains enveloppées de gaze jusqu'aux poignets, deux gros paquets blancs qu'il tenait devant lui, un peu écartés du corps. Ils ne parlèrent pas. Ils prirent le chemin de la veille, celui de la charrette, à l'envers : la montée de Sant'Anna, le largo Carlo Felice, la via Sardegna. Efisia reconnut la marche, devant l'église, où elle avait senti le pouls s'arrêter. Elle ne ralentit pas. Son père ne pouvait pas savoir que c'était là, et elle ne le lui dit pas.
 
 La lumière ne ressemblait à rien. Elle tombait d'un ciel sans soleil, d'un jaune sale, qui ne laissait pas deviner où était l'est, et elle avait la couleur des vieilles photographies de mariage qu'on garde dans les boîtes à biscuits, ce brun doré où les visages ont l'air de morts même quand ils sourient. Il n'y avait plus d'ombre au pied des maisons. Il n'y avait plus d'or au bord des toits. Les rues de Stampace, qui la veille encore se partageaient entre le bleu d'en bas et l'or d'en haut, étaient d'une seule couleur du pavé aux corniches, et Efisia s'aperçut qu'elle marchait la tête basse, comme si quelque chose pesait sur elle d'en haut, alors que rien ne pesait que l'air.
 
@@ -49,7 +49,7 @@ Gigi arriva à la nuit. Ou à ce qui en tenait lieu : la lumière jaune avait fo
 
 Il se tenait sur le seuil. Elle le vit à contre-jour, dans le rectangle à peine plus clair de la porte, avec sa vareuse, son calot, sa chemise noire, et il ne bougeait pas. Il avait vu, en descendant de Sant'Elia par la route des salines, les hauts noircis de la Marina ; en arrivant, la porte ouverte, et la traînée dans l'escalier. Il ne demandait rien. Il attendait qu'on lui dise.
 
-Elle alla vers lui. Elle avait cherché des mots toute la journée, dans les couloirs de l'hôpital, au chevet des autres, en lavant les assiettes, et elle n'en avait trouvé aucun qui convînt. Elle n'en chercha plus. Elle lui prit les deux mains, comme on les prend à un malade qu'on va remuer, et elle lui dit les choses dans l'ordre, sans rien ôter et sans rien ajouter : la terrasse, le matelas, Babbo, la charrette, la montée de Sant'Anna, le lit du vieux Melis, cinq heures du matin. Elle le dit en sarde. Il y avait des choses qu'on ne pouvait pas dire en italien.
+Elle alla vers lui. Elle avait cherché des mots toute la journée, dans les couloirs de l'hôpital, au chevet des autres, en lavant les assiettes, et elle n'en avait trouvé aucun de juste. Elle n'en chercha plus. Elle lui prit les deux mains, comme on les prend à un malade qu'on va remuer, et elle lui dit les choses dans l'ordre, sans rien ôter et sans rien ajouter : la terrasse, le matelas, Babbo, la charrette, la montée de Sant'Anna, le lit du vieux Melis, cinq heures du matin. Elle le dit en sarde. Il y avait des choses qu'on ne pouvait pas dire en italien.
 
 Gigi écouta jusqu'au bout, sans une question. Les mains de son frère, dans les siennes, devinrent froides, puis moites. Quand elle eut fini, il les retira, très doucement, et il entra dans la cuisine, où leur père n'avait pas bougé de sa place.
 
@@ -67,7 +67,7 @@ Quand l'assiette fut vide, il essuya l'huile avec un morceau du pain durci, comm
 
 On les enterra le mercredi, à midi, au cimetière de Bonaria.
 
-Ce n'était midi que pour les horloges. Quand ils sortirent de la ville par la route de la plage, en suivant le chariot qui emportait cinq cercueils, ceux des Deiana et ceux de trois voisins, il faisait aussi sombre qu'aux nuits de pleine lune où l'on va pêcher les seiches au lamparo : on voyait le chemin, les murs, les silhouettes, les mains ; on ne voyait pas les couleurs. Le ciel était une voûte brune, épaisse, sans source, d'où descendait une clarté qui n'éclairait rien en particulier. On marchait dans une espèce de crépuscule arrêté, et les gens portaient des lanternes à midi, et personne ne trouvait cela étrange, parce que tout l'était.
+Ce n'était midi que pour les horloges. Quand ils sortirent de la ville par la route de la plage, en suivant le chariot qui emportait cinq cercueils, ceux des Deiana et ceux de trois voisins, il faisait aussi sombre qu'une nuit de pleine lune sur le golfe : on voyait le chemin, les murs, les silhouettes, les mains ; on ne voyait pas les couleurs. Le ciel était une voûte brune, épaisse, sans source, d'où descendait une clarté qui n'éclairait rien en particulier. On marchait dans une espèce de crépuscule arrêté, et les gens portaient des lanternes à midi, et personne ne trouvait cela étrange, parce que tout l'était.
 
 Les cercueils, c'étaient les dockers qui les avaient faits. Les menuisiers de la ville n'avaient plus de planches depuis le mardi matin, et l'on en était à enterrer les morts dans leurs draps, ou dans des portes. Les camarades d'Antonio étaient allés au port, la nuit, briser les caisses de l'entrepôt des douanes, des caisses de bois blanc qui avaient contenu on ne savait quoi, venu on ne savait d'où, et ils avaient cloué toute la nuit à la lueur des lampes, sur les quais, en se relayant. Sur le petit cercueil, celui de Bonaria, on lisait encore au pochoir, à moitié raboté, un nom de ville et un numéro : *GENOVA — 214*. Efisia ne pouvait pas s'empêcher de le relire.
 
@@ -75,7 +75,7 @@ La petite allait être enterrée à Bonaria. Elle avait reçu ce nom à cause de
 
 Il y avait foule au cimetière, et c'était une foule sans bruit. Les allées, entre les tombes des riches familles, leurs anges de marbre, leurs veuves de bronze qui pleuraient sur des urnes, étaient pleines de gens qui attendaient, debout, avec leurs lanternes et leurs morts. Tout au fond, contre le mur d'enceinte, des hommes creusaient une longue tranchée, à la lueur de quatre lampes à acétylène posées sur les tas de terre. Les pelles montaient et descendaient. On n'entendait qu'elles, et, de loin en loin, la voix d'un prêtre.
 
-Ils étaient trois prêtres pour tout le cimetière. Ils allaient d'un groupe à l'autre, en surplis, une étole violette au cou, et un enfant de chœur tenait pour chacun une lanterne et un seau d'eau bénite. Ils disaient les mêmes prières, très vite, en latin, sur chaque cercueil, sur chaque drap, et repartaient vers le groupe suivant. Le plus vieux des trois avait marié Antonio et Rita à Sant'Eulalia, vingt-cinq ans plus tôt. Il reconnut Antonio. Il s'arrêta. Il ne dit pas la prière plus lentement que pour les autres, il n'en avait pas le temps ; mais quand il eut fini, il posa sa main sur l'épaule du docker et l'y laissa un moment, sans rien dire, et l'enfant de chœur attendit avec sa lanterne.
+Ils étaient trois prêtres pour tout le cimetière. Ils allaient d'un groupe à l'autre, en surplis, une étole noire au cou, et un enfant de chœur tenait pour chacun une lanterne et un seau d'eau bénite. Ils disaient les mêmes prières, très vite, en latin, sur chaque cercueil, sur chaque drap, et repartaient vers le groupe suivant. Le plus vieux des trois avait marié Antonio et Rita à Sant'Eulalia, vingt-cinq ans plus tôt. Il reconnut Antonio. Il s'arrêta. Il ne dit pas la prière plus lentement que pour les autres, il n'en avait pas le temps ; mais quand il eut fini, il posa sa main sur l'épaule du docker et l'y laissa un moment, sans rien dire, et l'enfant de chœur attendit avec sa lanterne.
 
 Gigi était en uniforme. Il n'avait pas d'autre vêtement propre. Il se tenait très droit au bord de la tranchée, son calot à la main, dans sa chemise noire, et des gens le regardaient, et Efisia vit qu'il le savait.
 
@@ -99,7 +99,7 @@ Melis se réveilla le soir, dans son propre lit, qu'on lui avait rendu ; le lit 
 
 Il ferma les yeux. Il dit encore, un peu plus tard, les yeux toujours fermés :
 
-— La mer est chaude. Je l'ai sentie, en montant, sur la route du port. Elle fume. Tant qu'elle est chaude, il y aura du poisson.
+— La mer est chaude. Les garçons qui montent du port le disent. Elle fume. Tant qu'elle est chaude, il y aura du poisson.
 
 Efisia ne savait pas si c'était vrai. Elle le nota quand même dans sa tête, comme on note la température d'un malade, parce que c'était la seule bonne nouvelle de la journée et qu'elle venait d'un homme qui s'y connaissait.
 
@@ -107,7 +107,7 @@ Efisia ne savait pas si c'était vrai. Elle le nota quand même dans sa tête, c
 
 Rome se taisait.
 
-Les jours suivants, la ville vécut de cette phrase. On se la disait dans les queues, devant les boulangeries, sur les marches des églises, aux portes de l'hôpital, à mi-voix, comme une nouvelle qu'on hésite à croire. Le courant était revenu le jeudi soir, par à-coups, deux ou trois heures chaque soir, quand la centrale trouvait de quoi brûler, et l'on avait tourné les boutons de toutes les radios de Cagliari. Il n'y avait rien sur Rome. Rien sur Naples, rien sur Milan, rien sur Turin. Les trois notes de l'indicatif ne venaient plus. La voix grave et un peu nasale qui avait donné tous les bulletins de la guerre, le maréchal Graziani, l'*Espero*, les autoblindées de Sollum, ne revint pas. À sa place, sur les ondes, il y avait un souffle, et dans ce souffle, de loin en loin, des sifflements, des grésillements, des signaux qu'on ne comprenait pas, et une fois, très faible, très lointaine, une voix qui chantait une chanson espagnole et qui s'arrêta au milieu.
+Les jours suivants, la ville vécut de cette phrase. On se la disait dans les queues, devant les boulangeries, sur les marches des églises, aux portes de l'hôpital, à mi-voix, comme une nouvelle qu'on hésite à croire. Le courant était revenu le jeudi soir, par à-coups, deux ou trois heures chaque soir, quand la centrale trouvait de quoi brûler, et l'on avait tourné les boutons de toutes les radios de Cagliari. Il n'y avait rien sur Rome. Rien sur Naples, rien sur Milan, rien sur Turin. Les trois notes de l'indicatif ne venaient plus. La voix grave et un peu nasale qui avait donné tous les bulletins de la guerre, le maréchal Graziani, l'*Espero*, les automitrailleuses de Sollum, ne revint pas. À sa place, sur les ondes, il y avait un souffle, et dans ce souffle, de loin en loin, des sifflements, des grésillements, des signaux qu'on ne comprenait pas, et une fois, très faible, très lointaine, une voix qui chantait une chanson espagnole et qui s'arrêta au milieu.
 
 À la radio de la salle des hommes, entre la boîte de compresses et la statuette de saint Vincent de Paul, personne ne s'approchait plus en pantoufles. On l'allumait le soir, quand le courant venait, et on la laissait souffler sur l'étagère, et les malades l'écoutaient souffler, comme on écoute la mer dans un coquillage.
 
@@ -139,7 +139,7 @@ Pinna avait monté sa propre radio de chez lui, le jeudi, dans le coffre de sa v
 
 Ce dimanche-là, il laissa la porte ouverte.
 
-Efisia passait dans le couloir avec un broc d'eau quand elle entendit, venue du bureau, une voix d'homme qui parlait italien. Elle s'arrêta. Ce n'était pas la voix de l'EIAR. Ce n'était aucune voix qu'elle connût. Elle entra sans frapper, ce qu'elle n'avait jamais fait.
+Efisia passait dans le couloir avec un broc d'eau quand elle entendit, venue du bureau, une voix d'homme qui parlait italien. Elle s'arrêta. Ce n'était pas la voix de l'EIAR. C'était une voix qu'elle ne connaissait pas. Elle entra sans frapper, ce qu'elle n'avait jamais fait.
 
 Il y avait déjà du monde. Suor Giuseppina, debout près de la porte, les ailes de sa cornette immobiles. Deux médecins, le docteur Floris et le jeune docteur Atzeni, qui n'avait pas quitté l'hôpital depuis le 1er. L'intendant, le signor Cadoni, en veston noir, l'insigne du Parti à la boutonnière. Pinna était assis devant le poste, penché, les coudes sur les genoux, les lunettes à la main. Personne n'avait allumé. La seule lumière de la pièce venait de la radio : le cadran, un long rectangle de verre éclairé par-derrière, d'un jaune très doux, où les noms des villes étaient peints en lettres noires, en colonnes, avec leurs longueurs d'onde. *Roma. Milano. Torino. Napoli. Bari. Firenze. Londra. Parigi. Berlino. Vienna. Praga. Budapest. Mosca.* L'aiguille était arrêtée entre deux noms. Les visages, autour, étaient éclairés d'en bas par ce jaune, et ils ressemblaient à ceux des brûlés sous les cierges, la première nuit.
 
@@ -165,7 +165,7 @@ Pinna ne répondit pas. Il remit ses lunettes. Il regarda le cadran, l'aiguille 
 
 — Ils disent ce qu'ils veulent, dit Cadoni. C'est une ruse. Ils veulent le golfe. Ils l'ont toujours voulu. Ils nous ont bombardés il y a deux semaines, et maintenant ils viennent avec du blé. Les Français nous apportent du blé. Vous trouvez cela vraisemblable ?
 
-Il y eut un silence. Efisia pensa à l'enfant de six ans du 24 juin, qu'elle avait recousu, et à qui personne n'était venu dire que les Français n'étaient plus des ennemis. Elle pensa à la phrase de la voix, *nous ne venons pas en ennemis*, et elle ne sut pas ce qu'elle en pensait. Elle tenait toujours son broc d'eau. Elle s'aperçut qu'elle le serrait contre elle, à deux mains, comme la femme aux deux pains.
+Il y eut un silence. Efisia pensa à l'enfant de six ans du 24 juin, qu'elle avait recousu, et à qui personne n'était venu dire que les Français n'étaient plus des ennemis. Elle pensa à la phrase de la voix, *nous ne venons pas en ennemis*, et elle ne sut qu'en croire. Elle tenait toujours son broc d'eau. Elle s'aperçut qu'elle le serrait contre elle, à deux mains, comme la femme aux deux pains.
 
 — Rome reviendra, dit Cadoni. Rome reviendra, et elle demandera à chacun ce qu'il a dit pendant qu'elle se taisait.
 
@@ -261,7 +261,7 @@ Il avait sa voix ordinaire, et un visage qu'elle ne lui connaissait pas. Leur p�
 
 Efisia accompagna son frère jusqu'au bout de la via Roma.
 
-On ne voyait plus ni arcades, ni façades, ni port : il y avait le noir, et dans le noir, des lanternes qui allaient et venaient, et le bruit d'une foule invisible qui parlait à mi-voix, sur les trottoirs, sous les arcades, face à la mer qu'on ne voyait pas. Des gens étaient venus au port pour regarder le golfe. Ils ne voyaient rien. Ils restaient quand même, tournés vers le sud, vers le large, vers ce noir où, peut-être, des navires approchaient, et ils attendaient de voir quelque chose : un feu, une lueur, n'importe quoi qui fût un navire. Efisia regarda aussi. Il n'y avait rien. Il y avait le clapot, contre le quai, très bas, et l'odeur de la mer, qui sentait encore l'été.
+On ne voyait plus ni arcades, ni façades, ni port : il y avait le noir, et dans le noir, des lanternes qui allaient et venaient, et le bruit d'une foule invisible qui parlait à mi-voix, sur les trottoirs, sous les arcades, face à la mer qu'on ne voyait pas. Des gens étaient venus au port pour regarder le golfe. Ils ne voyaient rien. Ils restaient quand même, tournés vers le sud, vers le large, vers ce noir où, peut-être, des navires approchaient, et ils attendaient de voir quelque chose : un feu, une lueur, n'importe quoi qui fût un navire. Efisia regarda aussi. Il n'y avait rien. Il y avait le clapot, contre le quai, très bas, et l'odeur de la mer, une odeur d'été encore.
 
 Au bout des arcades, là où la via Roma rejoint la route de Bonaria, Gigi enfourcha sa bicyclette.
 

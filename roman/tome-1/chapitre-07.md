@@ -48,7 +48,7 @@ Depuis le matin, le ciel était passé du cuivre au bronze, à cette couleur des
 
 Les six hommes nageaient sans parler. Le patron de la baleinière, un quartier-maître de Sète, tenait la barre et donnait la cadence à mi-voix. Ils passèrent sous l'arrière du *Mogador*, où des hommes, assis sur des planches suspendues le long de la coque, grattaient la peinture brûlée, et l'on entendait leurs grattoirs racler la tôle avec un bruit de cigales, le seul qui rappelât l'été. Ils longèrent la *Provence*. Puis la masse du *Dunkerque* monta devant eux et emplit le ciel.
 
-Jean connaissait ce navire depuis toujours, ou presque. Il l'avait vu sortir de la forme du Salou, à Brest, à l'automne 1935 : il avait dix-sept ans, il était monté avec son père et Soizic sur le pont de Recouvrance pour voir passer, au fond de la Penfeld, entre les ateliers de l'arsenal, cette coque immense que les remorqueurs tiraient vers la rade, et son père avait dit qu'on n'avait rien construit d'aussi beau à Brest depuis vingt ans. Soizic, qui avait douze ans, avait demandé si on la laisserait monter dessus. On avait ri. Cinq ans plus tard, le navire était là, au-dessus de lui, ses flancs gris brûlés par plaques jusqu'au liston, ses deux tourelles de l'avant tournées vers le Santon calciné, et il était à présent la seule chose de Brest que Jean pût toucher.
+Jean connaissait ce navire depuis toujours, ou presque. Il l'avait vu sortir de la forme du Salou, à Brest, à l'automne 1935 : il avait dix-sept ans, il était descendu avec son père et Soizic sur les quais de Recouvrance pour voir passer, au fond de la Penfeld, entre les ateliers de l'arsenal, cette coque immense que les remorqueurs tiraient vers la rade, et son père avait dit qu'on n'avait rien construit d'aussi beau à Brest depuis vingt ans. Soizic, qui avait douze ans, avait demandé si on la laisserait monter dessus. On avait ri. Cinq ans plus tard, le navire était là, au-dessus de lui, ses flancs gris brûlés par plaques jusqu'au liston, ses deux tourelles de l'avant tournées vers le Santon calciné, et il était à présent la seule chose de Brest que Jean pût toucher.
 
 Il posa la main sur la coque en accostant l'échelle. La tôle était tiède.
 
@@ -148,7 +148,7 @@ Les six hommes, sous leurs lampes, écrivaient tout. Ils ne pouvaient rien pour 
 
 À cinq heures et demie, il monta sur le pont.
 
-C'était l'heure où le soleil aurait dû se lever. Il en avait calculé l'heure, à la passerelle du *Volta*, à chaque quart du matin depuis l'automne. Il sortit par une porte de la plage arrière et ne vit rien.
+C'était l'heure où le soleil aurait dû se lever. Il l'avait calculée, à la passerelle du *Volta*, à chaque quart du matin depuis l'automne. Il sortit par une porte de la plage arrière et ne vit rien.
 
 Il se dit que ses yeux, après les lampes du poste central, n'étaient pas faits au noir, et il attendit. Ils se firent. Ils ne trouvèrent pas grand-chose de plus. Le ciel n'était qu'une masse sombre, sans étoiles et sans lune, d'un brun qui touchait au noir sans y tomber tout à fait : il en descendait une clarté très faible, sans source, à peine suffisante pour séparer la mer du ciel et le navire de la mer. À l'est, sur l'autre rive, Oran rougeoyait encore. Ce n'étaient plus des flammes. C'étaient des braises, des centaines, éparses sur la pente où la ville avait été, comme les feux d'un campement immense dont tout le monde serait parti. Le Santon, au-dessus de la rade, n'avait plus de forme. On le devinait à ce qu'il cachait.
 
@@ -172,7 +172,7 @@ Le bord sortait sans lui. C'était la première fois.
 
 Le *Foxhound* arriva à huit heures et quart.
 
-On le vit venir de très loin, parce qu'il était allumé. Il avait tous ses feux, ses feux de route, rouge et vert, son feu de tête de mât, et un projecteur braqué vers le haut sur un pavillon blanc qui pendait au mât de misaine, si bien qu'il apparut au large comme un navire pavoisé pour une revue, posé sur l'eau sombre. Personne, depuis des semaines, n'avait allumé un feu de route dans cette rade. La guerre l'interdisait ; puis il n'y avait plus eu de guerre, et l'on n'y avait pas songé. Sur la plage arrière du *Dunkerque*, les hommes qui étaient restés le regardèrent approcher en silence.
+On le vit venir de très loin, parce qu'il était allumé. Il avait tous ses feux, ses feux de route, rouge et vert, son feu de tête de mât, et un projecteur braqué vers le haut sur un pavillon blanc qui pendait au mât de misaine, si bien qu'il apparut au large comme un navire pavoisé pour une revue, posé sur l'eau sombre. Personne, depuis des semaines, n'était entré dans cette rade tous feux allumés. La guerre l'interdisait ; puis il n'y avait plus eu de guerre, et l'on n'y avait pas songé. Sur la plage arrière du *Dunkerque*, les hommes qui étaient restés le regardèrent approcher en silence.
 
 Le destroyer stoppa devant la passe. Dufay partit à sa rencontre avec le pilote, et Jean reçut l'ordre de l'attendre à l'échelle de coupée avec une lanterne et deux fusiliers marins. Il attendit. Il avait relu toute la nuit, sans le vouloir, la phrase de Somerville, et il se surprit à la répéter encore, pour lui, en regardant les feux du *Foxhound* : *as I believe you have*.
 
@@ -274,7 +274,7 @@ Le 4, il fit plus noir encore.
 
 On ne le remarquait plus d'une heure à l'autre. On le remarquait d'un jour à l'autre, comme on remarque qu'un enfant a grandi quand on ne l'a pas vu depuis un mois. Le matin du 4, à la même heure que la veille, Jean monta sur le pont, et la clarté qui, la veille, séparait encore la mer du ciel ne les séparait plus. Il fallait les deviner, l'une à son clapot, l'autre à son silence. Oran ne rougeoyait plus que par endroits. Il faisait moins chaud. Pas froid : moins chaud, de deux ou trois degrés peut-être, et Jean, qui avait souffert de la chaleur depuis son arrivée en Algérie, s'aperçut avec stupeur qu'il le regrettait.
 
-La journée passa au poste central. Les appels se faisaient plus rares. Londres ne parla plus. Dans la nuit, une station britannique très faible, que le second-maître croyait être en Écosse, avait donné deux fois son indicatif, puis plus rien. Toulon rappela à la même heure que l'avant-veille, en chiffre, pour l'amiral. Le second-maître porta lui-même le message à l'officier du chiffre et revint sans un mot.
+La journée passa au poste central. Les appels se faisaient plus rares. Londres ne parla plus. Dans la nuit, une station britannique très faible, que le second-maître croyait être en Écosse, avait donné deux fois son indicatif, puis plus rien. Toulon rappela dans l'après-midi, en chiffre, pour l'amiral. Le second-maître porta lui-même le message à l'officier du chiffre et revint sans un mot.
 
 Le *Foxhound* revint à six heures du soir.
 

@@ -15,7 +15,7 @@ Le pont d'envol avait été repeint.
 
 On l'avait fait pendant la traversée, en deux nuits, à la lueur des lampes voilées, parce que le commandant Holland ne voulait pas que l'*Ark Royal* entrât chez les Italiens avec les cicatrices de la nuit de feu. Des hommes à genoux avaient gratté les cloques, poncé l'acier, passé le gris. À quatre heures du matin, en traversant le pont vers son appareil, Tom sentait encore la peinture fraîche, qui couvrait presque l'odeur de cendre. Il savait où se trouvaient les plaques neuves sans avoir besoin de les voir. La plus longue était à l'arrière, là où les Swordfish de la 810 avaient brûlé sur leurs roues. Devant l'île, il n'y en avait pas : là, le feu n'avait rien laissé à repeindre. Mais à vingt pas de la porte d'acier, il y avait l'endroit de la rambarde où Wilf Dobson était resté debout, la tête levée, et Tom fit un détour pour ne pas y passer.
 
-Ashby était venu le réveiller à deux heures. Il ne dormait pas ; personne ne dormait beaucoup à bord depuis Gibraltar, et Tom moins que les autres. Le chiffreur s'était assis au pied de sa couchette, dans le noir, comme on s'assoit au chevet d'un malade, et il avait dit :
+Ashby était venu le réveiller à deux heures. Tom ne dormait pas ; personne ne dormait beaucoup à bord depuis Gibraltar, et lui moins que les autres. Le chiffreur s'était assis au pied de sa couchette, dans le noir, comme on s'assoit au chevet d'un malade, et il avait dit :
 
 — C'est fait. L'amiral italien a répondu hier soir. Il est descendu à Cagliari dans la nuit, en voiture, d'un bout à l'autre de l'île. On signe ce soir, à terre. Tu vas atterrir chez des alliés.
 
@@ -193,7 +193,7 @@ Halloran lui rendit son salut. Il dit, en regardant le ciel noir :
 
 L'Italien regarda le ciel aussi. Puis ils rirent tous les deux, d'un rire bref, gêné, qui ne voulait pas dire grand-chose sinon qu'on était vivants et qu'on ne se tirerait pas dessus. Tom rit aussi. Derrière l'officier, les Italiens se détendirent. Quelqu'un apporta une bouteille.
 
-On ne parla pas de la batterie. On l'avait entendue, à Elmas. On avait vu les éclairs du *Hood* éclairer la lagune. Personne ne demanda, et personne ne dit.
+On ne parla pas de la batterie. On l'avait entendue, à Elmas. On avait vu les départs du *Hood* illuminer la lagune. Personne ne demanda, et personne ne dit.
 
 ---
 
@@ -203,7 +203,7 @@ Un homme d'une cinquantaine d'années, petit, large, les mains noires, une lante
 
 La rampe descendait dans l'étang. L'eau était tiède : elle fumait un peu dans l'air de la nuit, d'une vapeur basse qui traînait à sa surface. Au large, amarrés à des corps-morts, de grands hydravions flottaient dans cette brume : des trimoteurs posés sur deux longs flotteurs, aux ailes immenses, dont on ne devinait la silhouette que lorsque le projecteur passait sur eux, et qui avaient, ainsi posés, la majesté tranquille des cygnes. Tom resta longtemps à les regarder. Le mécanicien le laissa faire. Puis il le tira par la manche et baissa sa lanterne vers le pied de la rampe.
 
-Là, tenu par un filin, il y en avait un plus petit. Un monomoteur à coque, posé sur l'eau comme un canard, avec son moteur perché très haut au-dessus de l'aile, sur des mâts, et une petite queue relevée. Il n'était pas beau. On aurait dit qu'il avait été dessiné par quelqu'un qui aimait les bateaux plus que les avions. Le mécanicien hala le filin, et la coque vint toucher le béton, doucement.
+Là, tenu par un filin, il y en avait un plus petit. Un monomoteur à coque, posé sur l'eau comme un canard, avec son moteur perché très haut au-dessus de la coque, sur l'aile que portaient des mâts, et une petite queue relevée. Il n'était pas beau. On aurait dit qu'il avait été dessiné par quelqu'un qui aimait les bateaux plus que les avions. Le mécanicien hala le filin, et la coque vint toucher le béton, doucement.
 
 Tom s'accroupit et posa la main sur la coque.
 
@@ -221,7 +221,7 @@ Il se nommait Pellizzari, Bruno Pellizzari. Il le dit en se frappant la poitrine
 
 Il dit : *Cowes*, et fit le même geste. Pellizzari le regarda, ne comprit pas le nom, comprit le geste, et rit.
 
-Ils restèrent un long moment au pied de la rampe, à la lueur de la lanterne. Pellizzari montrait, nommait, expliquait, dans une langue dont Tom ne savait pas un mot et qu'il comprenait à peu près toute. La coque et son redan. Les mâts du moteur. Le bord d'attaque, refait cet hiver, ici, à Elmas, après la casse d'un amerrissage ; il passa le doigt sur la réparation, invisible sous le vernis, avec la fierté discrète des gens de chantier. Puis il leva la lanterne vers les trimoteurs, au large, et dit leur nom avec respect, comme on parle des riches de la famille ; et il revint au canard en haussant les épaules d'un air tendre, comme on présente le chien de la maison. Tom pensa à la Pompe, sur le *Devonshire*. Il y avait donc, de l'autre côté de la guerre, des hommes qui aimaient les avions laids.
+Ils restèrent un long moment au pied de la rampe, à la lueur de la lanterne. Pellizzari montrait, nommait, expliquait, dans une langue dont Tom ne savait pas un mot et qu'il comprenait à peu près toute. La coque et son redan. Les mâts de l'aile. Le bord d'attaque, refait cet hiver, ici, à Elmas, après la casse d'un amerrissage ; il passa le doigt sur la réparation, invisible sous le vernis, avec la fierté discrète des gens de chantier. Puis il leva la lanterne vers les trimoteurs, au large, et dit leur nom avec respect, comme on parle des riches de la famille ; et il revint au canard en haussant les épaules d'un air tendre, comme on présente le chien de la maison. Tom pensa à la Pompe, sur le *Devonshire*. Il y avait donc, de l'autre côté de la guerre, des hommes qui aimaient les avions laids.
 
 — *CANT*, dit Pellizzari. Il montra les trimoteurs. *Cinquecentosei.* Puis il tapa sur la coque du canard. *Cinquecentouno.*
 

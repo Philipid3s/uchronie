@@ -91,7 +91,7 @@ En face, de l'autre côté de la baie, il y avait l'Espagne.
 
 La veille, Tom l'avait vue s'allumer au crépuscule, Algésiras, San Roque, La Línea, les villages des collines, les phares, les voitures sur les routes : des milliers de lumières insouciantes, celles d'un pays qui n'était pas en guerre et qui vivait la nuit comme on la vivait avant. Il avait pensé que c'était le monde d'avant la guerre, intact, allumé, et qu'il n'avait pas le droit d'y aller.
 
-Ces lumières-là s'étaient éteintes. À leur place, il y en avait d'autres. La Línea brûlait. Algésiras brûlait. Les collines, derrière, brûlaient d'un bord à l'autre de l'horizon, et le feu montait les pentes de la sierra en longues lignes ondulantes, comme une marée qui monterait à l'envers. L'Espagne n'était pas en guerre. Cela ne lui avait servi à rien. Elle brûlait du même feu que Gibraltar, sous le même ciel, et pour la première fois depuis des mois, Tom se dit qu'il n'y avait plus, de part et d'autre de cette baie, qu'un seul pays.
+Ces lumières-là s'étaient éteintes. À leur place, il y en avait d'autres. La Línea brûlait. Algésiras brûlait. Les collines, derrière, brûlaient d'un bord à l'autre de l'horizon, et le feu montait les pentes de la sierra en longues lignes ondulantes, comme une marée qui monterait à l'envers. L'Espagne n'était pas en guerre. Cela ne lui avait servi à rien. Elle brûlait du même feu que Gibraltar, sous le même ciel, et pour la première fois, Tom se dit qu'il n'y avait plus, de part et d'autre de cette baie, qu'un seul pays.
 
 Il s'assit sur le pont, contre le pied de l'île. L'acier était encore tiède. Il sentait, sous ses paumes, une sorte de gravier fin, des grains durs et ronds qui roulaient sous les doigts. Il en ramassa une poignée et l'approcha de ses yeux. C'étaient de petites perles, de la taille d'un grain de poivre, lisses, vitreuses, sombres. Il y en avait partout : sur le pont, dans les dalots, dans les plis de sa chemise. Il en mit une dans la poche de sa poitrine, sans savoir pourquoi, comme on garde un caillou d'une plage.
 
@@ -127,9 +127,9 @@ Il posa la feuille sur la table et la lissa du plat de la main.
 
 — Par tous les moyens à notre disposition, répéta-t-il. Nos moyens, ils sont au fond de la baie. Je viens de les voir passer par-dessus bord.
 
-Tom ne dit rien. Il regardait la feuille. Elle était tapée à la machine, proprement, avec les heures d'origine et de réception, les groupes de lettres, le cachet. Quelque part à Londres, dans un bureau de l'Amirauté, la nuit dernière, à une heure du matin, un officier avait rédigé ces lignes, avec soin, en pesant chaque mot ; un autre les avait chiffrées ; un opérateur les avait envoyées dans la nuit, par-dessus la France, l'Espagne et la mer. Et les mots avaient voyagé pendant que le ciel brûlait, et ils étaient arrivés ici, intacts, exacts, sur cette table, dans ce monde-ci, où ils ne voulaient plus rien dire. On aurait dit la lettre d'un mort.
+Tom ne dit rien. Il regardait la feuille. Elle était tapée à la machine, proprement, avec les heures d'origine et de réception, les groupes de lettres, le cachet. Quelque part à Londres, dans un bureau de l'Amirauté, cette nuit, à une heure du matin, un officier avait rédigé ces lignes, avec soin, en pesant chaque mot ; un autre les avait chiffrées ; un opérateur les avait envoyées dans la nuit, par-dessus la France, l'Espagne et la mer. Et les mots avaient voyagé pendant que la terre brûlait, et ils étaient arrivés ici, intacts, exacts, sur cette table, dans ce monde-ci, où ils ne voulaient plus rien dire. On aurait dit la lettre d'un mort.
 
-— Il faut le porter à l'amiral, dit Ashby. C'est la procédure.
+— Il faut le porter au commandant, dit Ashby. C'est la procédure.
 
 Il se leva, plia la feuille et la mit dans une enveloppe. À la porte, il se retourna.
 
@@ -153,7 +153,7 @@ Et sur l'eau de la baie, au milieu de ce paysage de cendre, les navires de la Fo
 
 — Les Swordfish, on en a encore dans les hangars. Les hommes, on en a perdu quarante et un cette nuit. Je viens de voir la liste.
 
-Il dit cela sans le regarder, les yeux sur le *Hood*. Il avait l'air, ce matin, d'avoir ses quarante ans.
+Il dit cela sans le regarder, les yeux sur le *Hood*. Ce matin, il paraissait quarante ans.
 
 ---
 
@@ -167,13 +167,13 @@ Ashby le raconta à Tom plus tard, au carré, entre deux tasses de thé. Depuis 
 
 Ce ne fut pas un bruit, pas vraiment. Ce fut une sorte de souffle immense, très bas, qui passa sur la baie, venu du nord, et que l'on sentit plus qu'on ne l'entendit : dans les jambes, dans la poitrine, dans les vitres de la passerelle, qui se mirent à vibrer toutes ensemble avec un son de verre qu'on effleure. La surface de la baie frissonna, d'un seul coup, comme la peau d'un cheval. Des pierres se détachèrent des pentes noircies du Rocher et roulèrent, très loin, avec un bruit de grêle. Puis cela passa, en moins d'une minute. Le ciel de cuivre n'avait pas bougé.
 
-Sur la plate-forme, les guetteurs avaient baissé leurs jumelles. Aucun ne parla. Tom se tourna vers le nord : l'Espagne, et au-delà ce qu'on ne voyait pas, la France, la Manche, l'Angleterre. Il ignorait pourquoi, sinon que c'était de là que c'était venu.
+Sur la plate-forme, les guetteurs avaient baissé leurs jumelles. Aucun ne parla. Tom se tourna vers le nord : l'Espagne, et au-delà ce qu'on ne voyait pas, la France, la Manche, l'Angleterre. Il n'aurait su dire pourquoi, sinon que le souffle était venu de là.
 
 ---
 
 Le dernier signal arriva un peu avant midi.
 
-Ashby, cette fois, ne vint pas le chercher. Ce fut le commandant Holland qui le lut lui-même, à midi et demi, au haut-parleur, à tout le navire. Tom l'écouta dans le hangar, où l'on rangeait les appareils qui restaient, au milieu des mécaniciens, des armuriers, des pilotes, qui s'étaient tous arrêtés et avaient levé la tête vers les haut-parleurs, comme on lève la tête vers un clocher.
+Cette fois, Ashby ne vint pas chercher Tom. Ce fut le commandant Holland qui le lut lui-même, à midi et demi, au haut-parleur, à tout le navire. Tom l'écouta dans le hangar, où l'on rangeait les appareils qui restaient, au milieu des mécaniciens, des armuriers, des pilotes, qui s'étaient tous arrêtés et avaient levé la tête vers les haut-parleurs, comme on lève la tête vers un clocher.
 
 Holland parlait d'un ton posé, un peu sec, en homme qui a longtemps vécu à Paris et qui choisit ses mots dans deux langues avant de les dire dans une seule. Il annonça d'abord qu'il allait lire le texte d'un signal de l'Amirauté reçu par l'amiral à midi moins huit. Il le lut. Il le relut. Puis il dit :
 
@@ -205,7 +205,7 @@ Il remonta sur le pont d'envol en fin d'après-midi.
 
 Le cuivre du ciel avait foncé. Ce n'était pas encore le soir, mais la lumière baissait déjà. Une cendre légère descendait sans bruit, se posait sur l'acier du pont, sur les rambardes, sur l'eau de la baie. Des hommes balayaient. D'autres repeignaient, déjà, les plaques brûlées de la coque, parce qu'on leur avait dit de repeindre.
 
-Tom alla s'accouder à la rambarde de bâbord, à l'endroit où il s'était tenu la veille, à la même heure, en guettant l'éclat vert. Il fouilla dans la poche de sa chemise et en sortit la petite perle noire qu'il y avait mise pendant la nuit. Il la fit rouler dans le creux de sa main. Elle était lisse, froide, parfaite. Elle venait d'on ne savait où. D'en haut.
+Tom alla s'accouder à la rambarde de bâbord, à l'endroit où il s'était tenu la veille au soir, en guettant l'éclat vert. Il fouilla dans la poche de sa chemise et en sortit la petite perle noire qu'il y avait mise pendant la nuit. Il la fit rouler dans le creux de sa main. Elle était lisse, froide, parfaite. Elle venait d'on ne savait où. D'en haut.
 
 Il aurait voulu voler. Monter, là, tout de suite, dans n'importe quel appareil, au-dessus de cette fumée, au-dessus de ce plafond de cuivre, et regarder vers le nord, aussi loin que porteraient l'essence et le moteur, jusqu'à voir quelque chose : une côte, une ville, une lumière. Ce n'était pas possible, et il n'y avait rien à voir. Il le désira quand même, longtemps, en faisant rouler la perle dans sa paume.
 

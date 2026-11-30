@@ -95,7 +95,7 @@ Le carabinier ne savait pas. Il haussa les épaules, et il ne lâcha pas le bras
 
 ---
 
-On les mit dans la salle des hommes, au fond, dans les quatre lits qu'on vida pour eux, et sur des matelas entre les lits. Deux carabiniers s'assirent à la porte, sur des chaises, leur fusil entre les genoux, et ne surent pas quoi faire de leurs mains.
+On les mit dans la petite salle au bout du couloir des hommes, dans les quatre lits qu'on y trouva, et sur des matelas entre les lits. Deux carabiniers s'assirent à la porte, sur des chaises, leur fusil entre les genoux, et ne surent pas quoi faire de leurs mains.
 
 Pinna vint lui-même. Il réduisit la fracture de Gigi, à la lampe, pendant qu'Efisia et un infirmier tenaient le blessé, et Gigi ne cria pas : il serra les dents si fort qu'elle entendit le bruit. Puis Pinna nettoya les coupures du visage, une à une, des éclats de calcaire si fins qu'il fallait les chercher à la pince, et il les déposait dans une cuvette où ils tintaient à peine, blancs, comme des grains de sel.
 
@@ -177,13 +177,13 @@ C'était en début d'après-midi, dans le couloir, devant la salle des hommes. L
 
 Elle se planta devant lui, entre lui et la porte.
 
-Il la regarda. Il vit ses avant-bras bandés, ses cheveux coupés court sur la tempe, son tablier taché. Il dit quelque chose en français, à mi-voix, très poliment. Elle ne comprit que deux mots. *Désolé. Mademoiselle.* Il les dit comme s'il les avait déjà dits beaucoup de fois, récemment, et qu'il n'y croyait plus beaucoup.
+Il la regarda. Il vit ses avant-bras bandés, ses cheveux coupés court sur la tempe, son tablier taché. Il dit quelque chose en français, à mi-voix, très poliment. Elle ne comprit que deux mots. *Désolé. Mademoiselle.* Il les dit comme s'il les avait déjà dits beaucoup de fois, récemment, et qu'il n'y croyait plus guère.
 
-Alors elle lui parla. En italien d'abord, puis en sarde, quand l'italien ne suffit plus. Elle lui dit qu'il n'avait rien à faire là. Elle lui dit que les Français avaient bombardé sa ville moins de trois semaines plus tôt, et qu'elle avait recousu un enfant de six ans, et qu'ils revenaient maintenant avec des cuirassés et du blé, et qu'on devait leur dire merci. Elle lui dit que son frère était derrière cette porte, sourd, le bras cassé, prisonnier, et que c'étaient leurs canons. Elle lui dit que la charrette dans laquelle il avait amené ses Anglais était celle où sa mère était morte. Elle le dit vite, à voix basse, sans crier, parce qu'on ne crie pas dans un couloir d'hôpital, et elle sentit en le disant que ce n'était pas à lui qu'elle le disait, ou pas seulement ; qu'il était seulement le seul Français qu'elle avait sous la main. Elle le dit quand même. Elle le dit jusqu'au bout.
+Alors elle lui parla. En italien d'abord, puis en sarde, quand l'italien ne suffit plus. Elle lui dit qu'il n'avait rien à faire là. Elle lui dit que les Français avaient bombardé sa ville moins de trois semaines plus tôt, et qu'elle avait recousu un enfant de six ans, et qu'ils revenaient maintenant avec des cuirassés et du blé, et qu'on devait leur dire merci. Elle lui dit que son frère était derrière cette porte, sourd, le bras cassé, prisonnier, et que c'étaient leurs canons. Elle lui dit que la charrette dans laquelle il avait amené ses Anglais était celle où sa mère était morte. Elle le dit vite, à voix basse, sans crier, parce qu'on ne crie pas dans un couloir d'hôpital, et elle sentit en le disant que ce n'était pas à lui qu'elle le disait, ou pas seulement ; qu'il était, voilà tout, le seul Français qu'elle avait sous la main. Elle le dit quand même. Elle le dit jusqu'au bout.
 
 Il ne comprit pas un mot. Elle le vit. Il comprit tout le reste.
 
-Il resta un moment devant elle, sans répondre, sans baisser les yeux. Puis il porta deux doigts à sa casquette, comme on salue un supérieur, et il s'en alla au bout du couloir, vers l'escalier, et descendit.
+Il resta un moment devant elle, sans répondre, sans baisser les yeux. Puis il porta la main à sa casquette, comme on salue un supérieur, et il s'en alla au bout du couloir, vers l'escalier, et descendit.
 
 Suor Giuseppina était à la porte de la salle des Anglais. Elle avait tout entendu. Elle ne dit rien. Elle leva seulement un sourcil, comme le soir où Efisia avait défait ses cheveux dans la cour, et elle retourna à ses malades.
 
@@ -193,7 +193,7 @@ Efisia resta dans le couloir. Ses mains tremblaient, pour la première fois depu
 
 Les cloches sonnèrent à neuf heures du soir.
 
-D'abord celle de la cathédrale, là-haut, au Castello, lente, grave, que tout Cagliari reconnaissait. Puis celle de Sant'Eulalia, en bas, à la Marina. Puis Sant'Anna, Sant'Efisio, San Michele, Bonaria, toutes, l'une après l'autre, à la volée, dans le noir, au-dessus de la ville qui ne les voyait pas. Elles sonnèrent longtemps. Les malades se redressèrent dans leurs lits. Dans la salle des hommes, le vieux Melis demanda si c'était la fin de la guerre. Un milicien dit que c'était la fin de l'Italie. Personne ne répondit ni à l'un ni à l'autre.
+D'abord celle de la cathédrale, là-haut, au Castello, lente, grave, que tout Cagliari reconnaissait. Puis celle de Sant'Eulalia, en bas, à la Marina. Puis Sant'Anna, Sant'Efisio, San Michele, Bonaria, toutes, l'une après l'autre, à la volée, dans le noir, au-dessus de la ville qui ne les voyait pas. Elles sonnèrent longtemps. Les malades se redressèrent dans leurs lits. Dans la salle des hommes, le vieux Melis demanda si c'était la fin de la guerre. De la petite salle, un milicien cria que c'était la fin de l'Italie. Personne ne répondit ni à l'un ni à l'autre.
 
 Pinna rentra un peu plus tard. On l'avait appelé au Palazzo Regio dans l'après-midi, avec les autres chefs de service de la ville, pour qu'il dise de quoi l'hôpital avait besoin. Il était resté. Il avait vu signer. Il le raconta dans le couloir, devant quelques sœurs et quelques médecins, d'une voix fatiguée, en essuyant ses lunettes. Les cloches, c'était Monseigneur : l'amiral italien le lui avait demandé, pour que la ville sache.
 

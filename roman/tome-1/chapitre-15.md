@@ -26,7 +26,7 @@ Efisia le sortit le lundi, à cinq heures du matin, à la lampe. Elle le secoua.
 
 Il était trop large aux épaules et trop court aux poignets. Rita était plus petite qu'elle, et plus forte. C'était un manteau de drap brun, acheté d'occasion à la foire du 1er mai, l'année de la naissance de Bonaria, et retourné deux fois, si bien que son endroit avait la couleur d'un ancien envers. Il avait servi aux messes de janvier et aux enterrements. Il n'avait jamais vu un mois d'août.
 
-Il faisait cinq degrés dans la cuisine. Efisia l'avait lu le samedi sur le thermomètre de la cour de l'hôpital, que Suor Giuseppina consultait chaque matin en passant, et qui perdait un degré tous les trois ou quatre jours depuis la fin de juillet, sans jamais revenir en arrière. Dans la ruelle, chacun était sorti avec ce qu'il avait : les femmes sous deux châles, les hommes dans des vestes de velours de chasse ou des capotes militaires, les vieux enveloppés de couvertures qu'ils tenaient fermées sous le menton. Les enfants portaient des chaussettes de laine dans leurs sandales. Toutes les malles du quartier avaient été vidées en trois jours, et la Marina entière, ce matin-là, sentait l'armoire qu'on ouvre.
+Il faisait cinq degrés dehors, et guère plus dans la cuisine. Efisia l'avait lu le samedi sur le thermomètre de la cour de l'hôpital, que Suor Giuseppina consultait chaque matin en passant, et qui perdait un degré tous les deux ou trois jours depuis la mi-juillet, sans jamais revenir en arrière. Dans la ruelle, chacun était sorti avec ce qu'il avait : les femmes sous deux châles, les hommes dans des vestes de velours de chasse ou des capotes militaires, les vieux enveloppés de couvertures qu'ils tenaient fermées sous le menton. Les enfants portaient des chaussettes de laine dans leurs sandales. Toutes les malles du quartier avaient été vidées en trois jours, et la Marina entière, ce matin-là, sentait l'armoire qu'on ouvre.
 
 Au bout de la ruelle, la mer fumait.
 
@@ -72,9 +72,9 @@ Elle ne mangea pas toute sa moitié. Quand son père fut couché, elle enveloppa
 
 L'émeute eut lieu le mardi, à midi.
 
-Efisia l'entendit de la salle des femmes. D'abord un bruit de moteur dans le largo Carlo Felice, en bas, sous les fenêtres de l'hôpital, puis des cris, puis un bruit qu'elle ne reconnut pas tout de suite, sourd, large, celui d'une foule qui court sur des pavés. Puis deux coups de feu, secs, l'un après l'autre. Toute la salle se tut. Une malade se signa. Efisia posa sa cuvette et descendit.
+Efisia l'entendit de la salle des femmes. D'abord, en bas, du côté du largo Carlo Felice, un bruit de moteur, puis des cris, puis un bruit qu'elle ne reconnut pas tout de suite, sourd, large, celui d'une foule qui court sur des pavés. Puis deux coups de feu, secs, l'un après l'autre. Toute la salle se tut. Une malade se signa. Efisia posa sa cuvette et descendit.
 
-Sous la voûte, le portier tenait la grille entrouverte, le nez dehors. Elle passa sous son bras.
+Sous la voûte, le portier tenait la grille entrouverte, le nez dehors. Elle passa sous son bras et descendit en courant la montée de Sant'Anna.
 
 Le largo était noir, et plein. Au milieu de la pente, un camion qui montait du port vers les moulins du viale Sant'Avendrace s'était arrêté en travers, phares allumés, et dans les phares la foule s'agitait, compacte, dans une poussière blanche qui montait en nuage et qui n'était pas de la poussière. Des femmes, surtout. Quelques hommes. Des enfants qui couraient entre les jambes. Ils étaient montés sur les roues, sur les ridelles, sur la cabine ; ils tiraient les sacs par les oreilles, les faisaient tomber, les crevaient au couteau, avec les dents, avec les ongles, et le blé coulait des sacs crevés en ruisseaux pâles qui roulaient sur les pavés et descendaient la pente, vers le port, vers la mer, d'où il était venu.
 
@@ -82,19 +82,19 @@ Sur le marchepied du camion, un marin français tenait son fusil en l'air, le ca
 
 Efisia resta contre le mur. Elle vit une femme remplir son tablier, le nouer, et partir en courant dans la via Sassari, le tablier serré contre son ventre. Elle vit un vieil homme à genoux sur les pavés, qui ramassait le blé à deux mains et le mettait dans sa bouche, cru, sans se relever. Elle vit, dans les phares, au ras du sol, entre les jambes de la foule, un garçon accroupi qui remplissait sa casquette, grain après grain, avec une patience de glaneur, et elle reconnut la mèche roussie : c'était Peppino.
 
-Puis la foule reflua.
+Puis la foule recula.
 
-Elle ne vit pas pourquoi. Un sifflet, peut-être, ou des carabiniers qui arrivaient par la via Manno, ou simplement le blé qui manquait, ou la peur qui revenait. Les gens refluèrent d'un bloc vers le haut de la pente, vers l'hôpital, et Efisia se plaqua contre le mur. Ils passèrent devant elle en courant, le souffle court, des sacs sur le dos, des tabliers pleins, des visages qu'elle connaissait, des voisines, la femme du boulanger de la via Sardegna, et quand ils furent passés il ne resta dans les phares du camion que le blé répandu, et le marin sur son marchepied, le fusil toujours levé, et, au milieu de la pente, une forme couchée sur les pavés, qui ne bougeait pas.
+Elle ne vit pas pourquoi. Un sifflet, peut-être, ou des carabiniers qui arrivaient par la via Manno, ou simplement le blé qui manquait, ou la peur qui revenait. Les gens remontèrent d'un bloc vers le haut de la pente, vers la piazza Yenne, et Efisia se plaqua contre le mur. Ils passèrent devant elle en courant, le souffle court, des sacs sur le dos, des tabliers pleins, des visages qu'elle connaissait, des voisines, la femme du boulanger de la via Sardegna, et quand ils furent passés il ne resta dans les phares du camion que le blé répandu, et le marin sur son marchepied, le fusil toujours levé, et, au milieu de la pente, une forme couchée sur les pavés, qui ne bougeait pas.
 
 C'était une femme. On l'avait piétinée.
 
-Efisia s'agenouilla près d'elle. Elle avait une quarantaine d'années, un châle noir, des sabots, et elle respirait encore, d'un souffle court, mouillé, qui faisait un bruit de bulle. Elle avait du blé dans les cheveux. Efisia cria vers la voûte, et le portier vint, et deux brancardiers, et le marin français descendit de son marchepied et vint aussi. Il s'accroupit de l'autre côté de la femme. Il posa une question, à mi-voix. Efisia ne répondit pas. Elle ne leva même pas les yeux. Elle ne voulait pas savoir s'il avait l'air d'avoir de la peine.
+Efisia s'agenouilla près d'elle. Elle avait une quarantaine d'années, un châle noir, des sabots, et elle respirait encore, d'un souffle court, mouillé, qui faisait un bruit de bulle. Elle avait du blé dans les cheveux. Efisia envoya un garçon à l'hôpital ; deux brancardiers arrivèrent en courant, et le marin français descendit de son marchepied et vint aussi. Il s'accroupit de l'autre côté de la femme. Il posa une question, à mi-voix. Efisia ne répondit pas. Elle ne leva même pas les yeux. Elle ne voulait pas savoir s'il avait l'air d'avoir de la peine.
 
 ---
 
 La femme mourut à cinq heures, dans la petite salle du rez-de-chaussée, sans avoir repris connaissance. Atzeni dit que les côtes étaient entrées dans le poumon et qu'on n'aurait rien pu faire, même avant ; il le dit à Efisia comme on dit une chose à quelqu'un qui en a besoin, et elle lui en sut gré, et elle ne le crut pas tout à fait.
 
-En la déshabillant pour la toilette, elle trouva dans la poche de son tablier une carte de carton gris, toute neuve, avec le tampon violet de la mairie. *Madre di famiglia. Grammi 250.* La femme avait droit au pain. Elle avait couru avec les autres quand même.
+En la déshabillant pour la toilette, elle trouva dans la poche du tablier de la morte une carte de carton gris, toute neuve, avec le tampon violet de la mairie. *Madre di famiglia. Grammi 250.* La femme avait droit au pain. Elle avait couru avec les autres quand même.
 
 Efisia porta la carte à Suor Giuseppina. La religieuse la retourna, la lut, et dit qu'il fallait la rendre à la mairie, avec le certificat de décès, pour que la ration revienne aux enfants. Elle dit cela d'une voix tout à fait ordinaire. Puis elle garda la carte un moment entre ses doigts, sans la ranger, et Efisia vit ses lèvres bouger.
 
@@ -104,7 +104,7 @@ La vieille était assise devant un tas de blé. Il y en avait peut-être deux po
 
 Efisia s'arrêta sur le seuil. La vieille ne leva pas la tête.
 
-— *Su piciocheddu de su piscadori*, dit-elle. Le petit du marchand de poisson. Il m'a dit que c'était tombé du camion.
+— Le petit du marchand de poisson, dit-elle. Il m'a dit que c'était tombé du camion.
 
 Elle approcha un grain de la bougie. Il brilla. Ce n'était pas du blé. C'était une petite perle ronde, lisse, d'un vert sombre, presque noir, qui renvoya la flamme une seconde ; un de ces grains de verre que la nuit de feu avait semés partout, dans les gouttières, dans les plis des toiles, dans les cheveux, et qu'on retrouvait encore, six semaines plus tard, dans la poussière des rues. La vieille l'approcha encore, plissa les yeux, et la posa à droite, avec les cailloux.
 
@@ -116,7 +116,7 @@ Et elle reprit le suivant.
 
 La prison de Buoncammino était au-dessus de la ville, au bout de l'allée des pins, là où la colline cesse de monter.
 
-Efisia y alla le mercredi, après sa garde du matin, avec la moitié de sa miche dans un linge et le linge dans la poche du manteau. Elle prit par le Castello, par la porta Cristina, et suivit le viale Buon Cammino dans le noir, à la lanterne. Les pins étaient toujours là, de chaque côté de l'allée, hauts, droits, avec leurs troncs qui montaient dans la lueur de sa lanterne et se perdaient au-dessus. Ils n'avaient pas brûlé. Ils ne disaient plus rien. Tous les étés de son enfance, elle avait monté cette allée le dimanche avec ses parents, pour la vue, pour le frais, et les cigales y faisaient un tel bruit qu'il fallait parler fort pour s'entendre. Elle n'entendait que son propre pas sur le gravier, et l'eau qui gouttait des aiguilles, parce que la vapeur du golfe montait jusque-là et se déposait sur tout ce qui était froid.
+Efisia y alla le mercredi, après sa garde du matin, avec la moitié de son pain du jour dans un linge et le linge dans la poche du manteau. Elle prit par le Castello, par la porta Cristina, et suivit le viale Buon Cammino dans le noir, à la lanterne. Les pins étaient toujours là, de chaque côté de l'allée, hauts, droits, avec leurs troncs qui s'élevaient dans la lueur de sa lanterne et se perdaient au-dessus. Ils n'avaient pas brûlé. Ils ne disaient plus rien. Tous les étés de son enfance, elle avait monté cette allée le dimanche avec ses parents, pour la vue, pour le frais, et les cigales y faisaient un tel bruit qu'il fallait parler fort pour s'entendre. Elle n'entendait que son propre pas sur le gravier, et l'eau qui gouttait des aiguilles, parce que la vapeur du golfe montait jusque-là et se déposait sur tout ce qui était froid.
 
 La prison était un grand bâtiment de pierre grise, avec des murs aveugles et une porte de fer. On avait mis les miliciens du capo Sant'Elia dans une aile à part, sous la garde des carabiniers, en attendant, disait-on, que l'autorité italienne décide ce qu'elle en ferait. C'était ce qu'avait dit l'accord. Efisia l'avait appris par cœur, à force de l'entendre réciter à la Marina : *remis aux autorités italiennes, qui en répondent*. Elle n'avait jamais su exactement qui étaient ces autorités-là, ni de quoi elles répondaient.
 
@@ -124,7 +124,7 @@ On la fit attendre une demi-heure dans un couloir, sur un banc, avec d'autres fe
 
 C'était une pièce étroite, coupée en deux par une double grille, avec un mètre de vide entre les deux. Une lampe à pétrole était posée sur une table, du côté des visiteurs. De l'autre côté, il faisait plus sombre, et Gigi était là, assis sur un tabouret, une couverture sur les épaules, le bras gauche dans une attelle de bois tenue par des bandes grises.
 
-Il avait maigri encore. On lui avait rasé la tête. Les coupures du calcaire avaient cicatrisé en petites lignes blanches sur le front et les pommettes, et cela lui faisait un visage plus vieux, ou plus dur, celui d'un homme qui a travaillé dans une carrière. Il tourna la tête vers la grille pour l'entendre, l'oreille droite en avant. La gauche, celle qui était du côté de la pièce, le 12 juillet, ne lui servait plus qu'à moitié.
+Il avait maigri encore. On lui avait rasé la tête. Les coupures du calcaire avaient cicatrisé en petites lignes blanches sur le front et les pommettes, et cela lui faisait un visage plus vieux, ou plus dur, celui d'un homme qui a travaillé dans une carrière. Il tourna la tête vers la grille pour l'entendre, l'oreille droite en avant. La gauche, celle qui était tournée vers le canon, le 12 juillet, ne lui servait plus qu'à moitié.
 
 — Tu as froid, dit-elle.
 
@@ -150,11 +150,11 @@ Puis il se tut. Il passa le pouce de sa main valide sur la croûte du pain, d'un
 
 — Je la vois encore, la nuit. La lumière. Celle qui descendait du ciel, avec son petit parapluie.
 
-Efisia ne répondit pas tout de suite. Elle revit le quai, la foule, l'étoile blanche qui descendait au-dessus du cap et qui en sortait la roche du noir.
+Efisia ne répondit pas tout de suite. Elle revit le quai, la foule, l'étoile blanche qui descendait au-dessus du cap et qui tirait du noir la roche du cap.
 
 — Je l'ai vue aussi, dit-elle. Du quai.
 
-Gigi releva la tête. Ils restèrent face à face, de part et d'autre des deux grilles, sans rien ajouter. C'était la première fois qu'ils en parlaient. Ils avaient vu la même étoile, chacun de son côté du golfe, et elle était tombée d'un avion qu'on avait entendu passer et que nul n'avait vu. Elle se demanda, pour la première fois, qui était dans cet avion. Puis le carabinier toussa et dit que c'était l'heure.
+Gigi releva la tête. Ils restèrent face à face, de part et d'autre des deux grilles, sans rien ajouter. Ils n'en avaient encore jamais parlé. Ils avaient vu la même étoile, chacun de son côté du golfe, et cette étoile était tombée d'un avion qu'on avait entendu passer et que nul n'avait vu. Efisia se demanda, pour la première fois, qui était dans cet avion. Puis le carabinier toussa et dit que c'était l'heure.
 
 ---
 
@@ -162,7 +162,7 @@ Le jeudi, c'était l'Assomption.
 
 Depuis toujours, à la Marina, on portait ce jour-là la Madone de Sant'Eulalia autour du quartier, couchée sur son lit de soie, les mains jointes, les yeux fermés, sous un dais brodé, avec les confréries, la fanfare du port et les enfants en blanc, sous un soleil qui faisait fondre les cierges. Le soir, on tirait du môle des feux d'artifice que la mer renvoyait.
 
-Cette année, ils furent une trentaine.
+Cette année, on fut une trentaine.
 
 On partit à six heures du matin, parce que l'heure ne changeait plus rien, et parce que le vieux prêtre de Sant'Eulalia avait sa messe à l'hôpital à huit heures. Quatre hommes portaient la Madone sur son brancard, des dockers, des camarades d'Antonio, Antonio lui-même à l'un des bras, ses mains roses refermées comme elles pouvaient sur le bois. On n'avait pas sorti le dais : il pesait trop, et il n'y avait pas assez d'hommes. Pas de fanfare. Pas de confréries. Les femmes suivaient avec des cierges abrités dans des cornets de papier, en manteau, en châle, et leur souffle montait devant elles en petits nuages blancs que la flamme des cierges éclairait par en dessous. Les balcons étaient noirs. On n'y avait pas tendu de couvre-lits ; on en avait besoin sur les lits.
 
@@ -182,7 +182,7 @@ L'Anglais vint le soir, à six heures.
 
 Ce fut Suor Giuseppina qui vint le dire, dans la salle des femmes, où Efisia changeait un pansement. Elle le dit sans s'approcher, depuis la porte, avec ses grandes ailes immobiles.
 
-— Il y a sous la voûte un aviateur anglais qui demande la *signorina Efisia*. Il le demande en français. Un français de collège. Il dit qu'il a une voiture, et qu'il voudrait te montrer des avions.
+— Il y a sous la voûte un aviateur anglais qui demande la *signorina Efisia*. Il ne sait pas d'autre mot d'italien, mais il a amené un mécanicien qui parle pour deux. Le mécanicien dit qu'ils ont une voiture, et que l'Anglais voudrait te montrer des avions.
 
 Elle avait levé un sourcil, très haut. Elle attendit.
 
@@ -194,7 +194,7 @@ Il était sous la voûte, à la lanterne du portier, en veste de vol, une échar
 
 Derrière lui, dans la rue, le camion de la dynamo attendait, moteur tournant, et Pellizzari était au volant, la tête penchée à la portière.
 
-Efisia dit non. Elle le dit en italien, puis en le montrant de la tête, pour qu'il comprenne. C'était la fête, son père l'attendait, elle avait ses malades de dix heures. Tom ne comprit pas les raisons. Il comprit le non. Il fit un geste vers le camion, puis il étendit la main à plat devant lui et la fit glisser dans l'air, et la posa sur une eau qui n'existait pas.
+Efisia dit non. Elle le dit en italien, puis d'un signe de tête, pour qu'il comprenne. C'était la fête, son père l'attendait, elle avait ses malades de dix heures. L'Anglais ne comprit pas les raisons. Il comprit le non. Il fit un geste vers le camion, puis il étendit la main à plat devant lui et la fit glisser dans l'air, et la posa sur une eau qui n'existait pas.
 
 — *Cinquecentouno*, dit-il.
 
@@ -214,7 +214,7 @@ La route suivait le bord de l'étang. On ne voyait de l'eau que son haleine : un
 
 Elle apprit ainsi que l'Anglais s'appelait Tom. Qu'il était né à Plymouth, une ville avec un port, des docks, des grues, une rade, *come qui*, disait Pellizzari, comme ici, mais où il pleuvait. Qu'il avait un frère de quinze ans et une mère, dont il n'avait pas de nouvelles, et qu'il ne voulait pas en parler, et Pellizzari le dit aussi : *non ne vuole parlare*. Qu'il trouvait l'italien très beau et très difficile, et que *carretto* était le premier mot qu'il avait cherché dans un dictionnaire.
 
-Elle ne répondit à presque rien. Elle avait les yeux sur la route, la vapeur, les piquets noirs. Mais elle sentait contre son épaule gauche l'épaule de l'Anglais, qui sentait l'huile de moteur et la laine mouillée, et elle ne s'écarta pas, parce que la banquette était étroite, et parce qu'il faisait froid.
+Elle ne répondit à presque rien. Elle avait les yeux sur la route, la vapeur, les piquets noirs. Mais elle sentait contre son épaule gauche l'épaule de l'Anglais, dont la veste avait une odeur d'huile de moteur et de laine mouillée, et elle ne s'écarta pas, parce que la banquette était étroite, et parce qu'il faisait froid.
 
 ---
 
@@ -224,13 +224,13 @@ Le camion s'arrêta au pied d'un grand hangar dont elle ne vit pas le toit, et P
 
 L'Anglais prit une lanterne et descendit la rampe. Elle le suivit.
 
-En bas, sur un ber de bois, il y avait un bateau. Elle crut d'abord que c'était un bateau : une longue coque vernie, longue, effilée, avec des flancs bombés comme ceux des barques de pêche de Sant'Elia, et un pont, et un petit poste à l'avant. Puis elle leva la lanterne et vit l'aile. Elle passait au-dessus de la coque, très haut, portée par des mâts et des câbles, et elle s'en allait de chaque côté dans le noir plus loin que la lumière n'allait, et au milieu, au-dessus de tout, perché sur son mât comme une cloche sur un clocher, il y avait le moteur.
+En bas, sur un ber de bois, reposait une forme sombre. Elle crut d'abord que c'était un bateau : une coque vernie, longue, effilée, avec des flancs bombés comme ceux des barques de pêche de Sant'Elia, et un pont, et un petit poste à l'avant. Puis elle leva la lanterne et vit l'aile. Elle passait au-dessus de la coque, très haut, portée par des mâts et des câbles, et elle s'en allait de chaque côté dans le noir plus loin que la lumière n'allait, et au milieu, au-dessus de tout, posé sur l'aile comme une cloche sur un clocher, il y avait le moteur.
 
 — *Cinquecentouno*, dit l'Anglais.
 
 Il n'ajouta pas *brutto*. Il attendait.
 
-Efisia avança la main et toucha la coque. Le bois était froid, humide de brouillard, et sous l'humidité elle sentit le vernis, lisse, et les joints des bordés, serrés, qu'on avait calfatés avec soin. C'était du travail d'homme qui sait. Elle connaissait cela. Les amis de son père en faisaient autant, à Su Siccu, l'hiver, quand ils remettaient en état leurs bateaux sur la grève, et l'odeur était la même, l'odeur du goudron, du chanvre et du bois mouillé. Elle laissa la main à plat contre la coque, comme sur le flanc d'une bête.
+Efisia avança la main et toucha la coque. Le bois était froid, humide de brouillard, et sous l'humidité elle sentit le vernis, lisse, et dessous les têtes des rivets de cuivre, alignées, serrées, posées avec soin. C'était du travail d'homme qui sait. Elle connaissait cela. Les amis de son père y mettaient le même soin, à Su Siccu, l'hiver, quand ils remettaient en état leurs bateaux sur la grève, et l'odeur n'était pas si différente : le vernis, le bois mouillé. Elle laissa la main à plat contre la coque, comme sur le flanc d'une bête.
 
 — *È bello*, dit-elle.
 
@@ -238,11 +238,11 @@ L'Anglais resta interdit. Puis il éclata de rire, et Pellizzari, qui descendait
 
 Au large, un moteur de canot démarra.
 
-Ils se tournèrent vers l'eau. Une lanterne glissait sur la brume, à une centaine de mètres, basse, et à mesure qu'elle avançait une forme sortait du blanc derrière elle, très grande, plus grand que tout ce qu'Efisia avait vu sur l'eau à part les navires de la flotte : une aile immense, d'abord, tendue au-dessus de la vapeur, puis deux flotteurs, longs comme des barques, posés sur l'eau, et trois moteurs alignés sous l'aile, qui accrochaient la lanterne en passant et la renvoyaient en éclats. L'appareil était au mouillage. Le canot en faisait le tour au ralenti, pour une ronde, et sa lanterne le découvrait morceau par morceau, une hélice, un hublot, la croix blanche peinte sur la dérive, puis l'abandonnait au brouillard derrière elle, si bien qu'on ne le voyait jamais tout entier : il apparaissait et s'effaçait par parties, au rythme de la ronde, comme une chose qu'on rêve.
+Ils se tournèrent vers l'eau. Une lanterne glissait sur la brume, à une centaine de mètres, basse, et à mesure qu'elle avançait une forme sortait du blanc derrière elle, très grande, plus grande que tout ce qu'Efisia avait vu sur l'eau à part les navires de la flotte : une aile immense, d'abord, tendue au-dessus de la vapeur, puis deux flotteurs, longs comme des barques, posés sur l'eau, et trois moteurs, l'un dans le nez, les deux autres sur l'aile, qui accrochaient la lanterne en passant et la renvoyaient en éclats. L'appareil était au mouillage. Le canot en faisait le tour au ralenti, pour une ronde, et sa lanterne le découvrait morceau par morceau, une hélice, un hublot, la croix blanche peinte sur la dérive, puis l'abandonnait au brouillard derrière elle, si bien qu'on ne le voyait jamais tout entier : il apparaissait et s'effaçait par parties, au rythme de la ronde, comme une chose qu'on rêve.
 
 Ils restèrent longtemps au bord de l'eau, tous les trois, sans parler.
 
-Efisia s'accroupit au bord de la rampe et plongea la main dans l'eau. Elle était tiède. Pas chaude : tiède, de la tiédeur d'un bain qu'on a oublié, plus douce que l'air, et la vapeur lui monta au poignet, à l'avant-bras, sur la peau neuve des brûlures, et ce fut la première chose douce qu'elle sentit sur sa peau depuis le 1er juillet. Elle pensa au vieux Melis. *Tant qu'elle est chaude, il y aura du poisson.*
+Efisia s'accroupit au bord de la rampe et plongea la main dans l'eau. Elle n'était pas chaude. Elle était seulement moins froide que l'air, et c'était assez : la vapeur lui monta au poignet, à l'avant-bras, sur la peau neuve des brûlures, et ce fut la première chose douce qu'elle sentit sur sa peau depuis le 1er juillet. Elle pensa au vieux Melis. *Tant qu'elle est chaude, il y aura du poisson.*
 
 Elle leva la tête vers l'Anglais et lui posa une question, par la bouche de Pellizzari : ce qu'on voyait, d'en haut.
 
@@ -262,11 +262,11 @@ Efisia pensa aux bougies dans les fenêtres de l'hôpital, plantées dans les go
 
 Au camion, avant de monter, l'Anglais sortit de sa veste une paire de gants.
 
-C'étaient des gants d'aviateur, en cuir épais, fourrés de laine de mouton, avec de longues manchettes qui montaient jusqu'au coude. Il les lui tendit. Elle ne les prit pas. Il montra ses mains à elle, puis ses avant-bras, là où la peau neuve des brûlures dépassait des manches du manteau, et il fit le geste d'avoir froid, en serrant les épaules, en claquant des dents, avec une conviction si comique que Pellizzari ricana au volant.
+C'étaient des gants d'aviateur, en cuir épais, fourrés de laine de mouton, avec de longues manchettes évasées. Il les lui tendit. Elle ne les prit pas. Il montra du doigt les mains d'Efisia, puis ses avant-bras, là où la peau neuve des brûlures dépassait des manches du manteau, et il fit le geste d'avoir froid, en serrant les épaules, en claquant des dents, avec une conviction si comique que Pellizzari ricana au volant.
 
 — *Prendili*, dit Pellizzari. Prends-les. Ce sont des Anglais, ils en ont des caisses.
 
-Elle les prit. Ils étaient trop grands. Elle y entra les mains et les manchettes lui montèrent jusqu'au coude, chaudes, et dedans il y avait encore la chaleur de la poche où il les avait gardés.
+Elle les prit. Ils étaient trop grands. Elle y glissa les mains, et les manchettes lui montèrent jusqu'au coude, chaudes, et dedans il y avait encore la chaleur de la poche où il les avait gardés.
 
 Ils rentrèrent par la route de l'étang. Elle ne parla pas. L'Anglais ne parla pas non plus, et Pellizzari, pour une fois, se contenta de siffloter. À la voûte de San Giovanni di Dio, il était dix heures moins cinq. Efisia descendit, se retourna, et dit à l'Anglais, en articulant, le seul mot anglais qu'elle connaissait qui ne fût pas un mot de lit et de douleur :
 
@@ -278,9 +278,7 @@ Les marins de l'*Escort* le lui avaient appris. Elle ne l'avait encore jamais di
 
 Il était minuit passé quand elle rentra à la Marina.
 
-Son père dormait dans la cuisine, sur sa chaise, devant le brasero presque éteint, la tête renversée contre le mur, ses mains roses ouvertes sur ses genoux. Elle ne le réveilla pas. Elle remit deux morceaux de charbon sur les braises, souffla dessus jusqu'à ce qu'ils prennent, et ôta le manteau de sa mère pour le poser sur le dossier de la chaise d'en face.
-
-Avant de le poser, elle le porta à son visage.
+Son père dormait dans la cuisine, sur sa chaise, devant le brasero presque éteint, la tête renversée contre le mur, ses mains roses ouvertes sur ses genoux. Elle ne le réveilla pas. Elle remit deux morceaux de charbon sur les braises, souffla dessus jusqu'à ce qu'ils prennent, et ôta le manteau de sa mère. Avant de le poser sur le dossier de la chaise d'en face, elle le porta à son visage.
 
 Il sentait la naphtaline, encore. Il sentait l'étang, la vase, le brouillard, et l'huile de moteur, qui s'était prise dans le drap à l'épaule gauche, là où l'Anglais s'était appuyé. Elle chercha l'autre odeur, celle de dessous, la fleur d'oranger, le savon, la fumée du fourneau. Elle la trouva, à peine, tout au fond du col.
 

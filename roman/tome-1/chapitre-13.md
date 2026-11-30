@@ -68,7 +68,7 @@ Halloran reposa la lampe.
 
 — Tu sais ce que c'est, cette ligne ?
 
-Tom ne répondit pas. Il le savait, d'une façon vague, comme on sait les choses qu'on a entendues raconter sur un autre. Le doigt d'un docker de Devonport, quand il était enfant, qui s'était piqué à un clou et qu'on avait enterré trois semaines après.
+Tom ne répondit pas. Il le savait, d'une façon vague, comme on sait les choses qu'on a entendues raconter sur un autre. Un docker de Devonport, quand Tom était enfant, qui s'était piqué le doigt à un clou et qu'on avait enterré trois semaines après.
 
 — L'Écossais de l'infirmerie, dit Halloran, celui de la nuit du 1er. Il passe ses journées à l'hôpital de la ville, avec les gars de l'*Escort*, à cause de l'accord. Tu y vas demain matin. Pellizzari te conduit.
 
@@ -84,7 +84,7 @@ Il rouvrit son registre, prit son crayon, et ajouta sans lever les yeux :
 
 Pellizzari vint le chercher à sept heures, avec le camion de la dynamo, qu'on avait débranché pour la matinée, et le hangar retourna au noir derrière eux.
 
-La route longeait l'étang. Les phares voilés n'en montraient que des morceaux : un bord de chaussée, une borne kilométrique, un poteau télégraphique qui ne portait plus de fils, et, à gauche, la vapeur blanche qui montait de l'eau et entrait dans le faisceau, et dans laquelle on roulait par moments comme dans du coton. Les roselières de la rive avaient brûlé ; il en restait des tiges noires, droites, serrées, qui sortaient de la brume comme les piquets d'une clôture sans fin. Une fois, quelque chose de blanc bougea dans les phares, au bord de l'eau, un oiseau peut-être, qui s'envola sans un cri. Tom ne sut pas lequel. Il ne savait plus quels oiseaux vivaient encore.
+La route longeait l'étang. Les phares voilés n'en montraient que des morceaux : un bord de chaussée, une borne kilométrique, un poteau télégraphique qui ne portait plus de fils, et, à droite, la vapeur blanche qui montait de l'eau et entrait dans le faisceau, et dans laquelle on roulait par moments comme dans du coton. Les roselières de la rive avaient brûlé ; il en restait des tiges noires, droites, serrées, qui sortaient de la brume comme les piquets d'une clôture sans fin. Une fois, quelque chose de blanc bougea dans les phares, au bord de l'eau, un oiseau peut-être, qui s'envola sans un cri. Tom ne sut pas lequel. Il ne savait plus quels oiseaux vivaient encore.
 
 Pellizzari conduisait penché sur son volant, les deux mains en haut, comme on tient la barre d'un canot dans le brouillard. Il parlait. Il avait décidé, semblait-il, que Tom comprendrait l'italien s'il en entendait assez, et il lui en donnait beaucoup, avec des gestes du menton et de la main droite, qui lâchait le volant plus souvent que Tom ne l'aurait voulu. Tom ne comprenait presque rien. Il retenait des mots, comme on ramasse des coquillages. *Nebbia.* Le brouillard. *Freddo.* Le froid. *Ospedale.* *Mano*, la main, avec un doigt pointé sur la sienne et une grimace. Et deux mots qui revenaient souvent, à propos de tout, du camion, de la route, du temps, et que Pellizzari disait d'un ton de philosophe : *brutto ma buono*. Laid, mais bon. Le camion était *brutto ma buono*. Le Pegasus aussi. Et le canard de bois, le Cinquecentouno, au pied de la rampe, était le plus *brutto ma buono* de tous.
 
@@ -202,7 +202,7 @@ Elle revint quatre fois par jour, comme l'avait dit l'Écossais : à sept heures
 
 Elle apportait la cuvette, le pot d'eau chaude, un linge propre. Elle prenait sa main, défaisait le pansement, regardait la plaie, puis la ligne rouge, qui pâlissait, puis l'aisselle. Elle mettait la main dans l'eau. Elle tenait la montre. Elle refaisait le pansement, qui était chaque fois aussi serré, aussi net, aussi exact que le précédent, et Tom, qui avait passé son adolescence au milieu d'hommes qui savent faire quelque chose de leurs mains, en éprouvait un respect qu'il n'aurait pas su lui dire, dans aucune langue.
 
-Elle ne lui parlait pas, sauf pour les ordres. *Mano.* *Acqua.* *Ferma.* Ne bougez pas. *Ancora.* Encore. Elle ne riait jamais. Il ne la vit rire avec personne : ni avec les Anglais, qui essayaient tous, ni avec les deux autres infirmières de la salle, ni avec la vieille religieuse aux grandes ailes, qui passait dix fois par jour et à qui tout le monde, Tom compris, avait fini par obéir sans qu'elle eût jamais élevé la voix. Elle faisait son travail. Elle le faisait mieux que tout le monde. Et entre deux lits, quand elle croyait que personne ne la regardait, elle restait parfois immobile une seconde, une main posée sur le montant de fer, les yeux sur rien, comme quelqu'un qui écoute une musique que les autres n'entendent pas. Puis elle repartait.
+Elle ne lui parlait pas, sauf pour les ordres. *Mano.* *Acqua.* *Fermo.* Ne bougez pas. *Ancora.* Encore. Elle ne riait jamais. Il ne la vit rire avec personne : ni avec les Anglais, qui essayaient tous, ni avec les deux autres infirmières de la salle, ni avec la vieille religieuse aux grandes ailes, qui passait dix fois par jour et à qui tout le monde, Tom compris, avait fini par obéir sans qu'elle eût jamais élevé la voix. Elle faisait son travail. Elle le faisait mieux que tout le monde. Et entre deux lits, quand elle croyait que personne ne la regardait, elle restait parfois immobile une seconde, une main posée sur le montant de fer, les yeux sur rien, comme quelqu'un qui écoute une musique que les autres n'entendent pas. Puis elle repartait.
 
 — Elle a perdu quelqu'un, dit Davies, le deuxième soir. Elle a perdu des gens, la nuit de feu. Sa mère, je crois. Les autres infirmières le disent. Je ne comprends pas tout.
 
@@ -238,7 +238,7 @@ C'était une copie au crayon, de la petite écriture d'Ashby. Une page du cahier
 
 Il avança un cavalier.
 
-— C'est à huit mille kilomètres. Le chef du poste dit que ça ne devrait pas passer. Ça a passé pendant vingt minutes, une nuit, par un trou dans le ciel, et puis le trou s'est refermé.
+— C'est à huit mille kilomètres. Le chef du poste dit que ça ne devrait pas passer. Ça a passé pendant une demi-heure, une nuit, par un trou dans le ciel, et puis le trou s'est refermé.
 
 Tom relut la feuille. *Mobile and New Orleans burned.* Il n'avait jamais vu Mobile ni La Nouvelle-Orléans. Il ne savait pas à quoi ressemblaient ces villes, et il les vit pourtant, très nettement, comme il avait vu Oran sous la fusée et Cagliari dans l'éclair du *Hood* : des quais, des grues tordues, un silo peut-être, et devant le silo des bras levés. *Have fuel food water for 600.* Il pensa à un officier américain, quelque part au bord d'une baie, qui comptait ses fûts d'essence le soir avec un sergent, et qui avait trouvé un poste qui marchait, et qui avait lancé ces mots-là dans la nuit, à n'importe qui, sans savoir où ils tomberaient. Il pensa à Halloran, et aux registres italiens, et au mot *compter*.
 
@@ -274,7 +274,7 @@ Puis, après un temps, avec le plus grand sérieux, il se montra lui-même, de l
 
 — *Brutto ma buono*, dit-il. *Cinquecentouno.*
 
-Il le prononça aussi mal que le premier soir à Elmas, *tchinkouétchentouno*, et il haussa les épaules, exactement comme Pellizzari.
+Il le prononça aussi mal que le premier matin à Elmas, *tchinkouétchentouno*, et il haussa les épaules, exactement comme Pellizzari.
 
 Elle le regarda. Il vit quelque chose bouger au coin de sa bouche, et se retenir, et ne pas se retenir. Elle détourna la tête. Elle porta le dos de la main à ses lèvres, comme on étouffe une toux. Ses épaules tressautèrent. Puis le rire sortit, d'un coup, malgré elle, un rire bref, presque un sanglot au début, puis un vrai rire, clair, plus jeune qu'elle, qui sonna sous la voûte de la salle et fit tourner toutes les têtes. Les marins de l'*Escort* se dressèrent sur leurs coudes. Davies ouvrit des yeux ronds.
 

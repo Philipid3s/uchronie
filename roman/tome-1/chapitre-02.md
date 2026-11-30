@@ -30,7 +30,7 @@ Halloran s'était approché sans bruit, à son habitude, les mains dans les poch
 
 — Elle a toujours raison. C'est épuisant.
 
-Halloran s'assit sur l'autre roue. Ils restèrent un moment côte à côte, sans parler, à l'ombre de l'aile inférieure du Swordfish, dans l'odeur d'huile chaude, de toile dopée et de mer qui était, pensait Tom, la meilleure du monde.
+Halloran s'assit sur l'autre roue. Ils restèrent un moment côte à côte, sans parler, à l'ombre de l'aile inférieure du Swordfish, dans l'odeur d'huile chaude, de toile enduite et de mer qui était, pensait Tom, la meilleure du monde.
 
 ---
 
@@ -46,7 +46,7 @@ Il ne l'avait raconté à personne, sur l'*Ark Royal*, parce qu'on ne l'aurait p
 
 Tom avait pensé, cette nuit-là : voilà ce que c'est, perdre son pays. On se retourne, on salue, et on descend dans une cabine qui n'est pas à vous.
 
-Le *Devonshire* avait débarqué le roi à Greenock trois jours plus tard, et Tom avec lui, ou presque : on l'attendait à l'*Ark Royal*, qui avait perdu des pilotes en Norvège et devait en remplacer. Il avait pris le train de nuit pour le nord, avec son sac et sa caisse à outils, et il était arrivé à Scapa Flow le 15, par un matin de bruine, juste à temps pour voir le porte-avions, énorme, gris, plat comme une île, qui se préparait à partir vers le sud. Halloran l'attendait à la coupée. Il l'avait reconnu à l'accent avant même qu'il ait ouvert la bouche.
+Le *Devonshire* avait débarqué le roi à Greenock trois jours plus tard, et Tom avec lui, ou presque : on l'attendait à l'*Ark Royal*, qui avait perdu des pilotes en Norvège et devait en remplacer. Il avait pris le train de nuit pour le nord, avec son sac et sa caisse à outils, et il était arrivé à Scapa Flow le 15, par un matin de bruine, juste à temps pour voir le porte-avions, énorme, gris, plat comme une île, qui se préparait à partir vers le sud. Halloran l'attendait à la coupée. Tom n'avait pas fini de se présenter qu'il avait déjà reconnu l'accent.
 
 — Plymouth, avait dit Halloran.
 
@@ -132,13 +132,13 @@ Il porta la lettre au vaguemestre à deux heures. Le sac de courrier partait le 
 
 L'ordre arriva à sept heures moins le quart.
 
-On ne le dit pas aux pilotes comme cela, bien sûr. Mais tout le bord le sentit. Il y eut, sur la passerelle et dans les coursives des officiers, ce mouvement particulier qui précède les choses graves : des pas plus rapides, des portes qu'on ferme, des voix qu'on baisse. Un enseigne du chiffre traversa le hangar en courant presque, une enveloppe à la main. Le commandant Holland, qu'on voyait d'ordinaire partout, se fit invisible. À sept heures et quart, on convoqua les équipages des escadrilles de Swordfish dans la salle de briefing.
+On ne le dit pas aux pilotes comme cela, bien sûr. Mais tout le bord le sentit. Il y eut, sur la passerelle et dans les coursives des officiers, ce mouvement particulier qui précède les choses graves : des pas plus rapides, des portes qu'on ferme, des voix qu'on baisse. Un enseigne du chiffre traversa le hangar en courant presque, une enveloppe à la main. Le commandant Holland, qu'on voyait d'ordinaire partout, se fit invisible. À sept heures et quart, on convoqua les équipages de la 810 dans la salle de briefing.
 
 C'était une pièce étroite, sous le pont d'envol, avec des bancs, un tableau noir, des cartes punaisées et un ventilateur qui ne servait à rien. Il y faisait une chaleur de four. Une trentaine d'hommes s'y entassèrent, pilotes, observateurs, mitrailleurs, en chemise, en short, les visages rouges, les cigarettes allumées. Tom se glissa au bout d'un banc, à côté de Halloran. Le capitaine de corvette qui commandait l'escadrille 810 entra, un dossier sous le bras, et attendit le silence. Il n'eut pas à attendre longtemps.
 
 — Messieurs, dit-il, l'opération porte le nom de Catapult.
 
-Il punaisa une carte sur le tableau. C'était la baie que Tom avait vue passer sur les tables du carré, avec son nom imprononçable : Mers el-Kébir. Une longue jetée, droite, à l'abri d'une pointe. Le long de la jetée, des rectangles noirs, numérotés au crayon rouge.
+Il punaisa une carte sur le tableau. C'était la baie que Tom avait vue passer sur les tables du carré, avec son nom imprononçable : Mers el-Kébir. Une longue jetée, droite, à l'abri d'une pointe. Le long de la jetée, des rectangles noirs, avec un nom au crayon rouge.
 
 — L'Amirauté nous fait savoir ce soir que l'intention ferme du gouvernement de Sa Majesté est la suivante : si les Français n'acceptent aucune des options qui leur seront présentées, leurs navires doivent être détruits.
 

@@ -89,7 +89,7 @@ Il rendit le goulot au médecin.
 
 — Gardez-le. Je ne veux pas l'avoir sur moi à Oran.
 
-Le médecin le glissa dans la poche de sa vareuse. C'était un homme d'une quarantaine d'années, d'ordinaire pince-sans-rire ; il ne plaisantait plus depuis cinq jours. Il remonta dans le deuxième camion. Jean remonta dans le premier. La colonne repartit, et en passant le virage, les phares bleus balayèrent une seconde la carcasse noire, et Jean ne la regarda pas.
+Le médecin le glissa dans la poche de sa vareuse. C'était un homme d'une quarantaine d'années, d'ordinaire pince-sans-rire ; il ne plaisantait plus depuis quatre jours. Il remonta dans le deuxième camion. Jean remonta dans le premier. La colonne repartit, et en passant le virage, les phares bleus balayèrent une seconde la carcasse noire, et Jean ne la regarda pas.
 
 ---
 
@@ -113,7 +113,7 @@ Entre eux et le silo, il y avait une barrière de chevaux de frise, une vingtain
 
 — Dieu merci.
 
-Il lui passa les consignes en deux minutes. Les cargos arrivaient dans la matinée, deux au silo, les autres aux grues du quai voisin. Le personnel du silo, ou ce qu'il en restait, était là, dans la galerie des machines : un contremaître, six ouvriers, des Espagnols, qui savaient faire tourner les élévateurs et qu'on avait payés en farine. Le courant venait d'un cargo. La foule était là depuis la veille. Elle n'avait rien fait. Elle attendait.
+Il lui passa les consignes en deux minutes. Les cargos arrivaient dans la matinée, deux au silo, les autres aux grues du quai voisin. Le personnel du silo, ou ce qu'il en restait, était là, dans la galerie des machines : un contremaître, six ouvriers, des Espagnols, qui savaient faire tourner les élévateurs et qu'on avait payés en farine. Le courant venait d'un cargo amarré depuis la veille au quai voisin. La foule était là depuis la veille. Elle n'avait rien fait. Elle attendait.
 
 — Elle attend quoi ? demanda Jean.
 
@@ -137,7 +137,7 @@ La pierre partit vers midi.
 
 Elle vint d'on ne sut où, de derrière, et elle atteignit un fusilier au front, au-dessus de l'œil. L'homme chancela, porta la main à son visage, la retira pleine de sang, et, d'un seul mouvement, sans réfléchir, épaula son fusil vers la foule.
 
-Jean fut sur lui avant d'avoir décidé quoi que ce fût. Il saisit le canon à pleine main et le rabattit vers le sol, si fort que le fusilier faillit tomber.
+Jean fut sur lui avant d'avoir rien décidé. Il saisit le canon à pleine main et le rabattit vers le sol, si fort que le fusilier faillit tomber.
 
 — Non.
 
@@ -213,7 +213,7 @@ On les avait inscrits sur des listes, depuis le samedi, au bureau du port, dans 
 
 Ils embarquaient sur les cargos, par les coupées, par des échelles, avec leurs valises, leurs ballots, leurs matelas roulés, une cage à oiseau, une machine à coudre. Jean les voyait passer devant la barrière, un par un, appelés par leur nom, et chaque nom appelé était un nom que la foule entendait, et chaque famille qui passait la barrière passait devant ceux qui restaient.
 
-Les trois listes furent servies à quatre heures de l'après-midi. Il restait des places : trois cent quarante, sur le dernier cargo, et sur les contre-torpilleurs de l'escorte.
+Les trois listes furent servies à quatre heures de l'après-midi. Il restait de la place pour trois cent quarante familles, sur le dernier cargo et sur les contre-torpilleurs de l'escorte.
 
 On les tira au sort.
 
@@ -225,7 +225,7 @@ Jean resta à la table toute la nuit.
 
 Il ne regardait pas les papiers. Il regardait les mains. C'était tout ce qu'il pouvait regarder : les visages, il n'y parvenait plus après la première heure. Des mains qui entraient dans le sac de toile, fouillaient, hésitaient, choisissaient, ressortaient avec un papier plié, le dépliaient. Des mains de femmes, jeunes, vieilles, brûlées, bandées, des mains qui tremblaient, des mains qui ne tremblaient pas. Il y en eut une qui fit le signe de croix avant d'entrer dans le sac. Une autre qui baisa le papier avant de le déplier. Une autre qui le déplia, ne vit rien, le retourna, ne vit rien encore, et le replia soigneusement, et le mit dans sa poche, comme une chose qu'on garde.
 
-Quand il y avait un numéro, le second-maître de la *Provence*, assis à côté de Jean, écrivait un nom dans le registre, et la femme passait de l'autre côté, avec ses enfants, et ne se retournait pas. Quand il n'y avait rien, la femme restait devant la table, une seconde, deux secondes, et il fallait que Jean dise : *Je suis désolé, madame*. Il le dit cette nuit-là sept cent soixante-douze fois. Il ne le savait pas en le disant. Il le sut au matin, en faisant l'addition dans le registre, et il le referma.
+Quand il y avait un numéro, un second-maître de la *Provence*, détaché au bureau du port, assis à côté de Jean, écrivait un nom dans le registre, et la femme passait de l'autre côté, avec ses enfants, et ne se retournait pas. Quand il n'y avait rien, la femme restait devant la table, une seconde, deux secondes, et il fallait que Jean dise : *Je suis désolé, madame*. Il le dit cette nuit-là sept cent soixante-douze fois. Il ne le savait pas en le disant. Il le sut au matin, en faisant l'addition dans le registre, et il le referma.
 
 Il y en eut une, vers trois heures, qui ne partit pas.
 
@@ -273,7 +273,7 @@ Jean ouvrit les vannes lui-même. Il le fit dans la galerie, à la lanterne, une
 
 — On y va.
 
-La porte glissa sur son rail avec un grondement de fer. Elle s'ouvrit d'un mètre, de deux, de quatre, et la lumière des projecteurs entra dans le silo, et elle éclaira, sur le béton, des montagnes de grain qui coulaient encore, doucement, des vannes ouvertes, et qui brillaient.
+La porte glissa sur son rail dans un fracas de fer. Elle s'ouvrit d'un mètre, de deux, de quatre, et la lumière des projecteurs entra dans le silo, et elle éclaira, sur le béton, des montagnes de grain qui coulaient encore, doucement, des vannes ouvertes, et qui brillaient.
 
 La foule ne se rua pas. Pas d'abord.
 
@@ -303,7 +303,7 @@ Il avait six ou sept ans. Il portait une culotte courte, un tricot trop grand, d
 
 Jean s'accroupit près de l'enfant. Il lui demanda son nom, en français, puis en espagnol, avec les trois mots qu'il savait. L'enfant ne répondit pas. Il ne leva pas les yeux. Il serrait son papier. Jean vit le poing fermé, le bout de papier blanc qui en dépassait, plié en quatre, et il pensa aux papiers du sac de toile, à ceux qui portaient un numéro et à ceux qui ne portaient rien, et il ne demanda pas à l'enfant d'ouvrir la main. Il ne le saurait pas. C'était mieux ainsi.
 
-Il se releva et alla relever Rousseau.
+Il se redressa et alla relever Rousseau.
 
 Le *Volta* rallia le convoi au large d'Oran, dans le noir, et prit sa place sur le flanc nord, à deux milles des cargos, dont on ne voyait que les feux de position, rouges, verts, blancs, en longues files sur l'eau, comme les lumières d'une rue qui s'en va. Derrière eux, la côte brûlait encore. Les braises du Murdjadjo palpitaient dans la nuit, et celles du Santon ; sur la droite, plus loin, celles des collines d'Arzew. Oran, au pied du Murdjadjo, n'était plus qu'une tache sombre où rougeoyaient quelques points. Mais au fond du port, au pied de la masse invisible du silo, une lumière était restée allumée, un projecteur qu'on avait oublié, ou qu'on avait laissé exprès, et qui éclairait encore la grande porte ouverte. Jean le vit longtemps, petit, blanc, immobile. Puis la pointe de Canastel le cacha.
 
@@ -341,6 +341,6 @@ Le *Volta* quitta le convoi à onze heures du soir.
 
 Il fit un dernier signal au commodore, que Le Bihan passa à la lampe, *Volta rallie l'écran, bonne route*, et l'*Anadyr* répondit par trois éclats que personne ne sut lire. Puis le commandant fit monter l'allure, et les feux du convoi glissèrent vers l'arrière, s'abaissèrent, se rapprochèrent les uns des autres, et ne furent plus qu'une lueur, puis rien. Devant, il n'y avait que le noir, et quelque part dans ce noir, à soixante-dix milles, la flotte, et le golfe où l'on entrerait au matin.
 
-À minuit, avant de prendre le quart, Jean descendit à sa chambre. Rousseau dormait. Il ouvrit le tiroir de la table, où il avait rangé la veille de la nuit de feu une lettre qui n'y était plus. Il y avait son livre de prières, ses tables de logarithmes, et la place vide.
+À minuit, avant de prendre le quart, Jean descendit à sa chambre. Rousseau dormait. Il ouvrit le tiroir de la table, où, la veille de la nuit de feu, il avait rangé une lettre qui n'y était plus. Il y avait son livre de prières, ses tables de logarithmes, et la place vide.
 
 Il y posa le papier plié, sans l'ouvrir, à la place de la lettre, et il referma le tiroir.

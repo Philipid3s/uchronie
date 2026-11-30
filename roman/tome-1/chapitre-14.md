@@ -41,7 +41,7 @@ On débarqua sans un coup de feu. Le quai de Portovesme était désert, à part 
 
 Il faisait froid. Pas encore l'hiver : un froid de nuit de mars, humide, qui entrait par le col et par les manches, et qui, en juillet, sur cette côte où l'on aurait dû dormir dehors en chemise, avait quelque chose d'injurieux. Les hommes avaient touché les capotes d'hiver avant de descendre. Ils marchaient en colonne par deux sur la route de Carbonia, entre des champs qu'on ne voyait pas, et l'on n'entendait que les pas, les gourdes contre les ceinturons, et de temps en temps un juron étouffé quand quelqu'un trébuchait dans une ornière. La poussière grise tombait. On la sentait sur les lèvres. Elle avait ici un goût différent, plus amer, et Mereu dit que c'était la fumée de la mine, qui retombait sur la plaine depuis vingt jours sans que le vent l'emporte, puisqu'il n'y avait plus de vent.
 
-Jean marchait en tête de ses trente hommes, derrière les fusiliers. Dans le plan, il n'avait que ces trente hommes, et une autre tâche, qu'on lui avait donnée à bord du *Dunkerque* en lui remettant l'ordre : il parlait anglais, il parlait français, Mereu parlait italien et français, et il faudrait que trois marines et une armée se comprennent dans le noir. Le capitaine de corvette qui commandait les fusiliers l'avait regardé avec une sorte de pitié.
+Jean marchait en tête de ses trente hommes, derrière les fusiliers. Dans le plan, il n'avait que ces trente hommes, et une autre tâche, qu'on lui avait donnée à bord du *Dunkerque* en lui remettant l'ordre : il parlait anglais, il parlait français, Mereu parlait italien et français, et il faudrait que deux marines, une armée et des carabiniers se comprennent dans le noir. Le capitaine de corvette qui commandait les fusiliers l'avait regardé avec une sorte de pitié.
 
 — Vous serez l'homme qui dit aux uns ce que veulent les autres, Kerangal. Dans une opération de nuit. Bonne chance.
 
@@ -81,7 +81,7 @@ Jean demanda à en être. Le capitaine de corvette le regarda longtemps.
 
 — Vous n'êtes pas là pour ça.
 
-— J'ai le seul homme qui parle à la fois à Zuddas, par Mereu, et à vous, Commandant. Si quelque chose se passe sous terre, il faudra que quelqu'un le dise. Et ce sont mes hommes.
+— Je suis le seul qui parle à la fois à Zuddas, par Mereu, et à vous, Commandant. Si quelque chose se passe sous terre, il faudra que quelqu'un le dise. Et ce sont mes hommes.
 
 Le capitaine de corvette ne répondit pas tout de suite. Puis il dit oui, d'un signe de tête, et il ajouta, plus bas :
 
@@ -215,7 +215,7 @@ Jean garda le registre sous le bras jusqu'au soir. Puis il le donna à Mereu, po
 
 La neige vint la nuit du 27, et ce n'était pas de la neige.
 
-Jean était de quart sur le Monte Sirai, une colline au nord-ouest de la ville, où l'on avait posté une section pour surveiller la route de la côte, et dont le sommet portait des pierres taillées, très anciennes, que Mereu disait phéniciennes. Il n'en voyait rien. Il voyait, en bas, les lumières de Carbonia, les réverbères alignés, les deux feux rouges des chevalements, et, plus loin, vers l'ouest, une seule lampe, celle du *Volta*, mouillé dans le golfe de Palmas avec les autres, qui gardait un feu à la coupée.
+Jean était de quart sur le Monte Sirai, une colline au nord-ouest de la ville, où l'on avait posté une section pour surveiller la route de la côte, et dont le sommet portait des pierres taillées, très anciennes, dont personne, pas même Mereu, ne savait l'âge. Il n'en voyait rien. Il voyait, en bas, les lumières de Carbonia, les réverbères alignés, les deux feux rouges des chevalements, et, plus loin, vers l'ouest, une seule lampe, celle du *Volta*, mouillé devant Portovesme avec les autres, qui gardait un feu à la coupée.
 
 Il faisait plus froid que les autres nuits. Les hommes s'étaient enroulés dans leurs couvertures, autour d'un brasero de charbon que les mineurs leur avaient monté, et que Le Floc'h nourrissait par petites poignées, avec une économie de Breton. Jean se tenait un peu à l'écart, debout, les mains dans les poches de sa capote.
 
@@ -249,7 +249,7 @@ Il resta un moment silencieux, puis il dit encore, plus bas :
 
 — C'est par là qu'est parti le fédéral, avec ses camions.
 
-Jean sortit de la caserne. Il traversa la place, où l'on avait emmené les prisonniers dans la matinée, et où il ne restait sur les pavés que des mégots, un calot noir, un bout de corde. Les réverbères brûlaient. La tour de l'horloge marquait une heure que personne ne regardait plus. Il alla jusqu'au bout de la rue qui montait vers le nord-est, là où s'arrêtaient les maisons et commençait la nuit, et il regarda dans cette direction, longtemps, comme il avait regardé Oran brûler, le soir du 1er juillet, de la timonerie du *Volta*.
+Jean sortit de la caserne. Il traversa la place, où l'on avait emmené les prisonniers dans la matinée, et où il ne restait sur les pavés que des mégots, un calot noir, un bout de corde. Les réverbères brûlaient. La tour de l'horloge marquait une heure dont personne ne se souciait plus. Il alla jusqu'au bout de la rue qui montait vers le nord-est, là où s'arrêtaient les maisons et commençait la nuit, et il regarda dans cette direction, longtemps, comme il avait regardé Oran brûler, le soir du 1er juillet, de la timonerie du *Volta*.
 
 Il n'y avait rien à voir. À cent kilomètres, dans le noir, une montagne était devenue blanche, et personne ne l'avait vue blanchir. On l'avait appris par un fil de cuivre, par la voix d'un carabinier, après coup. Il pensa que c'était ainsi, désormais, qu'on apprendrait ce qui arrivait au monde : de loin, par un fil, quand c'était déjà fait.
 
