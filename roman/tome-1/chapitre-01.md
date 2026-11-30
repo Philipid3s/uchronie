@@ -13,13 +13,13 @@
 
 À midi, la lumière ne tombait plus du ciel : elle montait de partout à la fois, de la mer, des tôles, de la pierre blanche de la jetée, et l'on ne savait plus où poser les yeux.
 
-L'enseigne de vaisseau Jean de Kerangal avait pris le quart à onze heures. Il se tenait à l'ombre étroite de l'abri de navigation, sur l'aileron tribord de la passerelle du *Volta*, et il balayait la rade selon la règle apprise à l'École, par secteurs, de droite à gauche, sans s'attarder, en revenant toujours au point de départ. Au point de départ, il y avait le *Dunkerque*.
+L'enseigne de vaisseau Jean de Kerangal avait pris le quart à onze heures quarante-cinq. Il se tenait à l'ombre étroite de l'abri de navigation, sur l'aileron tribord de la passerelle du *Volta*, et il balayait la rade selon la règle apprise à l'École, par secteurs, de droite à gauche, sans s'attarder, en revenant toujours au point de départ. Au point de départ, il y avait le *Dunkerque*.
 
-Les grands bâtiments étaient amarrés en ligne, l'arrière à la jetée, l'avant tourné vers les montagnes : le *Dunkerque*, puis la *Provence*, puis le *Strasbourg*, puis la *Bretagne*, avec la masse claire du *Commandant Teste* un peu plus loin. Vus de la passerelle d'un contre-torpilleur, ils n'avaient pas l'air de navires. Ils avaient l'air de quartiers d'une ville grise, posés sur l'eau, avec leurs rues de coursives, leurs places de pont, leurs clochers de télémètres. Des tauds de toile tendus sur les plages arrière donnaient un peu d'ombre aux hommes de corvée. Rien ne bougeait d'autre que la fumée légère des cheminées, qui montait droit, sans un souffle pour la coucher, et se perdait dans le blanc.
+Les grands bâtiments étaient amarrés en ligne, l'arrière à la jetée, l'avant tourné vers les montagnes : le *Dunkerque*, puis la *Provence*, puis le *Strasbourg*, puis la *Bretagne*, avec la masse claire du *Commandant Teste* un peu plus loin. Vus de la passerelle d'un contre-torpilleur, ils n'avaient pas l'air de navires. Ils avaient l'air de quartiers d'une ville grise, posés sur l'eau, avec leurs rues de coursives, leurs places de pont, leurs clochers de télémètres. Des tauds de toile tendus sur les plages arrière donnaient un peu d'ombre aux hommes de service. Rien ne bougeait, sinon la fumée légère des cheminées, qui montait droit, sans un souffle pour la coucher, et se perdait dans le blanc.
 
 Au-dessus de tout cela, le djebel Santon tenait la rade dans sa paume. La montagne était brûlée de soleil jusqu'à la crête, d'un brun de vieux cuir, et le fort espagnol, au bout de la pointe, avait la couleur du pain. De l'autre côté de la baie, à huit kilomètres vers l'est, Oran tremblait dans la chaleur, blanche, en terrasses, sous la chapelle de Santa Cruz perchée sur son rocher. Par moments, la ville semblait flotter un peu au-dessus de la mer, détachée d'elle par une lame de lumière.
 
-Jean avait vingt-deux ans. Il était sorti de l'École navale deux ans plus tôt, avait fait sa croisière sur la *Jeanne d'Arc*, et servait sur le *Volta* depuis l'automne, officier de quart et adjoint au canonnier. Il aimait le quart de midi pour une raison qu'il n'aurait avouée à personne : c'était l'heure où le bord était le plus lui-même. Les hommes rentraient de la corvée de pont, les cuisines sentaient l'huile chaude et le pain, les sifflets du maître d'équipage tombaient à heures fixes, et chaque bruit avait sa place dans la journée, chaque objet la sienne dans les caissons. Le *Volta* était un monde fini. On en connaissait les limites, les poids, les lois. On savait ce qu'il fallait faire à chaque minute, et pourquoi.
+Jean avait vingt-deux ans. Il était sorti de l'École navale deux ans plus tôt, avait fait sa croisière sur la *Jeanne d'Arc*, et servait sur le *Volta* depuis l'automne, officier de quart et adjoint au canonnier. Il aimait le quart de midi pour une raison qu'il n'aurait avouée à personne : c'était l'heure où le bord était le plus lui-même. Les hommes descendaient déjeuner après l'inspection du dimanche, les cuisines sentaient l'huile chaude et le pain, les sifflets du maître d'équipage tombaient à heures fixes, et chaque bruit avait sa place dans la journée, chaque objet la sienne dans les caissons. Le *Volta* était un monde fini. On en connaissait les limites, les poids, les lois. On savait ce qu'il fallait faire à chaque minute, et pourquoi.
 
 À terre, depuis un mois, plus personne ne savait rien.
 
@@ -27,9 +27,9 @@ Jean avait vingt-deux ans. Il était sorti de l'École navale deux ans plus tôt
 
 Le timonier piqua huit coups. Jean porta au journal de quart l'heure, la température, trente-quatre degrés à l'ombre de la passerelle, la mer plate, le vent nul. Il avait gardé une écriture d'élève, appliquée, que le commandant trouvait trop lente. Puis il se retourna vers la rade.
 
-Un canot à moteur du *Dunkerque* traversait le plan d'eau en traînant derrière lui une moustache d'écume qui ne se refermait pas. Il portait un officier en blanc, assis bien droit à l'arrière, une serviette de cuir sur les genoux. L'état-major qui faisait porter ses plis d'un bord à l'autre, sans doute. Il ne passait plus que cela sur la rade : des ordres, des contrordres, des télégrammes de l'Amirauté repliée de ville en ville, Bordeaux, puis Nérac, une sous-préfecture du Lot-et-Garonne dont Jean n'aurait pas su dire, un mois plus tôt, qu'elle existait. Le courrier des familles, lui, ne passait plus.
+Un canot à moteur du *Dunkerque* traversait le plan d'eau en traînant derrière lui une moustache d'écume qui ne se refermait pas. Il portait un officier en blanc, assis bien droit à l'arrière, une serviette de cuir sur les genoux. Des plis de l'état-major, sans doute, qu'on portait d'un bord à l'autre. Il ne passait plus que cela sur la rade : des ordres, des contrordres, des télégrammes de l'Amirauté repliée de ville en ville, Bordeaux, puis Nérac, une sous-préfecture du Lot-et-Garonne dont Jean n'aurait pas su dire, un mois plus tôt, qu'elle existait. Le courrier des familles, lui, ne passait plus.
 
-Il l'avait compris le 19 juin. Ce jour-là, la nouvelle était arrivée à bord : les Allemands étaient entrés dans Brest. Il revoyait le visage du radio qui avait apporté la feuille au carré, un garçon de Quimper, et sa manière de la tendre sans rien dire, comme on tend une lettre de deuil. Les Allemands à Brest. Les Allemands sur le cours Dajot, devant la rade, devant l'École navale où il avait appris à faire le point et à nouer une écoute. Les Allemands dans la rue de Siam, où sa mère faisait ses courses le samedi. Il n'avait pas réussi à se figurer la chose, et n'y parvenait pas davantage. Quand il pensait à Brest, il voyait la rade grise sous le crachin, les toits d'ardoise du quartier de Recouvrance, la maison de la rue de la Porte, sa mère à la fenêtre du premier, Soizic qui descendait l'escalier en courant parce qu'elle était toujours en retard pour le lycée. Il ne voyait pas d'Allemands. Dans sa mémoire, Brest n'avait pas de place pour eux.
+Il l'avait compris le 19 juin. Ce jour-là, la nouvelle était arrivée à bord : les Allemands étaient entrés dans Brest. Il revoyait le visage du radio qui avait apporté la feuille au carré, un garçon de Morlaix, et sa manière de la tendre sans rien dire, comme on tend une lettre de deuil. Les Allemands à Brest. Les Allemands sur le cours Dajot, devant la rade. Les Allemands à l'École navale, où il avait appris à faire le point et à nouer une écoute. Les Allemands dans la rue de Siam, où sa mère faisait ses courses le samedi. Il n'avait pas pu se le figurer alors ; il n'y parvenait toujours pas. Quand il pensait à Brest, il voyait la rade grise sous le crachin, les toits d'ardoise du quartier de Recouvrance, la maison de la rue de la Porte, sa mère à la fenêtre du premier, Soizic qui descendait l'escalier en courant parce qu'elle était toujours en retard pour le lycée. Il ne voyait pas d'Allemands. Dans sa mémoire, Brest n'avait pas de place pour eux.
 
 Depuis, rien. Rien de son père, ancien officier des équipages, qui avait voulu reprendre du service en septembre, qu'on avait gentiment renvoyé à ses rosiers, et qui soupirait chaque fois que Soizic parlait de faire médecine ; rien de sa mère ; rien de Soizic elle-même, dix-sept ans depuis avril. Ni s'ils étaient restés. Ni s'ils étaient partis. Il n'y avait pas de lettre, pas de télégramme, pas de poste, et la radio du gouvernement, qui changeait de ville tous les trois jours, ne disait rien de Brest.
 
@@ -37,9 +37,9 @@ Il se força à revenir à la rade. Droite, gauche, point de départ.
 
 ---
 
-À midi et demi, Rousseau vint le relever pour qu'il aille déjeuner : un enseigne d'un an plus jeune, grand, roux, malouin, avec qui il partageait sa chambre et qui ne parlait que de voile. Le carré des officiers du *Volta* était une pièce basse, blanche, aux hublots ouverts sur la jetée, où un ventilateur brassait un air plus chaud que celui du dehors. On y mangeait en manches de chemise depuis l'armistice : le commandant avait dit qu'il ne voyait plus de raison de faire cuire ses officiers dans leurs vareuses, et l'on n'avait pas discuté.
+À midi et demi, Rousseau vint le relever pour qu'il aille déjeuner : un enseigne d'un an plus jeune, grand, roux, malouin, avec qui il partageait sa chambre et qui n'avait que la voile en tête. Le carré des officiers du *Volta* était une pièce basse, blanche, aux hublots ouverts sur la jetée, où un ventilateur brassait un air plus chaud que celui du dehors. On y mangeait en manches de chemise depuis l'armistice : le commandant avait dit qu'il ne voyait plus de raison de faire cuire ses officiers dans leurs vareuses, et l'on n'avait pas discuté.
 
-Ils étaient sept autour de la table. Le canonnier présidait, faute de plus ancien : un lieutenant de vaisseau de Concarneau au visage carré, fils de patron de thonier, qui mangeait vite, parlait peu, et dont on disait qu'il réglait un tir à l'oreille. En face de lui, l'ingénieur mécanicien, un Marseillais rond et chauve, parlait pour deux et tenait ses chaudières pour des personnes. Le médecin du bord, un réserviste de Nancy rappelé en septembre, accoucheur dans le civil et qui ne s'en cachait pas, s'éventait avec le menu. L'officier torpilleur, un lieutenant de vaisseau de Bordeaux, maigre et distrait, qui disait « ma » torpille en parlant de toutes, et l'ingénieur adjoint, un garçon de Saint-Nazaire à peine plus âgé que Jean, écoutaient plus qu'ils ne parlaient. Et, à la place qui faisait face à la porte, Louis Garrec, enseigne de vaisseau comme Jean et officier des transmissions du bord, riait déjà quand il entra.
+Ils étaient sept autour de la table. En l'absence du second, qui déjeunait à son bureau, le canonnier présidait : un lieutenant de vaisseau de Concarneau au visage large et tanné, né dans une famille de thoniers, qui mangeait vite, parlait peu, et dont on disait qu'il réglait un tir à l'oreille. En face de lui, l'ingénieur mécanicien, un Marseillais rond et chauve, parlait pour deux et tenait ses chaudières pour des personnes. Le médecin du bord, un réserviste de Nancy rappelé en septembre, accoucheur dans le civil et qui ne s'en cachait pas, s'éventait avec le menu. L'officier torpilleur, un lieutenant de vaisseau de Bordeaux, maigre et distrait, qui disait « ma » torpille en parlant de toutes, et l'ingénieur adjoint, un garçon de Saint-Nazaire à peine plus âgé que Jean, se contentaient d'écouter. Et, à la place qui faisait face à la porte, Louis Garrec, enseigne de vaisseau lui aussi et officier des transmissions du bord, riait déjà quand Jean entra.
 
 — Kerangal ! Assieds-toi, tu tombes bien. On parie sur Toulon.
 
@@ -53,7 +53,7 @@ Le canonnier leva les yeux de son assiette.
 
 — Je plaisante, Commandant. Enfin, Capitaine.
 
-Depuis cinq jours, c'était le sujet de tous les repas. L'armistice avait été signé le 22 juin avec les Allemands, le 24 avec les Italiens, et il était entré en vigueur le 25 à zéro heure trente-cinq. Jean était de quart cette nuit-là. Il avait écrit dans le journal « cessation des hostilités », puis il était resté un long moment devant ces trois mots. Les télégrammes de l'Amirauté et les postes des marins en avaient appris l'essentiel au bord. La flotte ne serait pas livrée. Elle serait désarmée dans ses ports d'attache du temps de paix, sous le contrôle des commissions allemande et italienne. Celui de la Force de Raid était Brest, et Brest était occupée : l'Amirauté obtiendrait sans doute qu'on aille se faire désarmer à Toulon, en zone libre, entre Français. On en parlait comme d'une maladie dont le diagnostic était posé et dont personne n'osait demander combien de temps elle durerait.
+Depuis cinq jours, c'était le sujet de tous les repas. L'armistice avait été signé le 22 juin avec les Allemands, le 24 avec les Italiens, et il était entré en vigueur le 25 à zéro heure trente-cinq. Jean était de quart cette nuit-là. Il avait écrit dans le journal « cessation des hostilités », puis il était resté un long moment devant ces trois mots. Les télégrammes de l'Amirauté et les postes de TSF de l'équipage en avaient appris l'essentiel au bord. La flotte ne serait pas livrée. Elle serait désarmée dans ses ports d'attache du temps de paix, sous le contrôle des commissions allemande et italienne. Le port d'attache de la Force de Raid était Brest, et Brest était occupée : l'Amirauté obtiendrait sans doute qu'on aille se faire désarmer à Toulon, en zone libre, entre Français. On en parlait comme d'une maladie dont le diagnostic était posé et dont personne n'osait demander combien de temps elle durerait.
 
 — Toulon, ce n'est pas si mal, dit l'ingénieur. Il y a des femmes, il y a du soleil, il y a la bouillabaisse.
 
@@ -75,17 +75,17 @@ Il y eut ce silence qui suit une question que chacun se pose et que personne ne 
 
 — Ou pour venir voir ce qu'on fait de nos bateaux, dit l'ingénieur.
 
-Personne ne répondit. Jean se souvenait des Anglais de l'automne, dans l'Atlantique Nord, quand la Force de Raid chassait les corsaires allemands avec eux : des destroyers gris qu'on croisait dans la brume et qui vous saluaient d'un coup de sirène, des officiers qu'on recevait au carré à Brest et qui buvaient le vin rouge avec une politesse de convalescents. Il parlait leur langue : une gouvernante irlandaise quand il avait sept ans, puis trois étés à Plymouth, chez des amis de son père. Plymouth, en face de Brest, de l'autre côté de la Manche : une ville qui ressemblait à la sienne, en plus rouge et en plus gai, avec une rade, des navires gris et des garçons de son âge qui voulaient entrer dans la marine. Il n'arrivait pas à croire que ces hommes-là viendraient un jour voir ce qu'on faisait de nos bateaux.
+Personne ne répondit. Jean se souvenait des Anglais de l'automne, dans l'Atlantique Nord, quand la Force de Raid chassait les corsaires allemands avec eux : des destroyers gris qu'on croisait dans la brume et qui vous saluaient d'un coup de sirène, des officiers qu'on recevait au carré à Brest et qui buvaient le vin rouge avec une politesse de convalescents. Il parlait leur langue : une gouvernante irlandaise quand il avait sept ans, puis trois étés à Plymouth, chez des amis de son père. Plymouth, en face de Brest, de l'autre côté de la Manche : une ville qui ressemblait à la sienne, en plus rouge et en plus gai, avec une rade, des navires gris et des garçons de son âge qui voulaient entrer dans la marine. Il ne pouvait pas croire que ces hommes-là viendraient un jour voir ce qu'on faisait de nos bateaux.
 
 La porte du carré s'ouvrit. Tout le monde se leva.
 
 — Restez assis, messieurs.
 
-Le capitaine de frégate Jacquinet entra, en chemise blanche lui aussi, la casquette à la main. C'était un homme de quarante-trois ans, mince, le visage hâlé, qui avait l'air d'un professeur de mathématiques et en avait la manière, sans élever la voix, en choisissant ses mots. Il était de Toulon. On disait qu'il avait écrit un traité de tactique dont on n'avait jamais vu un exemplaire à bord. Il prenait ses repas seul, dans son appartement, mais il passait parfois au carré à la fin du déjeuner, une minute ou deux, pour donner une nouvelle ou n'en donner aucune.
+Le capitaine de frégate Jacquinet entra, en chemise blanche lui aussi, la casquette à la main. C'était un homme de quarante-trois ans, mince, le visage hâlé, qui avait l'air d'un professeur de mathématiques et en avait la manière, sans élever la voix, en choisissant ses mots. Il était de Toulon. On disait qu'il avait écrit un traité de tactique dont on n'avait jamais vu un exemplaire à bord. Il prenait ses repas seul, dans sa chambre, mais il passait parfois au carré à la fin du déjeuner, une minute ou deux, pour donner une nouvelle ou n'en donner aucune.
 
 — Rien de nouveau de l'Amirauté, dit-il. L'amiral réunit les commandants demain matin à bord du *Dunkerque*. Nous resterons à quatre heures d'appareillage jusqu'à nouvel ordre. Les permissions de demain soir sont maintenues.
 
-Il regarda Garrec, qui avait l'air d'un écolier.
+Il se tourna vers Garrec, qui prit une mine d'écolier.
 
 — Maintenues, monsieur Garrec. Mais je veux tout le monde à bord à minuit.
 
@@ -101,7 +101,7 @@ Puis il sortit, et le ventilateur reprit tout le bruit de la pièce.
 
 Le commandant le reçut à seize heures, dans sa chambre, une cabine à peine plus grande que celle des officiers, avec un bureau, une couchette, un hublot et une photographie de femme dans un cadre de cuir. Sur le bureau, sous un presse-papier de cuivre, il y avait une liasse de feuilles que Jean reconnut à la première : la sienne, vingt-cinq mots pour Brest, déposés le 21 au bureau de l'officier en second, à faire passer par l'Amirauté si elle le pouvait.
 
-— Asseyez-vous. Elle est revenue, dit Jacquinet. Toutes sont revenues. L'Amirauté ne transmet rien vers la zone occupée, ni pour vous ni pour personne. Les hommes recevront les leurs du second. Celles des officiers, je préférais les rendre moi-même.
+— Asseyez-vous. Elle est revenue, dit Jacquinet. Toutes sont revenues. L'Amirauté ne transmet rien vers la zone occupée, ni pour vous ni pour personne. Les hommes recevront les leurs du second. Celles des officiers, j'ai préféré les rendre moi-même.
 
 Il tendit la feuille. Jean la prit et la plia sans la relire.
 
@@ -111,7 +111,7 @@ Il tendit la feuille. Jean la prit et la plia sans la relire.
 
 Jacquinet resta un moment silencieux, les yeux sur le hublot, où l'on voyait un morceau de jetée et un morceau de ciel.
 
-— Moi non plus, dit-il. Pas de Toulon, je veux dire. Le courrier passe, mais il passe mal. Ce n'est pas une consolation. Je voulais seulement vous dire que je le sais.
+— Moi non plus, dit-il. Pas de Toulon, je veux dire. Toulon n'est pas occupée, et pourtant rien ne vient. Ce n'est pas une consolation. Je voulais seulement vous dire que je le sais.
 
 Il se tut. Jean attendit. Le commandant prit sur son bureau un crayon, le posa, le reprit.
 
@@ -123,7 +123,7 @@ Il se leva, ce qui voulait dire que l'entretien était fini. À la porte, il ajo
 
 ---
 
-Jean écrivit à cinq heures, assis sur sa couchette : la petite table de la chambre était couverte des cartes de l'officier en second. Le hublot donnait à bâbord, sur l'eau, et la lumière y entrait en reflets mobiles qui dansaient au plafond. Il faisait si chaud que la sueur de son poignet gondolait le papier. Il glissa une feuille de buvard sous sa main.
+Jean écrivit à cinq heures, assis sur sa couchette : la petite table de la chambre était couverte des cartes que Rousseau corrigeait. Le hublot donnait à bâbord, sur l'eau, et la lumière y entrait en reflets mobiles qui dansaient au plafond. Il faisait si chaud que la sueur de son poignet gondolait le papier. Il glissa une feuille de buvard sous sa main.
 
 *Mers el-Kébir, le 30 juin 1940.*
 
@@ -137,7 +137,7 @@ Il s'arrêta. Étaient-ils seulement encore rue de la Porte ? Y aurait-il un jan
 
 *Papa, je pense à ce que tu disais quand j'étais petit, qu'un marin n'a qu'une maison, son bord, et que l'autre maison, celle de terre, il faut la mériter en revenant. Je n'avais jamais compris ce que tu voulais dire. Je commence.*
 
-*Maman, je vais à la messe le dimanche. L'aumônier du Dunkerque vient la dire sur le Strasbourg, et nous y allons en canot. Il y a beaucoup de monde depuis un mois. Je prie pour vous, et pour la France, et je ne sais pas toujours dans quel ordre, et je pense que le bon Dieu ne m'en voudra pas.*
+*Maman, je vais à la messe le dimanche. L'aumônier du Strasbourg la dit sur la plage arrière, et nous y allons en canot ; j'y étais encore ce matin. Il y a beaucoup de monde depuis un mois. Je prie pour vous, et pour la France, et je ne sais pas toujours dans quel ordre, et je pense que le bon Dieu ne m'en voudra pas.*
 
 *Soizic, travaille. Même s'il n'y a plus de lycée, même s'il y a des Allemands dans la rue, travaille. Les livres sont toujours là. Tu seras médecin, je te le promets, et tu me soigneras quand je serai vieux et que j'aurai des rhumatismes à force de quarts de nuit. Ne laisse personne te dire que ce n'est pas pour les filles. Ne laisse personne te dire rien, d'ailleurs. Tu as toujours su mieux que nous ce que tu voulais.*
 
@@ -157,7 +157,7 @@ On frappa à la porte. Garrec entra sans attendre la réponse.
 
 ---
 
-Louis Garrec était de Lorient, avait le même âge que Jean, était sorti de l'École dans la même promotion, et ne lui ressemblait en rien. Il était petit, brun, vif, toujours en mouvement, toujours en train de rire de quelque chose ou de quelqu'un, à commencer par lui-même. Il connaissait tous les hommes du bord par leur prénom et tous les bars d'Oran par leur enseigne. Le canonnier disait de lui qu'il ferait un excellent officier le jour où il consentirait à s'ennuyer. En attendant, il avait la meilleure vue de la passerelle, lisait les signaux à bras plus vite que les timoniers, et Jean ne connaissait personne avec qui il aurait préféré prendre un quart de nuit par mauvais temps.
+Louis Garrec était de Lorient, avait le même âge que Jean, était sorti de l'École dans la même promotion, et ne lui ressemblait en rien. Il était petit, brun, vif, toujours en mouvement, toujours en train de rire de quelque chose ou de quelqu'un, à commencer par lui-même. Il connaissait tous les hommes du bord par leur prénom et tous les bars d'Oran par leur enseigne. Le canonnier disait de lui qu'il ferait un excellent officier le jour où il consentirait à s'ennuyer. En attendant, il avait la meilleure vue de la passerelle, lisait les signaux à bras plus vite que les timoniers, et Jean ne voyait personne avec qui il aurait préféré prendre un quart de nuit par mauvais temps.
 
 — Tu écris à ta fiancée ?
 
@@ -173,7 +173,7 @@ Il s'assit sans façon sur la couchette d'en face, celle de Rousseau, et vit l'e
 
 Garrec n'ajouta rien, ce qui lui arrivait rarement : c'était sa manière de dire qu'il comprenait. Ses parents à lui étaient à Lorient, et Lorient aussi était occupée, depuis le 21. Il ne parlait jamais d'eux. Jean ne lui posait pas de questions.
 
-— Écoute, dit Garrec au bout d'un moment. J'ai ma permission pour demain soir. Le patron l'a confirmée.
+— Écoute, dit Garrec au bout d'un moment. J'ai ma permission pour demain soir. Le pacha l'a confirmée.
 
 — Je sais. J'étais là.
 
@@ -193,7 +193,7 @@ Jean regarda l'enveloppe. Il eut une envie violente de la tendre, tout de suite,
 
 — J'y vais demain soir, justement. On dit qu'il y a un nouveau bar rue d'Arzew où la patronne a de la famille à Quimper. Je te rapporterai des nouvelles du diable.
 
-Il se leva et s'étira sous les reflets de l'eau qui dansaient au plafond.
+Il se leva et s'étira, les mains à plat contre le plafond.
 
 — Monte voir les hydravions, dit-il. Ils rentrent. C'est beau.
 
@@ -217,7 +217,7 @@ Le second Loire 130 se posa à son tour. La grue du *Strasbourg* pivota lentemen
 
 Le soleil toucha la crête du Santon. Pendant une minute, la rade entière fut d'un rouge très doux, presque rose, et Jean pensa, sans raison, aux couchers de soleil de son enfance sur la rade de Brest, en août, quand le ciel derrière le goulet devenait de cette couleur-là et que sa mère disait que le temps changerait le lendemain. Puis le soleil passa derrière la montagne, et tout devint bleu.
 
-Sur les cuirassés, on rentrait les couleurs. Les clairons sonnèrent d'un bâtiment à l'autre, et l'appel fit le tour de la rade. Jean et Garrec se mirent au garde-à-vous, face au pavillon du *Volta* qui descendait lentement le long de sa drisse. Les notes traînèrent sur l'eau et se perdirent contre le flanc de la montagne. Puis il n'y eut plus que le silence, et le clapot très léger de la mer contre la coque, et, quelque part sur la jetée, un homme qui chantait en arabe.
+Sur les cuirassés, on rentrait les couleurs. Les clairons sonnèrent d'un bâtiment à l'autre, et l'appel fit le tour de la rade. Jean et Garrec se mirent au garde-à-vous, face au pavillon du *Volta* qui descendait lentement le long de sa drisse. Les notes glissèrent sur l'eau et se perdirent contre le flanc de la montagne. Puis il n'y eut plus que le silence, et le clapot très léger de la mer contre la coque, et, quelque part sur la jetée, un homme qui chantait en arabe.
 
 — Demain, dit Garrec, je te rapporte des nouvelles du diable.
 
