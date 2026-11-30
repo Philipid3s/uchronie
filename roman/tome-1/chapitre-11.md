@@ -121,11 +121,9 @@ Il était à huit milles, en arrière, et pourtant ce fut sous lui. Le golfe ent
 
 Il la vit tout entière, d'un coup, comme on voit une chambre quand quelqu'un ouvre et referme une porte : une ville claire, montée en terrasses sur une colline, avec, tout en haut, des murailles, des tours, une coupole ; en bas, le port, les môles, la longue ligne des façades à arcades et, devant elles, la foule noire des lanternes ; à l'ouest, une lagune immense, plate, qui renvoya la lueur comme un miroir ; à l'est, des bassins réguliers, rectangulaires, des salines, où des formes pâles étaient posées par centaines, immobiles. Il n'eut pas le temps de se demander ce que c'était. La lumière s'éteignit. La ville rentra dans le noir. Il ne lui en resta que la forme, imprimée sur ses yeux, verte et rouge, qui flotta un instant devant lui et s'effaça.
 
-Le souffle arriva ensuite, par en dessous, une poussée sourde qui souleva le Swordfish et le reposa, comme une vague passe sous un canot.
-
 — Attendez les gerbes, dit Gray. Ça met du temps.
 
-Cela tarda. Tom regardait la roche blanche sous la fusée qui descendait. Puis deux gerbes énormes se levèrent sur la pente, au-dessus du replat, en arrière, de la terre, des pierres, du feu, une fumée qui monta et cacha le phare.
+Cela tarda. Tom regardait la roche blanche sous la fusée qui descendait. Puis deux gerbes énormes se levèrent sur la pente, au-dessus du replat, en arrière, de la terre, des pierres, du feu, une fumée qui monta et cacha le phare. Le souffle monta jusqu'à eux, par en dessous, une poussée sourde qui souleva le Swordfish et le reposa, comme une vague passe sous un canot. Bien après, le grondement du départ les rattrapa, venu de la mer.
 
 — Long, dit Gray. Deux cents yards. Gauche, cinquante.
 

@@ -51,9 +51,11 @@ Elle descendait lentement, très blanche, plus blanche que tout ce qu'Efisia ava
 
 Alors le golfe s'alluma.
 
-Ce fut une lumière orange, immense, qui vint de la mer, d'un seul coup, et qui fut partout : sur l'eau, sur les façades de la via Roma, sur les arcades, sur les visages. Efisia vit, le temps d'un souffle, la foule entière autour d'elle, des centaines de visages tournés vers la mer, la bouche ouverte, les yeux agrandis, tous de la même couleur, comme les visages de la Marina le soir du 1er juillet, quand le ciel avait rougi ; et elle vit sa propre main, devant sa bouche, orange. Puis le noir revint. Puis le bruit, énorme, qui ne roula pas sur l'eau comme les coups de la batterie mais arriva d'un bloc, frappa la poitrine, fit trembler les vitres des arcades ; quelque part, une vitrine tomba en éclats.
+Ce fut une lumière orange, immense, qui vint de la mer, d'un seul coup, et qui fut partout : sur l'eau, sur les façades de la via Roma, sur les arcades, sur les visages. Efisia vit, le temps d'un souffle, la foule entière autour d'elle, des centaines de visages tournés vers la mer, la bouche ouverte, les yeux agrandis, tous de la même couleur, comme les visages de la Marina le soir du 1er juillet, quand le ciel avait rougi ; et elle vit sa propre main, devant sa bouche, orange. Puis le noir revint.
 
 Sur le cap, sous l'étoile blanche, la roche se souleva.
+
+Puis, longtemps après l'éclair, le bruit, énorme, qui ne roula pas sur l'eau comme les coups de la batterie mais arriva d'un bloc, frappa la poitrine, fit trembler les vitres des arcades ; quelque part, une vitrine tomba en éclats.
 
 Il y eut un cri dans la foule, un seul, celui d'une femme. Puis d'autres éclairs, de la mer, et d'autres coups, et à chaque fois la ville entière sortait du noir et y retombait, et à chaque fois Efisia voyait les mêmes visages, un peu plus défaits. Elle ne comptait pas. Elle ne pensait pas. Elle regardait le cap, où la fumée blanche montait sous la lumière qui descendait, et où plus rien ne tirait.
 
