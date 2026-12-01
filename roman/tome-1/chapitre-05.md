@@ -19,7 +19,7 @@ Il s'appelait Wilf Dobson, il avait dix-neuf ans, il était de Sunderland, et il
 
 Tom l'avait senti en même temps. Une tiédeur d'abord, sur le front, sur les avant-bras nus, comme lorsqu'on s'approche d'un feu de cheminée. Il l'avait prise pour le reste de la chaleur du jour, que l'acier du pont rendait au soir. Mais le pont, sous ses semelles, était frais. Ce qui chauffait venait d'en haut.
 
-Il leva les yeux. Le ciel avait changé de couleur sans qu'il s'en aperçoive, comme on vieillit. Le bleu profond du zénith avait pâli, puis tourné au rose, et le rose s'épaississait, gagnait vers l'est, vers l'Afrique, vers la Méditerranée, d'un bord à l'autre. Les traits de lumière tombaient encore, mais ils pâlissaient à mesure que le ciel s'allumait, d'une clarté qui ne venait d'aucun soleil. Le Rocher, au-dessus du port, prenait une teinte de chair. Les mâts du *Hood* étaient roses. L'eau de la baie, qui renvoyait tout, était rose aussi, puis ambrée, puis d'un rouge de forge.
+Il leva les yeux. Le ciel avait changé de couleur sans qu'il s'en aperçoive, comme on vieillit. Le bleu profond du zénith avait pâli, puis tourné au rose, et le rose s'épaississait, gagnait vers le sud et vers l'est, vers l'Afrique, vers la Méditerranée, d'un bord à l'autre. Les traits de lumière tombaient encore, mais ils s'effaçaient à mesure que le ciel s'allumait, d'une clarté qui ne venait d'aucun soleil. Le Rocher, au-dessus du port, prenait une teinte de chair. Les mâts du *Hood* étaient roses. L'eau de la baie, qui renvoyait tout, était rose aussi, puis ambrée, puis d'un rouge de forge.
 
 La tiédeur devint une brûlure.
 
@@ -89,11 +89,11 @@ Le Rocher brûlait. Pas la pierre : les broussailles des pentes, les buissons d'
 
 En face, de l'autre côté de la baie, il y avait l'Espagne.
 
-La veille, Tom l'avait vue s'allumer au crépuscule, Algésiras, San Roque, La Línea, les villages des collines, les phares, les voitures sur les routes : des milliers de lumières insouciantes, celles d'un pays qui n'était pas en guerre et qui vivait la nuit comme on la vivait avant. Il avait pensé que c'était le monde d'avant la guerre, intact, allumé, et qu'il n'avait pas le droit d'y aller.
+Chaque soir depuis une semaine, Tom l'avait vue s'allumer au crépuscule, Algésiras, San Roque, La Línea, les villages des collines, les phares, les voitures sur les routes : des milliers de lumières insouciantes, celles d'un pays qui n'était pas en guerre et qui vivait la nuit comme on la vivait avant. Il avait pensé que c'était le monde d'avant la guerre, intact, allumé, et qu'il n'avait pas le droit d'y aller.
 
 Ces lumières-là s'étaient éteintes. À leur place, il y en avait d'autres. La Línea brûlait. Algésiras brûlait. Les collines, derrière, brûlaient d'un bord à l'autre de l'horizon, et le feu montait les pentes de la sierra en longues lignes ondulantes, comme une marée qui monterait à l'envers. L'Espagne n'était pas en guerre. Cela ne lui avait servi à rien. Elle brûlait du même feu que Gibraltar, sous le même ciel, et pour la première fois, Tom se dit qu'il n'y avait plus, de part et d'autre de cette baie, qu'un seul pays.
 
-Il s'assit sur le pont, contre le pied de l'île. L'acier était encore tiède. Il sentait, sous ses paumes, une sorte de gravier fin, des grains durs et ronds qui roulaient sous les doigts. Il en ramassa une poignée et l'approcha de ses yeux. C'étaient de petites perles, de la taille d'un grain de poivre, lisses, vitreuses, sombres. Il y en avait partout : sur le pont, dans les dalots, dans les plis de sa chemise. Il en mit une dans la poche de sa poitrine, sans savoir pourquoi, comme on garde un caillou d'une plage.
+Il s'assit sur le pont, contre le pied de l'île. L'acier était encore tiède. Il sentait, sous ses paumes, une sorte de gravier fin, des grains durs et ronds qui roulaient sous les doigts. Il en ramassa une poignée et l'approcha de ses yeux. C'étaient de petites perles, de la taille d'un grain de poivre, lisses, vitreuses, sombres. Il y en avait partout : sur le pont, dans les dalots, dans les plis de sa chemise. Il en mit une dans sa poche de poitrine, sans savoir pourquoi, comme on garde un caillou ramassé sur une plage.
 
 ---
 
@@ -113,7 +113,7 @@ Tom remonta. Dans la coursive, il croisa des hommes qui portaient un brancard, e
 
 À quatre heures et demie, il était dans le bureau du chiffre.
 
-Il n'aurait pas dû y être. C'était une petite pièce sans hublot, derrière la passerelle, où les officiers du chiffre décodaient les messages à la lueur d'une lampe à abat-jour vert, et où un pilote n'avait rien à faire. Mais l'officier de service était Peter Ashby, un sous-lieutenant de la réserve, ancien étudiant en lettres classiques à Cambridge, avec qui Tom jouait aux échecs depuis Scapa et perdait toujours ; et Ashby, en le voyant passer dans la coursive, l'avait appelé d'un ton si étrange qu'il était entré.
+Il n'aurait pas dû y être. C'était une petite pièce sans hublot, derrière la passerelle, où les officiers du chiffre déchiffraient les messages à la lueur d'une lampe à abat-jour vert, et où un pilote n'avait rien à faire. Mais l'officier de service était Peter Ashby, un sous-lieutenant de la réserve, ancien étudiant en lettres classiques à Cambridge, avec qui Tom jouait aux échecs depuis Scapa et perdait toujours ; et Ashby, en le voyant passer dans la coursive, l'avait appelé d'un ton si étrange qu'il était entré.
 
 Ashby était assis devant sa machine, une feuille à la main. Il avait les yeux rouges et un sourire que Tom ne lui connaissait pas.
 

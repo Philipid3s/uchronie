@@ -5,7 +5,7 @@
 *Elmas et Cagliari, lundi 15 – samedi 20 juillet 1940*
 
 > H.M.S. *ARK ROYAL* — BUREAU DU CHIFFRE — CAHIER D'ÉCOUTE  
-> 17 juillet. 3 h 10. Vers 6 MHz. Morse, en clair, très faible, évanouissements.  
+> 17 juillet. 3 h 10. Vers 6 000 kc/s. Morse, en clair, très faible, évanouissements.  
 > NAS PENSACOLA FLA TO ANY STATION ANY STATION. WASHINGTON SILENT SINCE 2 JULY. NO WORD FROM WEST COAST. MOBILE AND NEW ORLEANS BURNED. HAVE FUEL FOOD WATER FOR 600. ANY STATION ANSWER. K  
 > 3 h 31. Répété une fois. Perdu à 3 h 40.  
 > 3 h 45, 4 h, 4 h 15. Appelé sur la même fréquence. Pas de réponse.
@@ -48,7 +48,7 @@ La main lui fit mal le mardi. Il n'y pensa pas. Le mercredi, elle avait gonflé,
 
 C'est Halloran qui le vit.
 
-Il comptait l'essence, ce soir-là, comme tous les soirs, dans la petite pièce du dépôt où l'on avait rangé les registres italiens à côté des siens. Il comptait maintenant les fûts de la Regia Aeronautica avec ceux de l'*Ark* : les Italiens avaient leur essence à eux, dans des réservoirs enterrés, et l'accord disait qu'elle était à tout le monde, et Halloran avait passé deux jours avec un sergent-major italien à mesurer chaque cuve à la jauge, en notant les chiffres dans deux langues. Tom lui apportait le carnet du hangar. Il le posa sur la table de la main gauche.
+Il comptait l'essence, ce soir-là, comme tous les soirs, dans la petite pièce du dépôt où l'on avait rangé les registres italiens à côté des siens. Il comptait maintenant les cuves de la Regia Aeronautica avec les fûts de l'*Ark* : les Italiens avaient leur essence à eux, dans des réservoirs enterrés, et l'accord disait qu'elle était à tout le monde, et Halloran avait passé deux jours avec un sergent-major italien à mesurer chaque cuve à la jauge, en notant les chiffres dans deux langues. Tom lui apportait le carnet du hangar. Il le posa sur la table de la main gauche.
 
 Halloran le regarda. Puis il regarda la main droite, que Tom tenait contre sa poitrine, enveloppée dans le mouchoir.
 
@@ -126,7 +126,7 @@ Elle réfléchit. Puis elle prit sa main, posa l'index sur la coupure, et le fit
 
 Il comprit *muore*. On n'a pas besoin de savoir une langue pour comprendre ce mot-là.
 
-Elle ne retira pas sa main tout de suite. Elle la laissa là, sur sa poitrine, le temps qu'il comprenne, et elle ajouta, de la même voix plate, sans le quitter des yeux, une phrase plus longue, où il crut entendre *prima*, avant, et *adesso*, maintenant, et un mot qui ressemblait à *sulfamidici*, et de nouveau *si muore*. Elle ne cherchait pas à lui faire peur. Elle ne cherchait pas non plus à le rassurer. Elle lui disait comment étaient les choses, comme un mécanicien vous dit qu'un moteur ne repartira pas. Ce qu'elle disait, à peu près, c'était : avant, on avait un remède pour cela ; maintenant on n'en a plus ; maintenant, de ceci, on meurt. Et elle le disait à un homme de vingt-deux ans qui s'était coupé avec une pince, dans une ville où, depuis trois semaines, on mourait de tout.
+Elle ne retira pas sa main tout de suite. Elle la laissa là, sur sa poitrine, le temps qu'il comprenne, et elle ajouta, de la même voix plate, sans le quitter des yeux, une phrase plus longue, où il crut entendre *prima*, avant, et *adesso*, maintenant, et un mot qui ressemblait à *sulfamidici*, et de nouveau *si muore*. Elle ne cherchait pas à lui faire peur. Elle ne cherchait pas non plus à le rassurer. Elle lui disait comment étaient les choses, comme un mécanicien vous dit qu'un moteur ne repartira pas. Ce qu'elle disait, à peu près, c'était : avant, on avait un remède pour cela ; maintenant on n'en a plus ; maintenant, de ceci, on meurt. Et elle le disait à un homme de vingt-deux ans qui s'était coupé avec une pince, dans une ville où, depuis plus de quinze jours, on mourait de tout.
 
 — *Okay*, dit Tom. *Si muore.* Compris.
 
@@ -170,7 +170,7 @@ Il ne comprit pas, mais il comprit que ce n'était pas drôle.
 
 On le mit dans la salle des hommes, au fond, avec les Anglais.
 
-C'était une longue salle voûtée, au premier étage, avec des lits en deux rangées, des matelas entre les lits, et de hautes fenêtres où brûlaient des bougies dans des goulots de bouteilles. Les marins de l'*Escort* occupaient les lits du fond, sous la dernière fenêtre. Il en restait onze. Les autres étaient sortis, ou à bord, ou dans l'enclos du cimetière, dont ils parlaient entre eux en disant *Bonaria* comme on dit le nom d'une rue. Ils regardèrent arriver Tom avec curiosité, puis avec une sorte de satisfaction, parce qu'il était officier, et qu'il était là pour une coupure à la main, et que cela leur donnait, à eux qui avaient brûlé, une supériorité qu'ils ne se privèrent pas d'exercer.
+C'était une longue salle voûtée, au premier étage, avec des lits en deux rangées, des matelas entre les lits, et de hautes fenêtres où des bougies tenaient dans des goulots de bouteilles. Les marins de l'*Escort* occupaient les lits du fond, sous la dernière fenêtre. Il en restait onze. Les autres étaient sortis, ou à bord, ou dans l'enclos du cimetière, dont ils parlaient entre eux en disant *Bonaria* comme on dit le nom d'une rue. Ils regardèrent arriver Tom avec curiosité, puis avec une sorte de satisfaction, parce qu'il était officier, et qu'il était là pour une coupure à la main, et que cela leur donnait, à eux qui avaient brûlé, une supériorité qu'ils ne se privèrent pas d'exercer.
 
 — Une coupure, sir ?
 
@@ -234,7 +234,7 @@ C'était une copie au crayon, de la petite écriture d'Ashby. Une page du cahier
 
 — Vous leur avez répondu ?
 
-— On a appelé une heure. Ils ne nous ont pas entendus, ou ils n'écoutaient plus. On les a cherchés la nuit suivante sur la même fréquence, à la même heure. Rien. La nuit d'après, rien.
+— On a appelé une demi-heure. Ils ne nous ont pas entendus, ou ils n'écoutaient plus. On les a cherchés la nuit suivante sur la même fréquence, à la même heure. Rien. La nuit d'après, rien.
 
 Il avança un cavalier.
 
@@ -294,17 +294,17 @@ Puis, avec un geste de la main qui voulait dire *beaucoup moins que ça* :
 
 — *Un carretto.*
 
-Il ne comprit pas le mot. Il comprit le geste : quelque chose de bien plus humble qu'un hydravion. Une charrette, apprit-il plus tard. Davies, sur son coude, riait aussi.
+Il ne comprit pas le mot. Il comprit le geste : quelque chose de bien plus humble qu'un hydravion. Une charrette, apprit-il plus tard. Davies, dans son lit, riait aussi.
 
 ---
 
 Pellizzari vint le chercher à midi, avec le camion.
 
-Tom attendit dans la cour, sous les arcades, sa veste de vol sur les épaules, sa main bandée dans une écharpe qu'elle avait nouée elle-même et qu'il ôterait dès qu'il serait hors de vue. Il faisait froid. Plus froid que le jeudi, de deux ou trois degrés : on le sentait dans la pierre des colonnes, qui ne rendait plus rien. Dans la cour, les matelas du jeudi avaient disparu. Il restait des bancs, et sur les bancs des hommes qui attendaient on ne savait quoi, les mains sur les genoux, avec cette patience des gens pour qui le temps a cessé de vouloir dire quelque chose.
+Tom attendit dans la cour, sous les arcades, sa veste de vol sur les épaules, sa main bandée dans une écharpe qu'elle avait nouée elle-même et qu'il ôterait dès qu'il serait hors de vue. Il faisait froid. Plus froid que le jeudi, de deux ou trois degrés : on le sentait dans la pierre des colonnes, qui ne rendait plus rien. Dans la cour, les matelas avaient disparu. Il restait des bancs, et sur les bancs des hommes qui attendaient on ne savait quoi, les mains sur les genoux, avec cette patience des gens pour qui le temps a cessé de vouloir dire quelque chose.
 
 La vieille religieuse passa, sa lanterne à la main. Il la salua. Elle s'arrêta, et elle le regarda de la tête aux pieds, comme sous la voûte, le premier jour. Il lui demanda, en anglais, en montrant l'escalier, puis en faisant le geste d'un pansement qu'on noue :
 
-— Her name ?
+— *Her name?*
 
 La religieuse le considéra un moment, le sourcil levé. Il crut qu'elle n'avait pas compris. Puis elle dit, en détachant les syllabes, comme on dit un nom qu'on ne veut pas voir écorcher :
 

@@ -13,17 +13,17 @@
 
 Le pont d'envol avait été repeint.
 
-On l'avait fait pendant la traversée, en deux nuits, à la lueur des lampes voilées, parce que le commandant Holland ne voulait pas que l'*Ark Royal* entrât chez les Italiens avec les cicatrices de la nuit de feu. Des hommes à genoux avaient gratté les cloques, poncé l'acier, passé le gris. À quatre heures du matin, en traversant le pont vers son appareil, Tom sentait encore la peinture fraîche, qui couvrait presque l'odeur de cendre. Il savait où se trouvaient les plaques neuves sans avoir besoin de les voir. La plus longue était à l'arrière, là où les Swordfish de la 810 avaient brûlé sur leurs roues. Devant l'île, il n'y en avait pas : là, le feu n'avait rien laissé à repeindre. Mais à vingt pas de la porte d'acier, il y avait l'endroit de la rambarde où Wilf Dobson était resté debout, la tête levée, et Tom fit un détour pour ne pas y passer.
+On l'avait fait pendant la traversée, en deux nuits, à la lueur des lampes voilées, parce que le commandant Holland ne voulait pas que l'*Ark Royal* entrât chez les Italiens avec les cicatrices de la nuit de feu. Des hommes à genoux avaient gratté les cloques, poncé l'acier, passé le gris. À quatre heures du matin, en traversant le pont vers son appareil, Tom sentait encore la peinture fraîche, qui couvrait presque l'odeur de cendre. Il savait où se trouvaient les plaques neuves sans avoir besoin de les voir. La plus longue était à l'arrière, là où les Swordfish de la 810 avaient brûlé sur leurs roues. Devant l'île, il n'y en avait pas : là, le pont n'avait pas brûlé. Mais à vingt pas de la porte d'acier, il y avait l'endroit de la rambarde où Wilf Dobson était resté debout, la tête levée, et Tom fit un détour pour ne pas y passer.
 
 Ashby était venu le réveiller à deux heures. Tom ne dormait pas ; personne ne dormait beaucoup à bord depuis Gibraltar, et lui moins que les autres. Le chiffreur s'était assis au pied de sa couchette, dans le noir, comme on s'assoit au chevet d'un malade, et il avait dit :
 
-— C'est fait. L'amiral italien a répondu hier soir. Il est descendu à Cagliari dans la nuit, en voiture, d'un bout à l'autre de l'île. On signe ce soir, à terre. Tu vas atterrir chez des alliés.
+— C'est fait. L'amiral italien a répondu hier soir. Il descend à Cagliari cette nuit, en voiture, d'un bout à l'autre de l'île. On signe ce soir, à terre. Tu vas atterrir chez des alliés.
 
 — Des alliés.
 
 — C'est le mot du signal. Je ne l'ai pas choisi.
 
-Puis, à trois heures, il y avait eu Halloran, dans le hangar, devant les six équipages des derniers Swordfish de l'escadrille, ceux qui étaient restés au hangar le soir du 1er juillet et n'avaient pas brûlé. Il avait parlé sans élever la voix, une carte du golfe punaisée sur une caisse, à la lueur d'une baladeuse. Deux appareils partiraient devant la flotte : lui et Tom. Ils survoleraient le golfe pendant l'entrée, au-dessus de l'écran des destroyers, et surveilleraient la côte. On connaissait l'emplacement des batteries par les dossiers français : le capo Sant'Elia, la pointe de Calamosca, le port. L'accord était fait, mais il fallait des yeux en l'air. Ensuite, Elmas. Les Italiens étaient prévenus. On montrerait les cocardes.
+Puis, à trois heures, il y avait eu Halloran, dans le hangar, devant les six équipages des derniers Swordfish de l'escadrille, ceux qui étaient restés à l'abri le soir du 1er juillet et n'avaient pas brûlé. Il avait parlé sans élever la voix, une carte du golfe punaisée sur une caisse, à la lueur d'une baladeuse. Deux appareils partiraient devant la flotte : lui et Tom. Ils survoleraient le golfe pendant l'entrée, au-dessus de l'écran des destroyers, et surveilleraient la côte. On connaissait l'emplacement des batteries par les dossiers français : le capo Sant'Elia, la pointe de Calamosca, le port. L'accord était fait, mais il fallait des yeux en l'air. Ensuite, Elmas. Les Italiens étaient prévenus. On montrerait les cocardes.
 
 — Douze fusées chacun, dit Halloran. Vous les compterez. Et l'essence, je ne vous la répète pas.
 
@@ -37,7 +37,7 @@ Halloran prit le temps de rouler sa carte.
 
 Le porte-avions avait pris le vent.
 
-On le sentait au pont, qui ne roulait plus, et à l'air, qui arrivait droit de l'avant, frais, chargé de sel et de cette odeur de fumée froide qui ne quittait plus la mer. Tom monta dans son poste. Derrière lui, Gray rangeait ses cartes et sa règle avec les gestes d'un homme qui prépare une salle d'examen ; Nobby Clark vérifiait son poste et les fusées, en les touchant une à une, du bout des doigts, comme un chapelet. Le moteur prit sa voix. Tom laissa chauffer l'huile, l'œil sur l'aiguille de la température, qui montait doucement, et il attendit le signal.
+On le sentait au pont, qui ne roulait plus, et à l'air, qui arrivait droit de l'avant, frais, chargé de sel et de cette odeur de fumée froide qui ne quittait plus la mer. Tom monta dans son poste. Derrière lui, Gray rangeait ses cartes et sa règle avec les gestes d'un homme qui prépare une salle d'examen ; Nobby Clark vérifiait sa radio et les fusées, en les touchant une à une, du bout des doigts, comme un chapelet. Le moteur prit sa voix. Tom laissa chauffer l'huile, l'œil sur l'aiguille de la température, qui montait doucement, et il attendit le signal.
 
 Sur ce pont, il n'y avait que les deux rangées de petites lampes bleues qui en marquaient les bords et qui fuyaient vers l'avant jusqu'à se rejoindre ; et, au milieu, debout face à lui, l'officier d'envol avec ses deux bâtons lumineux. Les bâtons se levèrent, tournèrent, s'abaissèrent vers l'avant. Tom lâcha les freins.
 
@@ -85,13 +85,13 @@ Il vira pour passer au large du cap, à mille pieds. Le phare tournait sous son 
 
 ---
 
-Le premier éclair partit à cinq heures vingt-deux, à l'heure du bord. Gray nota l'heure ; Tom ne la sut que plus tard.
+Le premier éclair partit à cinq heures vingt-deux, à l'heure du bord. Gray la nota ; Tom ne la sut que plus tard.
 
 Il était sur le flanc du promontoire, à droite du phare, un peu plus bas : un éclair orange, bref, plat, qui illumina pendant une fraction de seconde une petite surface de roche et s'éteignit. Puis un deuxième, à côté. Puis quatre ensemble, en ligne, régulièrement espacés, comme les fenêtres d'un train qui passe.
 
 — Flashes, dit Gray. Capo Sant'Elia. Six pièces.
 
-Tom ne répondit pas. Il avait tourné la tête vers la mer, vers l'écran des destroyers, et il compta, sans le vouloir, comme on compte entre l'éclair et le tonnerre. Au huitième, de hautes gerbes blanches se levèrent autour du destroyer de tête, éclairées par en dessous par ses propres feux de route : quatre colonnes d'eau qui restèrent debout un instant, toutes droites, puis retombèrent en pluie sur sa plage avant.
+Tom ne répondit pas. Il avait tourné la tête vers la mer, vers l'écran des destroyers, et il compta, sans le vouloir, comme on compte entre l'éclair et le tonnerre. Au huitième, de hautes gerbes blanches se levèrent autour du destroyer de tête, éclairées d'en bas par ses propres feux de route : quatre colonnes d'eau qui restèrent debout un instant, toutes droites, puis retombèrent en pluie sur sa plage avant.
 
 Derrière lui, Gray dictait, et Nobby tapait déjà sur son manipulateur : *Battery firing from Cape Sant'Elia. Six guns.*
 

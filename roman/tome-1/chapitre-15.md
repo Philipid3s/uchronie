@@ -24,7 +24,7 @@ Le manteau de sa mère était au fond de la malle, sous les draps d'hiver, plié
 
 Efisia le sortit le lundi, à cinq heures du matin, à la lampe. Elle le secoua. Une odeur de naphtaline monta dans la chambre, si forte qu'elle en eut les yeux qui piquaient, et derrière la naphtaline, plus faible, presque rien, il y en avait une autre, qu'elle connaissait mieux que la sienne : le savon de Marseille, la fumée du fourneau, et l'eau de fleur d'oranger que Rita mettait sur ses cheveux le dimanche. Elle resta un moment le manteau dans les bras. Puis elle l'enfila.
 
-Il était trop large aux épaules et trop court aux poignets. Rita était plus petite qu'elle, et plus forte. C'était un manteau de drap brun, acheté d'occasion à la foire du 1er mai, l'année de la naissance de Bonaria, et retourné deux fois, si bien que son endroit avait la couleur d'un ancien envers. Il avait servi aux messes de janvier et aux enterrements. Il n'avait jamais vu un mois d'août.
+Il était trop large aux épaules et trop court aux poignets. Rita était plus petite qu'elle, et plus forte. C'était un manteau de drap brun, acheté d'occasion à la foire du 1er mai, l'année de la naissance de Bonaria, et retourné une fois, si bien que son endroit avait la couleur d'un ancien envers. Il avait servi aux messes de janvier et aux enterrements. Il n'avait jamais vu un mois d'août.
 
 Il faisait cinq degrés dehors, et guère plus dans la cuisine. Efisia l'avait lu le samedi sur le thermomètre de la cour de l'hôpital, que Suor Giuseppina consultait chaque matin en passant, et qui perdait un degré tous les deux ou trois jours depuis la mi-juillet, sans jamais revenir en arrière. Dans la ruelle, chacun était sorti avec ce qu'il avait : les femmes sous deux châles, les hommes dans des vestes de velours de chasse ou des capotes militaires, les vieux enveloppés de couvertures qu'ils tenaient fermées sous le menton. Les enfants portaient des chaussettes de laine dans leurs sandales. Toutes les malles du quartier avaient été vidées en trois jours, et la Marina entière, ce matin-là, sentait l'armoire qu'on ouvre.
 
@@ -44,9 +44,9 @@ La vieille au balai de palmier était au premier rang. Elle n'avait pas de mante
 
 Le cordonnier plia ses lunettes et ne répondit pas. Les gens se détournèrent de l'affiche un à un, sans échanger un mot. La vieille resta devant, sa couverture sur les épaules, et elle continua de lire, ou de faire semblant, à la lueur d'une lanterne que quelqu'un, en partant, avait oubliée sur la marche.
 
-Efisia avait son certificat dans la poche du manteau. Pinna avait signé le samedi ceux de tout le personnel, les sœurs, les infirmières, les brancardiers, le portier, assis à son bureau, d'une plume qui crachait, sans lire, un à un, et il avait dit en rendant la pile qu'il venait de signer deux cents fois le droit de manger, et qu'il n'avait jamais rien signé d'aussi étrange en trente ans de médecine.
+Efisia avait son certificat dans la poche du manteau. Pinna, assis à son bureau, avait signé le dimanche, un à un, sans lire, d'une plume qui crachait, ceux de tout le personnel, les sœurs, les infirmières, les brancardiers, le portier, et il avait dit en rendant la pile qu'il venait de signer deux cents fois le droit de manger, et qu'il n'avait jamais rien signé d'aussi étrange en trente ans de médecine.
 
-Elle descendit vers l'hôpital. Elle ne se retourna pas sur la vieille. Au coin de la ruelle, elle s'arrêta pourtant, et revint sur ses pas, et elle la vit de dos, immobile, la tête levée vers l'affiche ; et elle repartit sans être allée jusqu'à elle, parce qu'elle n'avait rien à lui dire et rien à lui donner, pas encore.
+Elle monta vers l'hôpital. Elle ne se retourna pas sur la vieille. Au coin de la ruelle, elle s'arrêta pourtant, et revint sur ses pas, et elle la vit de dos, immobile, la tête levée vers l'affiche ; et elle repartit sans être allée jusqu'à elle, parce qu'elle n'avait rien à lui dire et rien à lui donner, pas encore.
 
 ---
 
@@ -84,7 +84,7 @@ Efisia resta contre le mur. Elle vit une femme remplir son tablier, le nouer, et
 
 Puis la foule recula.
 
-Elle ne vit pas pourquoi. Un sifflet, peut-être, ou des carabiniers qui arrivaient par la via Manno, ou simplement le blé qui manquait, ou la peur qui revenait. Les gens remontèrent d'un bloc vers le haut de la pente, vers la piazza Yenne, et Efisia se plaqua contre le mur. Ils passèrent devant elle en courant, le souffle court, des sacs sur le dos, des tabliers pleins, des visages qu'elle connaissait, des voisines, la femme du boulanger de la via Sardegna, et quand ils furent passés il ne resta dans les phares du camion que le blé répandu, et le marin sur son marchepied, le fusil toujours levé, et, au milieu de la pente, une forme couchée sur les pavés, qui ne bougeait pas.
+Elle ne vit pas pourquoi. Un sifflet, peut-être, ou des carabiniers qui arrivaient par la via Roma, ou simplement le blé qui manquait, ou la peur qui revenait. Les gens remontèrent d'un bloc vers le haut de la pente, vers la piazza Yenne, et Efisia se plaqua contre le mur. Ils passèrent devant elle en courant, le souffle court, des sacs sur le dos, des tabliers pleins, des visages qu'elle connaissait, des voisines, la femme du boulanger de la via Sardegna, et quand ils furent passés il ne resta dans les phares du camion que le blé répandu, et le marin sur son marchepied, le fusil toujours levé, et, au milieu de la pente, une forme couchée sur les pavés, qui ne bougeait pas.
 
 C'était une femme. On l'avait piétinée.
 
@@ -128,7 +128,7 @@ Il avait maigri encore. On lui avait rasé la tête. Les coupures du calcaire av
 
 — Tu as froid, dit-elle.
 
-— Tout le monde a froid. Ils nous ont donné des couvertures de l'armée. Celle-là, elle a fait l'Albanie. Elle a des trous de mites en forme de l'Albanie.
+— Tout le monde a froid. Ils nous ont donné des couvertures de l'armée. Celle-là, elle a fait l'Albanie. Elle a des trous de mites en forme d'Albanie.
 
 Il sourit. C'était son sourire d'avant, celui qu'il avait pour faire rire Bonaria à table, et Efisia ne s'attendait pas à le revoir ici. Elle tendit le linge au carabinier. Le carabinier défit le nœud, rompit le pain en deux pour voir s'il n'y avait rien dedans, et le fit passer par le guichet du bas. Gigi le prit de la main droite et le posa sur ses genoux, sans y toucher.
 
@@ -142,7 +142,7 @@ Gigi hocha la tête. Il garda les yeux sur le pain, longtemps.
 
 — Un camion de blé. Au largo. Une femme est morte.
 
-Il ne demanda pas qui. Il demanda des nouvelles de leur père, de ses mains, de la maison, de la terrasse. Elle répondit à tout, en sarde, en détachant les mots, tournée vers son oreille droite, et le carabinier, qui ne comprenait pas le sarde, ou faisait semblant, regardait le mur. Gigi raconta qu'un lieutenant de carabiniers était venu la semaine d'avant leur dire qu'un tribunal militaire les jugerait, mais qu'il n'avait pas dit quand, ni lequel, puisqu'il n'y avait plus de tribunal militaire depuis qu'il n'y avait plus de Rome. Un autre disait qu'on les enverrait travailler sur les navires, dans les machines, parce que les Français manquaient de chauffeurs.
+Il ne demanda pas qui. Il demanda des nouvelles de leur père, de ses mains, de la maison, de la terrasse. Elle répondit à tout, en sarde, en détachant les mots, tournée vers son oreille droite, et le carabinier, qui ne comprenait pas le sarde, ou faisait semblant, regardait le mur. Gigi raconta qu'un lieutenant de carabiniers était venu la semaine d'avant leur dire qu'un tribunal militaire les jugerait, mais qu'il n'avait pas dit quand, ni lequel, puisqu'il n'y avait plus de tribunal militaire depuis qu'il n'y avait plus de Rome. Un gardien disait qu'on les enverrait travailler sur les navires, dans les machines, parce que les Français manquaient de chauffeurs.
 
 — Dans les machines, il fait chaud, dit Gigi. Au moins ça.
 
@@ -150,11 +150,11 @@ Puis il se tut. Il passa le pouce de sa main valide sur la croûte du pain, d'un
 
 — Je la vois encore, la nuit. La lumière. Celle qui descendait du ciel, avec son petit parapluie.
 
-Efisia ne répondit pas tout de suite. Elle revit le quai, la foule, l'étoile blanche qui descendait au-dessus du cap et qui tirait du noir la roche du cap.
+Efisia ne répondit pas tout de suite. Elle revit le quai, la foule, l'étoile blanche qui descendait au-dessus du cap et en tirait la roche du noir.
 
 — Je l'ai vue aussi, dit-elle. Du quai.
 
-Gigi releva la tête. Ils restèrent face à face, de part et d'autre des deux grilles, sans rien ajouter. Ils n'en avaient encore jamais parlé. Ils avaient vu la même étoile, chacun de son côté du golfe, et cette étoile était tombée d'un avion qu'on avait entendu passer et que nul n'avait vu. Efisia se demanda, pour la première fois, qui était dans cet avion. Puis le carabinier toussa et dit que c'était l'heure.
+Gigi releva la tête. Ils restèrent face à face, de part et d'autre des deux grilles, sans rien ajouter. Il lui en avait parlé le premier soir ; elle ne lui avait jamais dit qu'elle l'avait vue, elle aussi. Ils avaient vu la même étoile, lui sur le cap, elle sur le quai, et cette étoile était tombée d'un avion qu'on avait entendu passer et que nul n'avait vu. Efisia se demanda, pour la première fois, qui était dans cet avion. Puis le carabinier toussa et dit que c'était l'heure.
 
 ---
 
@@ -210,7 +210,7 @@ Et elle rentra.
 
 Elle s'assit au milieu de la banquette, entre Pellizzari et l'Anglais, le manteau de sa mère serré sur les genoux.
 
-La route suivait le bord de l'étang. On ne voyait de l'eau que son haleine : un mur blanc, à gauche, qui avançait sur la chaussée par bancs, si épais par endroits que Pellizzari ralentissait jusqu'à l'allure d'un homme au pas, et d'où sortaient, de loin en loin, les tiges noires des roseaux brûlés. Il parlait. Il parlait pour trois. Il était de Monfalcone, au fond de l'Adriatique, et il avait un italien du nord, sec, chantant à sa manière, qu'Efisia comprenait sans peine et qui l'amusait malgré elle. Il servait d'interprète, ou il croyait en servir : l'Anglais disait trois mots d'anglais, Pellizzari en rendait vingt en italien, dont dix étaient de lui.
+La route suivait le bord de l'étang. On ne voyait de l'eau que son haleine : un mur blanc, à gauche, qui avançait sur la chaussée par bancs, si épais par endroits que Pellizzari ralentissait jusqu'à l'allure d'un homme au pas, et d'où sortaient, de loin en loin, les tiges noires des roseaux brûlés. Il parlait. Il parlait pour trois. Il était de Monfalcone, au fond de l'Adriatique, et il avait un italien du nord, sec, chantant à sa manière, qu'Efisia comprenait sans peine et qui l'amusait malgré elle. Il servait d'interprète, avec la centaine de mots d'anglais qu'il avait pris en un mois aux mécaniciens de l'*Ark*, ou il croyait en servir : l'Anglais disait trois mots d'anglais, Pellizzari en rendait vingt en italien, dont dix étaient de lui.
 
 Elle apprit ainsi que l'Anglais s'appelait Tom. Qu'il était né à Plymouth, une ville avec un port, des docks, des grues, une rade, *come qui*, disait Pellizzari, comme ici, mais où il pleuvait. Qu'il avait un frère de quinze ans et une mère, dont il n'avait pas de nouvelles, et qu'il ne voulait pas en parler, et Pellizzari le dit aussi : *non ne vuole parlare*. Qu'il trouvait l'italien très beau et très difficile, et que *carretto* était le premier mot qu'il avait cherché dans un dictionnaire.
 
@@ -224,7 +224,7 @@ Le camion s'arrêta au pied d'un grand hangar dont elle ne vit pas le toit, et P
 
 L'Anglais prit une lanterne et descendit la rampe. Elle le suivit.
 
-En bas, sur un ber de bois, reposait une forme sombre. Elle crut d'abord que c'était un bateau : une coque vernie, longue, effilée, avec des flancs bombés comme ceux des barques de pêche de Sant'Elia, et un pont, et un petit poste à l'avant. Puis elle leva la lanterne et vit l'aile. Elle passait au-dessus de la coque, très haut, portée par des mâts et des câbles, et elle s'en allait de chaque côté dans le noir plus loin que la lumière n'allait, et au milieu, au-dessus de tout, posé sur l'aile comme une cloche sur un clocher, il y avait le moteur.
+En bas, sur un ber de bois, reposait une forme sombre. Elle crut d'abord que c'était un bateau : une coque vernie, longue, effilée, avec des flancs bombés comme ceux des barques de pêche de Sant'Elia, et un pont, et un petit poste à l'avant. Puis elle leva la lanterne et vit l'aile. Elle passait au-dessus de la coque, très haut, portée par des mâts et des câbles, et elle s'en allait de chaque côté dans le noir au-delà de la lumière, et au milieu, au-dessus de tout, posé sur l'aile comme une cloche sur un clocher, il y avait le moteur.
 
 — *Cinquecentouno*, dit l'Anglais.
 
@@ -248,7 +248,7 @@ Elle leva la tête vers l'Anglais et lui posa une question, par la bouche de Pel
 
 L'Anglais réfléchit. Il parla longtemps, pour lui, et Pellizzari écouta, en hochant la tête, puis il traduisit, plus court qu'à l'ordinaire, comme s'il ne voulait rien ajouter cette fois.
 
-— Il dit qu'avant, le soir, d'en haut, on voyait tout d'un coup. La ville, l'étang, la mer, les montagnes. Il dit que maintenant on ne voit plus que des lampes. Il dit qu'il les compte.
+— Il dit qu'avant, le soir, d'en haut, on voyait tout à la fois. La ville, l'étang, la mer, les montagnes. Il dit que maintenant on ne voit plus que des lampes. Il dit qu'il les compte.
 
 — Pourquoi ?
 
@@ -268,7 +268,7 @@ C'étaient des gants d'aviateur, en cuir épais, fourrés de laine de mouton, av
 
 Elle les prit. Ils étaient trop grands. Elle y glissa les mains, et les manchettes lui montèrent jusqu'au coude, chaudes, et dedans il y avait encore la chaleur de la poche où il les avait gardés.
 
-Ils rentrèrent par la route de l'étang. Elle ne parla pas. L'Anglais ne parla pas non plus, et Pellizzari, pour une fois, se contenta de siffloter. À la voûte de San Giovanni di Dio, il était dix heures moins cinq. Efisia descendit, se retourna, et dit à l'Anglais, en articulant, le seul mot anglais qu'elle connaissait qui ne fût pas un mot de lit et de douleur :
+Ils rentrèrent par la route de l'étang. Elle ne parla pas. L'Anglais ne parla pas non plus, et Pellizzari, pour une fois, se contenta de siffloter. À la voûte de San Giovanni di Dio, il était dix heures moins cinq. Efisia descendit, se retourna, et dit à l'Anglais, en articulant, les seuls mots anglais qu'elle connût qui ne fussent pas des mots de lit et de douleur :
 
 — *Thank you.*
 

@@ -21,7 +21,7 @@ Il y avait de la lumière dans les collines.
 
 Jean la vit du canot, à mi-chemin entre le *Volta* et la terre, quand il se retourna pour regarder si les autres embarcations suivaient. Elle n'était pas sur la côte : la côte était noire, comme toutes les côtes depuis trois semaines, et l'on ne devinait le quai de Portovesme qu'à une lanterne posée au bout de la jetée. Elle était plus loin, dans l'intérieur, à une dizaine de kilomètres peut-être, sur une pente qu'on ne voyait pas : une grappe de points blancs, nets, fixes, serrés les uns contre les autres, et au-dessus d'eux, très haut, deux points rouges, l'un à côté de l'autre, qui ne bougeaient pas non plus.
 
-Ce n'étaient pas des lanternes. Ni des braises, ni des feux de bivouac. C'étaient des lampes électriques. Jean n'en avait pas vu, à terre, depuis le soir du 1er juillet.
+Ce n'étaient pas des lanternes. Ni des braises, ni des feux de bivouac. C'étaient des lampes électriques. Jean n'avait pas vu de ville allumée depuis le soir du 1er juillet.
 
 — Carbonia, dit à côté de lui le sous-lieutenant Mereu. Les deux rouges, ce sont les chevalements du puits de Serbariu. Avant la guerre, ils portaient des feux pour les avions. Ils les ont rallumés.
 
@@ -57,7 +57,7 @@ On les vit de loin. Une rangée de petites flammes blanches, très vives, posée
 
 C'était un homme de soixante ans, petit, large, en veste de toile et en casquette, avec une lampe de mineur à la main, une lampe à acétylène de cuivre dont la flamme sifflait doucement. Il s'appelait Zuddas. Il était porion au puits de Serbariu depuis l'ouverture, et avant cela à Bacu Abis, et avant cela à Gonnesa, où il était descendu à douze ans. Il regarda les fusiliers dans le fossé, puis les Anglais, puis Jean, avec ses yeux plissés de mineur, qui avaient passé leur vie dans le noir et ne s'étonnaient plus de rien qu'on leur montrait à la lampe.
 
-Il parla avec Mereu longtemps. Mereu traduisait par morceaux, pour Jean, qui traduisait pour le capitaine de corvette, qui hochait la tête, et pour le major des Royal Marines, qui ne hochait rien et notait.
+Il parla avec Mereu longtemps. Mereu traduisait par morceaux, en français, pour le capitaine de corvette, qui hochait la tête, et Jean reprenait en anglais pour le major des Royal Marines, qui ne hochait rien et notait.
 
 Les mineurs ne voulaient pas se battre. Ils ne voulaient pas des Français, ni des Anglais, ni du fédéral. Ils voulaient leurs puits. Les miliciens étaient deux cents, peut-être un peu plus, dans la ville et à la mine, avec le fédéral, quelques officiers de la cohorte, des gens du Parti venus de Cagliari et d'Iglesias. Ils avaient mis des charges dans la salle des machines de Serbariu, sur les pompes d'exhaure et sur le treuil du puits n° 1. Si les pompes s'arrêtaient, l'eau montait dans les galeries ; en trois semaines, le fond serait noyé, et il faudrait un an pour le vider, si l'on y arrivait. Le fédéral l'avait dit lui-même, sur la place, devant la tour : plutôt l'eau que les Anglais.
 
@@ -81,7 +81,7 @@ Jean demanda à en être. Le capitaine de corvette le regarda longtemps.
 
 — Vous n'êtes pas là pour ça.
 
-— Je suis le seul qui parle à la fois à Zuddas, par Mereu, et à vous, Commandant. Si quelque chose se passe sous terre, il faudra que quelqu'un le dise. Et ce sont mes hommes.
+— Zuddas m'a parlé à moi, Commandant. Si quelque chose se passe sous terre, il faudra que quelqu'un puisse le dire aux Anglais. Et ce sont mes hommes.
 
 Le capitaine de corvette ne répondit pas tout de suite. Puis il dit oui, d'un signe de tête, et il ajouta, plus bas :
 
@@ -89,7 +89,7 @@ Le capitaine de corvette ne répondit pas tout de suite. Puis il dit oui, d'un s
 
 À quatre heures et demie, ils entrèrent sous la terre.
 
-La descenderie était une galerie en pente douce, boisée, si basse qu'il fallait marcher courbé, et qui sentait l'eau froide, le bois pourri et une odeur que Jean ne connaissait pas, une odeur minérale, ancienne, qui n'était ni celle de la terre ni celle de la pierre, et que Zuddas appela d'un mot sarde dont Mereu ne trouva pas l'équivalent. Les planches de 1938 avaient été retirées dans la nuit par les mineurs, et entassées sur le côté avec soin. On marchait à la lueur de cinq lampes à acétylène, une pour Zuddas, une pour chacun de ses hommes, posées aux points où la galerie tournait ; entre elles, c'était le noir le plus complet que Jean eût jamais connu, plus complet que celui de la mer, plus complet que celui de la rade de Mers el-Kébir le 4 au soir. Les hommes avançaient en se tenant par le ceinturon. Personne ne parlait. On entendait de l'eau qui tombait goutte à goutte quelque part, très loin, avec une régularité d'horloge.
+La descenderie était une galerie en pente douce, boisée, si basse qu'il fallait marcher courbé, et qui sentait l'eau froide, le bois pourri et une odeur que Jean ne connaissait pas, une odeur minérale, ancienne, qui n'était ni celle de la terre ni celle de la pierre, et que Zuddas appela d'un mot sarde dont Mereu ne trouva pas l'équivalent. Les planches de 1938 avaient été retirées dans la nuit par les mineurs, et entassées sur le côté avec soin. On marchait à la lueur de cinq lampes à acétylène, une pour Zuddas, une pour chacun de ses hommes, portées de loin en loin dans la colonne ; entre elles, c'était le noir le plus complet que Jean eût jamais connu, plus complet que celui de la mer, plus complet que celui de la rade de Mers el-Kébir le 4 au soir. Les hommes avançaient en se tenant par le ceinturon. Personne ne parlait. On entendait de l'eau qui tombait goutte à goutte quelque part, très loin, avec une régularité d'horloge.
 
 Jean pensa au poste central du *Dunkerque*, au cercle des lampes, aux voix qui arrivaient par les écouteurs. Ici, il n'arrivait rien. Le monde, s'il existait encore, était là-haut, à quelques mètres, et on ne l'entendait pas.
 
@@ -137,13 +137,13 @@ Jean baissa le fusil.
 
 Il s'approcha. Il ne voulait pas, et il s'approcha.
 
-Le milicien était couché sur le côté, une joue contre le sol de ciment, les yeux ouverts. Il avait une quarantaine d'années. Il portait la chemise noire, mais par-dessus, une vieille veste de toile de mineur, comme celle de Zuddas, avec des genouillères de cuir usées aux pantalons. Ses mains, qui avaient lâché les fils, étaient des mains de mineur : larges, couturées, avec le charbon incrusté sous la peau des jointures comme un tatouage.
+Le milicien était couché sur le côté, une joue contre le sol de ciment, les yeux ouverts. Il avait une quarantaine d'années. Il portait la chemise noire, mais, par-dessus, une vieille veste de toile de mineur, comme celle de Zuddas, avec des genouillères de cuir usées aux pantalons. Ses mains, qui avaient lâché les fils, étaient des mains de mineur : larges, couturées, avec le charbon incrusté sous la peau des jointures comme un tatouage.
 
 Zuddas le regardait aussi. Il dit un nom, à voix basse. Puis il se signa, lentement, et dit autre chose, que Jean ne comprit pas.
 
 Mereu était arrivé derrière eux. Il resta un moment silencieux avant de traduire.
 
-— Il s'appelait Piras. Il était boiseur au puits n° 2. Il était dans la Milice depuis l'ouverture de la ville. Zuddas dit qu'il le connaît depuis l'âge de quinze ans. Il dit que c'était un bon boiseur.
+— Il s'appelait Piras. Il était boiseur au puits n° 2. Il était dans la Milice depuis l'ouverture de la ville. Zuddas dit qu'il le connaissait depuis que Piras avait quinze ans. Il dit que c'était un bon boiseur.
 
 Jean ne dit rien. Il regardait les mains. Il pensa que cet homme était descendu dans le noir chaque matin, avec une lampe, et qu'il avait voulu, ce matin, noyer le noir où il descendait. Il ne comprenait pas. Il n'essaya pas de comprendre. Il sentit seulement le poids du fusil, qu'il tenait encore d'une main, le long de la jambe, et qui pesait plus qu'un fusil.
 
@@ -215,7 +215,7 @@ Jean garda le registre sous le bras jusqu'au soir. Puis il le donna à Mereu, po
 
 La neige vint la nuit du 27, et ce n'était pas de la neige.
 
-Jean était de quart sur le Monte Sirai, une colline au nord-ouest de la ville, où l'on avait posté une section pour surveiller la route de la côte, et dont le sommet portait des pierres taillées, très anciennes, dont personne, pas même Mereu, ne savait l'âge. Il n'en voyait rien. Il voyait, en bas, les lumières de Carbonia, les réverbères alignés, les deux feux rouges des chevalements, et, plus loin, vers l'ouest, une seule lampe, celle du *Volta*, mouillé devant Portovesme avec les autres, qui gardait un feu à la coupée.
+Jean était de quart sur le Monte Sirai, une colline au nord-ouest de la ville, où l'on avait posté une section pour surveiller la route de la côte, et au sommet de laquelle se dressaient des pierres taillées, très anciennes, dont personne, pas même Mereu, ne savait l'âge. Il n'en voyait rien. Il voyait, en bas, les lumières de Carbonia, les réverbères alignés, les deux feux rouges des chevalements, et, plus loin, vers l'ouest, une seule lampe, celle du *Volta*, mouillé devant Portovesme avec les autres, qui gardait un feu à la coupée.
 
 Il faisait plus froid que les autres nuits. Les hommes s'étaient enroulés dans leurs couvertures, autour d'un brasero de charbon que les mineurs leur avaient monté, et que Le Floc'h nourrissait par petites poignées, avec une économie de Breton. Jean se tenait un peu à l'écart, debout, les mains dans les poches de sa capote.
 
@@ -231,7 +231,7 @@ Il avait tendu la main, lui aussi. Il regardait les grains fondre dans sa paume,
 
 Jean regarda les grains gris dans sa main. Il pensa aux grains de verre qui avaient tinté sur la plage avant du *Volta*, le soir du 1er, et qui brillaient d'une lueur orange en touchant le pont. Ceux-là tombaient du même ciel. Ils ne brillaient plus. Ils étaient froids, mêlés de suie, et ils fondaient. Il ignorait ce que cela annonçait. Il savait seulement que le ciel, depuis vingt-six jours, ne leur avait rien envoyé qui fût bon, et que ceci, qui ressemblait à de la neige sans en être, n'en était pas le dernier.
 
-Le grésil tomba une demi-heure, puis s'arrêta. Au matin, ce qu'on appelait le matin, il n'en restait rien qu'une poussière grise un peu plus mouillée que d'habitude sur les pierres phéniciennes.
+Le grésil tomba une demi-heure, puis s'arrêta. Au matin, ce qu'on appelait le matin, il n'en restait rien qu'une poussière grise un peu plus mouillée que d'habitude sur les pierres anciennes.
 
 ---
 
@@ -241,7 +241,7 @@ Jean était à la caserne de Carbonia, avec Mereu, pour les listes, quand le bri
 
 — Ils disent que le Gennargentu est blanc, dit-il. Depuis hier. Les bergers de Fonni sont descendus avec leurs bêtes. Ils disent qu'il y a de la neige sur le Bruncu Spina, et sur toute la montagne, jusqu'aux châtaigniers.
 
-Personne ne dit rien. Mereu traduisit pour Jean, à voix basse, et ajouta, de lui-même, sans qu'on le lui demande :
+Personne ne dit rien. Mereu traduisit pour Jean, à voix basse, et ajouta, de lui-même :
 
 — Le Gennargentu, c'est à cent kilomètres d'ici, au nord-est. La plus haute montagne de l'île. Il y neige en hiver. En janvier, en février. Jamais en juillet.
 
@@ -249,7 +249,7 @@ Il resta un moment silencieux, puis il dit encore, plus bas :
 
 — C'est par là qu'est parti le fédéral, avec ses camions.
 
-Jean sortit de la caserne. Il traversa la place, où l'on avait emmené les prisonniers dans la matinée, et où il ne restait sur les pavés que des mégots, un calot noir, un bout de corde. Les réverbères brûlaient. La tour de l'horloge marquait une heure dont personne ne se souciait plus. Il alla jusqu'au bout de la rue qui montait vers le nord-est, là où s'arrêtaient les maisons et commençait la nuit, et il regarda dans cette direction, longtemps, comme il avait regardé Oran brûler, le soir du 1er juillet, de la timonerie du *Volta*.
+Jean sortit de la caserne. Il traversa la place, d'où l'on avait emmené les prisonniers dans la matinée, et où il ne restait sur les pavés que des mégots, un calot noir, un bout de corde. Les réverbères brûlaient. La tour de l'horloge marquait une heure dont personne ne se souciait plus. Il alla jusqu'au bout de la rue qui montait vers le nord-est, là où s'arrêtaient les maisons et commençait la nuit, et il regarda dans cette direction, longtemps, comme il avait regardé Oran brûler, le soir du 1er juillet, de la timonerie du *Volta*.
 
 Il n'y avait rien à voir. À cent kilomètres, dans le noir, une montagne était devenue blanche, et personne ne l'avait vue blanchir. On l'avait appris par un fil de cuivre, par la voix d'un carabinier, après coup. Il pensa que c'était ainsi, désormais, qu'on apprendrait ce qui arrivait au monde : de loin, par un fil, quand c'était déjà fait.
 

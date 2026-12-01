@@ -15,13 +15,13 @@ Suor Giuseppina la renvoya chez elle le mardi, à trois heures de l'après-midi,
 
 — Tu dors, dit-elle. Tu manges. Tu reviens demain à six heures. Si je te vois avant, je te fais porter à la chapelle avec les autres, et tu n'auras pas volé ta place.
 
-Efisia descendit avec son père. Antonio avait les mains enveloppées de gaze jusqu'aux poignets, deux gros paquets blancs qu'il tenait devant lui, un peu écartés du corps. Ils ne parlèrent pas. Ils prirent le chemin de la veille, celui de la charrette, à l'envers : la montée de Sant'Anna, le largo Carlo Felice, la via Sardegna. Efisia reconnut la marche, devant l'église, où elle avait senti le pouls s'arrêter. Elle ne ralentit pas. Son père ne pouvait pas savoir que c'était là, et elle ne le lui dit pas.
+Efisia descendit avec son père. Antonio avait les mains enveloppées de gaze jusqu'aux poignets, deux gros paquets blancs qu'il tenait devant lui, un peu écartés du corps. Ils ne parlèrent pas. Ils prirent le chemin de la nuit, celui de la charrette, à l'envers : la montée de Sant'Anna, le largo Carlo Felice, la via Sardegna. Efisia reconnut la marche, devant l'église, où elle avait senti le pouls s'arrêter. Elle ne ralentit pas. Son père ne pouvait pas savoir que c'était là, et elle ne le lui dit pas.
 
-La lumière ne ressemblait à rien. Elle tombait d'un ciel sans soleil, d'un jaune sale, qui ne laissait pas deviner où était l'est, et elle avait la couleur des vieilles photographies de mariage qu'on garde dans les boîtes à biscuits, ce brun doré où les visages ont l'air de morts même quand ils sourient. Il n'y avait plus d'ombre au pied des maisons. Il n'y avait plus d'or au bord des toits. Les rues de Stampace, qui la veille encore se partageaient entre le bleu d'en bas et l'or d'en haut, étaient d'une seule couleur du pavé aux corniches, et Efisia s'aperçut qu'elle marchait la tête basse, comme si quelque chose pesait sur elle d'en haut, alors que rien ne pesait que l'air.
+La lumière ne ressemblait à rien. Elle tombait d'un ciel sans soleil, d'un jaune sale, qui ne laissait pas deviner où était le soleil, et elle avait la couleur des vieilles photographies de mariage qu'on garde dans les boîtes à biscuits, ce brun doré où les visages ont l'air de morts même quand ils sourient. Il n'y avait plus d'ombre au pied des maisons. Il n'y avait plus d'or au bord des toits. Les rues de Stampace, qui la veille encore se partageaient entre le bleu d'en bas et l'or d'en haut, étaient d'une seule couleur du pavé aux corniches, et Efisia s'aperçut qu'elle marchait la tête basse, comme si quelque chose pesait sur elle d'en haut, alors que rien ne pesait que l'air.
 
 Il tombait une poussière grise, si fine qu'on ne la voyait pas tomber : on la voyait posée. Sur les rebords des fenêtres, sur les marches, sur les épaules de son père, sur la gaze de ses mains, qui n'était déjà plus blanche.
 
-Et il y avait le silence. Elle mit longtemps à comprendre ce qui manquait. Ce n'étaient pas les voix ; il y en avait, des portes ouvertes, des gens assis sur les seuils, une femme qui pleurait quelque part, longuement, sans éclat. C'étaient les cigales. Tous les étés de sa vie, de juin à septembre, la ville avait vécu dans leur crépitement, qui montait des jardins du Castello, des pins de Buon Cammino, des figuiers des cours, si continu qu'on ne l'entendait plus, comme on n'entend pas son propre sang. Il s'était tu. Et les martinets, qui tournaient en criant autour des clochers à cette heure-ci, n'étaient nulle part.
+Et il y avait le silence. Elle mit longtemps à comprendre ce qui manquait. Ce n'étaient pas les voix ; il y en avait, des portes ouvertes, des gens assis sur les seuils, une femme qui pleurait quelque part, longuement, sans éclat. C'étaient les cigales. Tous les étés de sa vie, de juin à septembre, la ville avait vécu dans leur crépitement, qui montait des jardins du Castello, des pins de Buon Cammino, des figuiers des cours, si continu qu'on ne l'entendait plus, comme on n'entend pas son propre sang. Il s'était tu. Et les martinets, qui tournaient en criant autour des clochers à cette heure-là, n'étaient nulle part.
 
 ---
 
@@ -85,7 +85,7 @@ En revenant, sur la route de la plage, ils passèrent au pied de la colline. Au-
 
 ---
 
-Le jeudi, le professeur Pinna amputa le vieux Melis.
+Le jeudi seulement, le professeur Pinna put amputer le vieux Melis.
 
 Il le fit à la lueur de quatre lampes-tempête et des cierges de la Semaine sainte, dans la petite salle d'opération du rez-de-chaussée, dont la grande verrière ne laissait plus passer que du brun. Efisia tenait une lampe au-dessus de la table. Il ne lui demanda pas de détourner les yeux. Elle ne les détourna pas.
 
@@ -119,7 +119,7 @@ Les boulangeries de la via Manno et de la Marina n'ouvraient plus qu'une heure l
 
 Et les soldats s'en allaient.
 
-Elle les vit le dimanche matin, en montant à l'hôpital, sur le viale Sant'Avendrace, la grande route qui sortait de la ville vers le Campidano. Ils marchaient en petits groupes, à trois, à cinq, dans la pénombre, vers le nord, leur fusil à l'épaule ou sans fusil, leur paquetage sur le dos. Des réservistes, des garçons des villages qu'on avait rappelés en juin, qui avaient attendu une semaine dans leurs casernes des ordres qui ne venaient pas, et qui rentraient chez eux, à Sestu, à Monastir, à Sanluri, nourrir leurs mères, rentrer le grain, garder les bêtes. Personne ne les arrêtait. Un officier, à la porte d'une caserne, les regardait passer, les mains dans le dos, et ne disait rien ; il n'avait pas de quoi les nourrir. Un des garçons, en passant devant Efisia, souleva son calot, poliment, comme on salue une voisine à la sortie de la messe. Il avait un visage d'enfant sous la poussière. Il chantait à voix basse une chanson de berger, en sarde.
+Elle les vit le dimanche matin, en montant à l'hôpital : ils remontaient le corso Vittorio Emanuele vers le viale Sant'Avendrace, la grande route qui sortait de la ville vers le Campidano. Ils marchaient en petits groupes, à trois, à cinq, dans la pénombre, vers le nord, leur fusil à l'épaule ou sans fusil, leur paquetage sur le dos. Des réservistes, des garçons des villages qu'on avait rappelés en juin, qui avaient attendu une semaine dans leurs casernes des ordres qui ne venaient pas, et qui rentraient chez eux, à Sestu, à Monastir, à Sanluri, nourrir leurs mères, rentrer le grain, garder les bêtes. Personne ne les arrêtait. Un officier, à la porte d'une caserne, les regardait passer, les mains dans le dos, et ne disait rien ; il n'avait pas de quoi les nourrir. Un des garçons, en passant devant Efisia, souleva son calot, poliment, comme on salue une voisine à la sortie de la messe. Il avait un visage d'enfant sous la poussière. Il chantait à voix basse une chanson de berger, en sarde.
 
 Peppino, le fils du marchand de poisson, vint la trouver le même jour à la porte de l'hôpital. Il était allé aux salines du Molentargius, avec son père, à la charrette, pour voir s'il restait du sel à prendre, ou du poisson dans les canaux. Il n'y avait ni l'un ni l'autre. Il y avait les flamants.
 
@@ -249,7 +249,7 @@ Sportiello, de La Maddalena, par la radio de la base. On ne savait pas ce qu'il 
 
 Elle passa devant Sant'Efisio. La porte de l'église était ouverte. Une lueur de cierges tremblait au fond, dans la nef, là où le saint attendait dans sa niche avec son casque à plumes et sa palme. Elle ne s'arrêta pas. Elle n'avait toujours rien à lui dire, et elle ne voulait pas qu'il croie qu'elle venait lui demander quelque chose.
 
-À la maison, Gigi était déjà là. Il était en uniforme, la vareuse boutonnée, et il redressait sa bicyclette contre le mur de la ruelle.
+À la maison, Gigi était déjà là. Il était en uniforme, la vareuse boutonnée, et il écartait sa bicyclette du mur de la ruelle.
 
 — On rappelle tout le monde à la batterie, dit-il. Le lieutenant a fait passer l'ordre au port. Toutes les permissions. Je monte.
 

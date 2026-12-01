@@ -137,7 +137,7 @@ Efisia ne saisissait pas un mot. Les mots ne comptaient pas. Elle voyait ses mai
 
 Ce fut Suor Giuseppina qui parla.
 
-Elle traversa la cour de son pas rapide, les ailes de sa cornette tremblant, et elle s'adressa au Français en français. Efisia ne l'avait jamais entendue parler une autre langue que l'italien, le sarde et le latin de la chapelle. Elle l'entendit, cette fois, parler la langue de l'officier, sans hésiter, avec un accent qu'Efisia trouva étrange, et l'officier se tourna vers elle avec un soulagement si visible qu'il en devint presque un enfant. Ils parlèrent vite. La religieuse posa deux ou trois questions. Il répondit. Elle hocha la tête.
+Elle traversa la cour de son pas rapide, les ailes de sa cornette tremblant, et elle s'adressa au Français en français. Efisia ne l'avait jamais entendue parler une autre langue que l'italien, le sarde et le latin de la chapelle. Elle l'entendit, cette fois, parler la langue de l'officier, sans hésiter, d'une voix qu'Efisia ne lui connaissait pas, et l'officier se tourna vers elle avec un soulagement si visible qu'il en devint presque un enfant. Ils parlèrent vite. La religieuse posa deux ou trois questions. Il répondit. Elle hocha la tête.
 
 — Ce sont les marins du navire anglais, dit-elle à Efisia. Celui qui a brûlé. Leur bateau a été touché par la batterie, et ce lieutenant les a repêchés. Il y en a dix-sept. Les médecins de leur flotte sont débordés, leurs infirmeries sont pleines, et nous sommes l'hôpital le plus proche du port. Il demande si nous pouvons les prendre.
 
@@ -163,23 +163,23 @@ Elle le fit comme elle avait soigné ceux de la Marina, avec les mêmes gestes, 
 
 Le garçon blond de la charrette s'appelait Davies. Elle le lut sur la plaque qu'il portait au cou, sur une ficelle, et elle l'appela ainsi, *Davies*, en prononçant mal, et il ouvrit les yeux. Il avait dix-huit ans peut-être. Il était brûlé aux bras et au cou, pas très profondément, et il avait un éclat dans la cuisse qu'Atzeni retira à midi. Il parlait sans arrêt, à voix basse, et ce qu'il disait n'avait pas le son de l'anglais des autres. C'était une langue plus chantante, plus ronde, avec des sons qu'elle n'avait jamais entendus.
 
-L'officier français passait dans la salle. Il était resté. Il allait d'un Anglais à l'autre, se penchait, écoutait, répondait en anglais, et transmettait à Suor Giuseppina, en français, ce qu'ils demandaient. De l'eau. Une couverture. Est-ce que le second maître Untel était vivant. Est-ce qu'on avait retrouvé Untel. Efisia ne lui adressait pas la parole. Elle se servait de lui comme d'un outil qu'on prend sur une table et qu'on repose, et elle le reposait le plus vite possible.
+L'officier français passait dans la salle. Il était resté. Il allait d'un Anglais à l'autre, se penchait, écoutait, répondait en anglais, et transmettait à Suor Giuseppina, en français, ce qu'ils demandaient. De l'eau. Une couverture. Est-ce que le second-maître Untel était vivant. Est-ce qu'on avait retrouvé Untel. Efisia ne lui adressait pas la parole. Elle se servait de lui comme d'un outil qu'on prend sur une table et qu'on repose, et elle le reposait le plus vite possible.
 
 Il s'arrêta au lit de Davies, écouta un moment, et dit quelque chose à la religieuse. Suor Giuseppina traduisit.
 
 — Il dit que ce n'est pas de l'anglais. C'est du gallois. Une langue du pays de Galles, que les Anglais ne parlent pas. Le garçon dit une prière que sa mère lui a apprise.
 
-Davies priait dans une langue que ses propres camarades ne comprenaient pas. Efisia pensa au soir du 2 juillet, dans la pièce du fond, quand elle avait dit les choses à Gigi en sarde. *Il y avait des choses qu'on ne pouvait pas dire en italien.* Elle ne voulut pas le penser. Elle le pensa quand même. Elle versa de l'huile sur le cou du garçon et passa au lit suivant.
+Davies priait dans une langue que ses propres camarades ne comprenaient pas. Efisia pensa au soir du 2 juillet, sur le seuil de la maison, quand elle avait dit les choses à Gigi en sarde. *Il y avait des choses qu'on ne pouvait pas dire en italien.* Elle ne voulut pas le penser. Elle le pensa quand même. Elle versa de l'huile sur le cou du garçon et passa au lit suivant.
 
 ---
 
 Elle lui parla une seule fois, et ce fut pour le chasser.
 
-C'était en début d'après-midi, dans le couloir, devant la salle des hommes. L'officier était sorti de chez les Anglais, et il s'était arrêté devant la porte du fond, celle que gardaient les carabiniers, et il regardait à l'intérieur, les lits des miliciens, les matelas, les têtes bandées. Il regardait Gigi. Efisia vit qu'il avait compris qui étaient ces hommes, et d'où ils venaient, et ce qu'ils avaient fait. Elle vit qu'il ne détournait pas les yeux. Elle ne sut pas ce qu'elle détestait le plus : qu'il regarde, ou qu'il ait l'air d'avoir de la peine.
+C'était en début d'après-midi, dans le couloir, devant la salle des hommes. L'officier était sorti de chez les Anglais, et il s'était arrêté devant la porte du fond, celle que gardaient les carabiniers, et il regardait à l'intérieur, les lits des miliciens, les matelas, les têtes bandées. Il regardait Gigi. Efisia vit qu'il avait compris qui étaient ces hommes, et d'où ils venaient, et ce qu'ils avaient fait. Elle vit qu'il ne détournait pas les yeux. Elle ne sut pas ce qu'elle détestait le plus : qu'il regardât, ou qu'il eût l'air d'avoir de la peine.
 
 Elle se planta devant lui, entre lui et la porte.
 
-Il la regarda. Il vit ses avant-bras bandés, ses cheveux coupés court sur la tempe, son tablier taché. Il dit quelque chose en français, à mi-voix, très poliment. Elle ne comprit que deux mots. *Désolé. Mademoiselle.* Il les dit comme s'il les avait déjà dits beaucoup de fois, récemment, et qu'il n'y croyait plus guère.
+Il la regarda. Il vit ses avant-bras bandés, ses cheveux coupés court sur la tempe, son tablier taché. Il dit quelque chose en français, à mi-voix, très poliment. Elle ne comprit que deux mots. *Désolé. Mademoiselle.* Il les dit comme s'il les avait déjà dits beaucoup de fois, récemment, et qu'il n'y crût plus guère.
 
 Alors elle lui parla. En italien d'abord, puis en sarde, quand l'italien ne suffit plus. Elle lui dit qu'il n'avait rien à faire là. Elle lui dit que les Français avaient bombardé sa ville moins de trois semaines plus tôt, et qu'elle avait recousu un enfant de six ans, et qu'ils revenaient maintenant avec des cuirassés et du blé, et qu'on devait leur dire merci. Elle lui dit que son frère était derrière cette porte, sourd, le bras cassé, prisonnier, et que c'étaient leurs canons. Elle lui dit que la charrette dans laquelle il avait amené ses Anglais était celle où sa mère était morte. Elle le dit vite, à voix basse, sans crier, parce qu'on ne crie pas dans un couloir d'hôpital, et elle sentit en le disant que ce n'était pas à lui qu'elle le disait, ou pas seulement ; qu'il était, voilà tout, le seul Français qu'elle avait sous la main. Elle le dit quand même. Elle le dit jusqu'au bout.
 
@@ -239,7 +239,7 @@ Efisia regardait les hommes qui maniaient les cordes. Elle le vit parmi eux.
 
 Il était au bout de la fosse, avec des marins français, en tenue propre cette fois, rasé, et il tenait une corde, et il descendait un cercueil anglais avec les autres, en comptant à mi-voix pour que les gestes aillent ensemble. Il ne la vit pas. Elle ne détourna pas les yeux. Elle le regarda poser le cercueil au fond, retirer la corde, se redresser, se mettre au garde-à-vous avec les autres, face à la fosse.
 
-Elle pensa qu'il avait amené ces hommes-là, la veille, dans la charrette de Peppino, et qu'il les avait repêchés dans la mer, et qu'il les enterrait maintenant. Elle pensa à Gigi, sourd dans son lit, entre deux carabiniers. Elle pensa à Raimondo de Quartu, qui était dans l'un des cercueils au drapeau tricolore, et qui avait tiré sur ces Anglais-là. Ils étaient côte à côte, maintenant, dans la terre de Bonaria, à cinquante pas de sa mère.
+Elle pensa qu'il avait repêché dans la mer ces hommes-là et leurs camarades, qu'il avait amené les vivants, la veille, dans la charrette de Peppino, et qu'il enterrait maintenant les morts. Elle pensa à Gigi, sourd dans son lit, entre deux carabiniers. Elle pensa à Raimondo de Quartu, qui était dans l'un des cercueils au drapeau tricolore, et qui avait tiré sur ces Anglais-là. Ils étaient côte à côte, maintenant, dans la terre de Bonaria, à cinquante pas de sa mère.
 
 La terre, elle, ne faisait pas de différence.
 

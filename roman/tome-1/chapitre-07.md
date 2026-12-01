@@ -24,7 +24,7 @@
 
 L'ordre vint du *Dunkerque* à deux heures de l'après-midi, par le projecteur.
 
-Le Bihan le lut à mesure, à voix basse, sans quitter des yeux les éclats qui battaient au flanc de la tour-passerelle, à huit cents mètres. *Amiral à tous bâtiments. Désigner d'urgence officiers parlant couramment anglais. Les diriger sur* Dunkerque *avec sac pour trois jours.* Le projecteur se tut. Le timonier tendit la feuille à Jean, qui la porta au commandant, et le commandant la lut deux fois, comme il lisait tout.
+Le Bihan le lut à mesure, à voix basse, sans quitter des yeux les éclats qui battaient au flanc de la tour-passerelle, à huit cents mètres. *Amiral à tous bâtiments. Désigner d'urgence officiers parlant couramment anglais. Les diriger sur* Dunkerque *avec sac pour trois jours.* Le projecteur se tut. Le Bihan tendit la feuille à Jean, qui la porta au commandant, et le commandant la lut deux fois, comme il lisait tout.
 
 — Vous parlez anglais, dit-il. Cela se sait, à bord.
 
@@ -44,11 +44,11 @@ Puis, alors que Jean saluait déjà :
 
 La baleinière traversa la rade à l'aviron, parce qu'on gardait l'essence des vedettes.
 
-Depuis le matin, le ciel était passé du cuivre au bronze, à cette couleur des cloches anciennes que la pluie a verdies par endroits, et la lumière qui en tombait était si faible, si égale, que les choses semblaient éclairées de l'intérieur, chacune par sa propre lueur fatiguée. La poussière grise descendait toujours. Elle s'était posée sur l'eau en une peau mince qui ne se rompait pas sous les avirons : les pelles y entraient et en ressortaient sans un éclat, et derrière l'embarcation la peau se refermait, lente, comme une étoffe qu'on lisse. La mer ne brillait plus. De tout ce que Jean avait vu depuis deux jours, rien ne le troublait autant : une mer de juillet, à deux heures de l'après-midi, qui ne renvoyait rien.
+Depuis le matin, le ciel était passé du cuivre au bronze, à cette couleur des cloches anciennes que la pluie a verdies par endroits, et la lumière qui en tombait était si faible, si égale, que les choses semblaient éclairées de l'intérieur, chacune par sa propre lueur fatiguée. La poussière grise descendait toujours. Elle s'était posée sur l'eau en une peau mince qui ne se rompait pas sous les avirons : les pelles y entraient et en ressortaient sans un éclat, et derrière l'embarcation la peau se refermait, lente, comme une étoffe qu'on lisse. La mer ne brillait plus. De tout ce que Jean avait vu depuis la veille, rien ne le troublait autant : une mer de juillet, à deux heures de l'après-midi, qui ne renvoyait rien.
 
 Les six hommes nageaient sans parler. Le patron de la baleinière, un quartier-maître de Sète, tenait la barre et donnait la cadence à mi-voix. Ils passèrent sous l'arrière du *Mogador*, où des hommes, assis sur des planches suspendues le long de la coque, grattaient la peinture brûlée, et l'on entendait leurs grattoirs racler la tôle avec un bruit de cigales, le seul qui rappelât l'été. Ils longèrent la *Provence*. Puis la masse du *Dunkerque* monta devant eux et emplit le ciel.
 
-Jean connaissait ce navire depuis toujours, ou presque. Il l'avait vu sortir de la forme du Salou, à Brest, à l'automne 1935 : il avait dix-sept ans, il était descendu avec son père et Soizic sur les quais de Recouvrance pour voir passer, au fond de la Penfeld, entre les ateliers de l'arsenal, cette coque immense que les remorqueurs tiraient vers la rade, et son père avait dit qu'on n'avait rien construit d'aussi beau à Brest depuis vingt ans. Soizic, qui avait douze ans, avait demandé si on la laisserait monter dessus. On avait ri. Cinq ans plus tard, le navire était là, au-dessus de lui, ses flancs gris brûlés par plaques jusqu'au liston, ses deux tourelles de l'avant tournées vers le Santon calciné, et il était à présent la seule chose de Brest que Jean pût toucher.
+Jean connaissait ce navire depuis toujours, ou presque. Il l'avait vu sortir de la forme du Salou, à Brest, à l'automne 1935 : il avait dix-sept ans, il était descendu avec son père et Soizic sur les quais de Recouvrance pour voir passer, au fond de la Penfeld, entre les ateliers de l'arsenal, cette coque immense que les remorqueurs tiraient vers la rade, et son père avait dit qu'on n'avait rien construit d'aussi beau à Brest depuis vingt ans. Soizic, qui avait douze ans, avait demandé si on la laisserait monter dessus. On avait ri. Cinq ans plus tard, le navire était là, au-dessus de lui, ses flancs gris brûlés par plaques jusqu'au liston, ses deux tourelles quadruples tournées vers le Santon calciné, et il était à présent la seule chose de Brest que Jean pût toucher.
 
 Il posa la main sur la coque en accostant l'échelle. La tôle était tiède.
 
@@ -74,7 +74,7 @@ Jean comprit, au bout d'une heure, ce qu'était cette pièce.
 
 Le monde y arrivait encore. Partout ailleurs, sur le pont, à la passerelle, dans la rade, le monde s'était retiré : on ne voyait plus que la montagne noire, la ville qui fumait, et ce ciel de bronze qui ne laissait rien passer. Ici, sous le blindage, dans ces cercles de lampe, il revenait par les écouteurs, en signaux, en mots, en appels, et les six hommes penchés sur leurs tables le recueillaient au crayon, lettre à lettre, comme on recueille une eau rare. On lui tendit un casque. Il écouta.
 
-C'était comme d'entrer dans un port par temps de brume. Il se rappela les nuits d'hiver à l'entrée du goulet de Brest, quand le brouillard tombait si épais qu'on ne voyait plus l'étrave depuis la passerelle, et qu'on entendait autour de soi, sans rien voir, les cornes des cargos, les cloches des bouées, le sifflet d'un remorqueur, un appel à la voix, très proche ou très loin, on ne savait pas. Il y avait ici le même désordre et la même absence. Des sifflements montaient et descendaient. Un grésillement couvrait tout, puis s'écartait, et dans l'intervalle passait une suite de signaux, nette, rapide, *taah-ti-taah*, qui disait un indicatif, une position, un nom de navire, et se noyait. Des voix, aussi, par moments, sur les fréquences de la phonie : un homme qui répétait le même mot en espagnol ; une femme, en italien, très faible, qui s'arrêta au milieu d'une phrase.
+C'était comme d'entrer dans un port par temps de brume. Il se rappela les nuits d'hiver à l'entrée du goulet de Brest, quand le brouillard tombait si épais qu'on ne voyait plus l'étrave depuis la passerelle, et qu'on entendait autour de soi, sans rien voir, les cornes des cargos, les cloches des bouées, le sifflet d'un remorqueur, un appel à la voix, très proche ou très loin, on ne savait pas. Il y avait ici le même désordre et la même absence. Des sifflements montaient et descendaient. Un grésillement couvrait tout, puis s'écartait, et dans l'intervalle passait une suite de signaux, nette, rapide, *taah-ti-taah*, qui disait un indicatif, une position, un nom de navire, et se perdait. Des voix, aussi, par moments, sur les fréquences de la phonie : un homme qui répétait le même mot en espagnol ; une femme, en italien, très faible, qui s'arrêta au milieu d'une phrase.
 
 Le second-maître lui montra sur le cahier d'écoute ce qu'on avait reçu depuis le matin. Londres, par fragments. Malte, en clair, à une heure de l'après-midi : le port en feu, on demandait des médicaments à tout navire britannique, comme si un navire britannique avait pu en apporter. Des appels de navires en mer, des cargos, des pétroliers, qui donnaient leur position dans l'Atlantique et dans le golfe de Gascogne et demandaient qu'on vienne. Personne n'était venu.
 
@@ -150,11 +150,11 @@ Les six hommes, sous leurs lampes, écrivaient tout. Ils ne pouvaient rien pour 
 
 C'était l'heure où le soleil aurait dû se lever. Il l'avait calculée, à la passerelle du *Volta*, à chaque quart du matin depuis l'automne. Il sortit par une porte de la plage arrière et ne vit rien.
 
-Il se dit que ses yeux, après les lampes du poste central, n'étaient pas faits au noir, et il attendit. Ils se firent. Ils ne trouvèrent pas grand-chose de plus. Le ciel n'était qu'une masse sombre, sans étoiles et sans lune, d'un brun qui touchait au noir sans y tomber tout à fait : il en descendait une clarté très faible, sans source, à peine suffisante pour séparer la mer du ciel et le navire de la mer. À l'est, sur l'autre rive, Oran rougeoyait encore. Ce n'étaient plus des flammes. C'étaient des braises, des centaines, éparses sur la pente où la ville avait été, comme les feux d'un campement immense dont tout le monde serait parti. Le Santon, au-dessus de la rade, n'avait plus de forme. On le devinait à ce qu'il cachait.
+Il se dit que ses yeux, après les lampes du poste central, n'étaient pas faits au noir, et il attendit. Ils se firent. Ils ne trouvèrent pas grand-chose de plus. Le ciel n'était qu'une masse sombre, sans étoiles et sans lune, d'un brun qui touchait au noir sans y tomber tout à fait : il en descendait une clarté très faible, sans source, à peine suffisante pour séparer la mer du ciel et le navire de la mer. À l'est, sur l'autre rive, Oran rougeoyait encore. Ce n'étaient plus des flammes. C'étaient des braises, des centaines, éparses sur la pente où s'étageait la ville, comme les feux d'un campement immense dont tout le monde serait parti. Le Santon, au-dessus de la rade, n'avait plus de forme. On le devinait à ce qu'il cachait.
 
 Il faisait chaud encore, d'une chaleur moite, sans air. La poussière tombait. Il la sentait se poser sur ses mains, sur ses cils.
 
-Il y avait du monde sur la plage arrière. Des officiers, des hommes, en rangs, tête nue, sans bruit. Personne ne l'avait prévenu ; il comprit en voyant, le long de la coupée, le canot à moteur du bord chargé de formes longues sous des pavillons, et un aumônier en surplis, debout à l'arrière, une lanterne à ses pieds. On allait immerger les morts.
+Il y avait du monde sur la plage arrière. Des officiers, des hommes, en rangs, tête nue, sans bruit. Personne ne l'avait prévenu ; il comprit en voyant, le long de la coupée, le canot à moteur du bord chargé de corps sous des pavillons, et un aumônier en surplis, debout à l'arrière, une lanterne à ses pieds. On allait immerger les morts.
 
 On les immergeait partout, ce matin-là, à la même heure. Il le vit à des lanternes qui bougeaient sur les autres bâtiments, et aux feux de poupe qui s'allumaient l'un après l'autre sur les contre-torpilleurs : ils appareillaient, ils allaient porter leurs morts et ceux des grands navires au-delà de la pointe, en eau profonde, puisque la terre brûlait encore. Le canot du *Dunkerque* déborda et s'éloigna vers l'un d'eux, la lanterne de l'aumônier oscillant sur l'eau, et Jean le suivit jusqu'à ce qu'il ne fût plus qu'un point jaune parmi d'autres.
 
@@ -232,7 +232,7 @@ On le fit monter à la passerelle de l'amiral, et Jean les suivit, parce que per
 
 Il était midi, et c'était la nuit.
 
-Il l'avait su, il l'avait vu venir heure par heure depuis l'aube manquée, et pourtant cela le saisit, là-haut, à trente mètres au-dessus de l'eau, quand il sortit sur l'aileron. Il n'y avait pas de soleil, pas de ciel, pas de jour. Il y avait une obscurité brune, épaisse et tiède, d'où tombait cette clarté sans source qu'il avait connue à l'aube, à peine plus forte, la clarté d'une nuit de pleine lune sous un voile de nuages : assez pour voir les formes, jamais les couleurs. La rade était là, en dessous, d'un gris de plomb. Les navires y étaient posés, en ligne, l'arrière à la jetée, comme ils l'avaient toujours été, des masses plus sombres sur le sombre. Des lanternes bougeaient sur leurs ponts, minuscules. Plus loin, les feux du *Foxhound*, devant la passe, étaient les seules lumières franches de toute la baie, et l'on aurait dit qu'ils éclairaient le monde.
+Il l'avait su, il l'avait vu venir heure par heure depuis l'aube manquée, et pourtant cela le saisit, là-haut, à trente mètres au-dessus de l'eau, quand il sortit sur l'aileron. Il n'y avait pas de soleil, pas de ciel, pas de jour. Il y avait une obscurité brune, épaisse et tiède, d'où tombait cette clarté sans source qu'il avait connue à l'aube, à peine plus forte, la clarté d'une nuit de pleine lune sous un voile de nuages : assez pour séparer les masses, jamais pour rendre une couleur. La rade était là, en dessous, d'un gris de plomb. Les navires y étaient posés, en ligne, l'arrière à la jetée, comme ils l'avaient toujours été, des masses plus sombres sur le sombre. Des lanternes bougeaient sur leurs ponts, minuscules. Plus loin, les feux du *Foxhound*, devant la passe, étaient les seules lumières franches de toute la baie, et l'on aurait dit qu'ils éclairaient le monde.
 
 Holland resta longtemps sans parler, les mains sur la rambarde.
 
@@ -280,7 +280,7 @@ Le *Foxhound* revint à six heures du soir.
 
 On le vit, comme la veille, à ses feux. Il y avait sur son mât une marque de vice-amiral, éclairée par le projecteur, et sur la plage arrière du *Dunkerque* tout l'état-major attendait, en tenue, aligné à la coupée, avec la garde et le clairon. Jean était au bout de la ligne, à l'endroit où l'on met les enseignes. Il vit la vedette de l'amiral revenir du destroyer, et, à l'arrière, debout, un petit homme qui riait de quelque chose avec Holland, assis près de lui. On disait à l'état-major que l'amiral anglais riait volontiers. C'était lui.
 
-L'amiral Somerville monta l'échelle vite, comme un homme qui a l'habitude d'être en retard. Le clairon sonna. L'amiral Gensoul l'attendait en haut. Ils se saluèrent, se serrèrent la main, et descendirent ensemble vers le salon, suivis de Holland, de Dufay, du chef d'état-major, de deux officiers anglais. La porte se referma. Jean ne fut pas appelé.
+L'amiral Somerville monta l'échelle vite, comme un homme qui a l'habitude d'être en retard. Le clairon sonna. L'amiral Gensoul l'attendait en haut. Ils se saluèrent, et descendirent ensemble vers le salon, suivis de Holland, de Dufay, du chef d'état-major, de deux officiers anglais. La porte se referma. Jean ne fut pas appelé.
 
 ---
 
@@ -292,7 +292,7 @@ Ils ne parlèrent pas de l'amiral, ni de Londres, ni de Toulon. Ils parlèrent d
 
 Au-dessus d'eux, dans la superstructure de l'arrière, à un hublot du salon de l'amiral, une lampe brillait.
 
-C'était la seule lumière du *Dunkerque*. On ne la voyait que de la plage arrière, en levant les yeux : un rond jaune, petit, posé dans la masse obscure du navire, et dans ce rond, de temps en temps, passait une ombre, quelqu'un qui se levait, ou qui marchait, ou qui se penchait sur une carte. Jean la regardait souvent. Il ne pouvait pas entendre ce qui se disait derrière. Il voyait seulement que la lampe restait allumée, d'heure en heure, et qu'on ne la soufflait pas, et il finit par se dire que c'était cela qu'il gardait, plus que les Anglais : ce hublot.
+C'était la seule lumière du *Dunkerque*. On ne la voyait que de la plage arrière, en levant les yeux : un rond jaune, petit, posé dans la masse obscure du navire, et dans ce rond, de temps en temps, passait une ombre, quelqu'un qui se levait, ou qui marchait, ou qui se penchait sur une carte. Jean la regardait souvent. Il ne pouvait pas entendre ce qui se disait derrière. Il voyait seulement que la lampe restait allumée, d'heure en heure, et qu'on ne l'éteignait pas, et il finit par se dire que c'était cela qu'il gardait, plus que les Anglais : ce hublot.
 
 ---
 
@@ -326,7 +326,7 @@ Elle traversa la rade à l'aviron, dans un noir si complet que le patron gouvern
 
 Le commandant l'attendait en haut de l'échelle.
 
-Il n'avait pas dormi, cela se voyait à sa manière de se tenir, très droit, comme on se tient quand on s'interdit de s'asseoir. Il ne demanda rien sur la coupée. Il attendit que Jean ait salué, que la baleinière soit hissée, que les hommes soient descendus. Puis il marcha avec lui jusqu'à la plage arrière, où il n'y avait personne, et s'arrêta à la rambarde.
+Il n'avait pas dormi, cela se voyait à sa manière de se tenir, très droit, comme on se tient quand on s'interdit de s'asseoir. Il ne demanda rien sur la coupée. Il attendit que Jean eût salué, que la baleinière fût hissée, que les hommes fussent descendus. Puis il marcha avec lui jusqu'à la plage arrière, où il n'y avait personne, et s'arrêta à la rambarde.
 
 — Alors ?
 
@@ -344,7 +344,7 @@ Il n'ajouta rien. Il prit dans sa poche un crayon, qu'il avait dû emporter de s
 
 — Allez dormir, Kerangal.
 
-Jean ne dormit pas. Il monta à la passerelle, où Rousseau était de quart, et le releva sans qu'on le lui demande, et Rousseau, qui n'avait pas fermé l'œil depuis deux nuits, descendit sans discuter.
+Jean ne dormit pas. Il monta à la passerelle, où Rousseau était de quart, et le releva de lui-même, et Rousseau, qui n'avait pas fermé l'œil depuis deux nuits, descendit sans discuter.
 
 Il resta seul sur l'aileron avec Le Bihan.
 

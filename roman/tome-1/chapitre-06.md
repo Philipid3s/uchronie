@@ -30,7 +30,7 @@ Par la porte ouverte, elle voyait un morceau de la terrasse : le parapet, les po
 
 Près du parapet, il y avait un matelas.
 
-Il était posé de travers sur les dalles, et il fumait. Dessous, il y avait quelque chose qui bougeait. Efisia vit dépasser, d'un côté, un pied nu, petit, et de l'autre une main, une main de femme, qui tenait le bord du matelas et le tirait vers le bas, pour couvrir, pour cacher. Et elle comprit que sa mère avait tiré ce matelas sur elles deux, sur elle et sur Bonaria, et qu'elle s'était couchée sur sa fille, et que c'était de là, de dessous ce matelas qui brûlait, qu'elle avait crié pour l'empêcher de monter.
+Il était posé de travers sur les dalles, et il fumait. Dessous, il y avait quelque chose qui bougeait. Efisia vit dépasser, d'un côté, un pied nu, petit, et de l'autre une main, une main de femme, qui tenait le bord du matelas et le tirait vers le bas, pour couvrir, pour cacher. Et elle comprit que sa mère avait tiré ce matelas sur elles deux, sur elle-même et sur Bonaria, et qu'elle s'était couchée sur sa fille, et que c'était de là, de dessous ce matelas qui brûlait, qu'elle avait crié pour l'empêcher de monter.
 
 Elle sortit sur la terrasse.
 
@@ -126,7 +126,7 @@ Bonaria était dans le lit du vieux Melis. Le pêcheur de Sant'Elia, qu'on devai
 
 — Elle a dormi un peu, disait-il. Elle a demandé sa mère. Je lui ai dit qu'elle dormait aussi.
 
-Efisia s'asseyait sur le bord du lit, une minute, deux minutes. Elle touchait le front de Bonaria. Elle regardait les pansements des jambes, le bras. Elle comptait le pouls. Et elle parlait au saint. Elle ne priait pas : elle n'avait jamais su prier comme sa mère, avec des mots qui s'enchaînent. Elle marchandait. *Tu l'as vue passer derrière toi, sur sa traccas, au mois de mai, en costume, avec ses fleurs en papier. Tu l'as vue. Tu sais qui c'est. Tu as sauvé la ville de la peste ; tu peux bien garder une petite fille de dix ans. Je te promets ce que tu veux. Je te suivrai jusqu'à Nora à genoux, s'il le faut.* Le saint ne répondait pas. Il ne répondait jamais. Elle redescendait.
+Efisia s'asseyait sur le bord du lit, une minute, deux minutes. Elle touchait le front de Bonaria. Elle regardait les pansements des jambes, le bras. Elle comptait le pouls. Et elle parlait au saint. Elle ne priait pas : elle n'avait jamais su prier comme sa mère, avec des mots qui s'enchaînent. Elle marchandait. *Tu l'as vue passer derrière toi, sur sa *tracca*, au mois de mai, en costume, avec ses fleurs en papier. Tu l'as vue. Tu sais qui c'est. Tu as sauvé la ville de la peste ; tu peux bien garder une petite fille de dix ans. Je te promets ce que tu veux. Je te suivrai jusqu'à Nora à genoux, s'il le faut.* Le saint ne répondait pas. Il ne répondait jamais. Elle redescendait.
 
 ---
 
@@ -142,7 +142,7 @@ Efisia ôta sa coiffe. Elle n'avait pas senti ses brûlures de toute la nuit. El
 
 Alors Efisia se soigna elle-même.
 
-Elle le fit lentement, dans la lumière d'une seule bougie, devant le miroir où elle voyait, par-dessus son épaule, une nuque rouge, luisante, qui ne lui semblait pas la sienne. Elle étala la pommade avec deux doigts, du bout des doigts, comme elle l'avait appris à l'école des sœurs, de l'intérieur vers l'extérieur, sans revenir sur ses pas. Elle banda ses avant-bras. Elle les banda bien, serré juste ce qu'il fallait, et en nouant le dernier tour, elle pensa que c'était le meilleur pansement qu'elle eût jamais fait, et qu'il n'y avait personne pour le voir. Dans le miroir, son visage était intact. Ses cheveux, sur la tempe gauche, avaient roussi. Elle les coupa avec les ciseaux à pansement.
+Elle le fit lentement, dans la lumière d'une seule bougie, devant le miroir où elle voyait, par-dessus son épaule, une nuque rouge, luisante, qui ne lui semblait pas la sienne. Elle étala la pommade du bout de deux doigts, comme on le lui avait appris, de l'intérieur vers l'extérieur, sans revenir sur ses pas. Elle banda ses avant-bras. Elle les banda bien, serré juste ce qu'il fallait, et en nouant le dernier tour, elle pensa que c'était le meilleur pansement qu'elle eût jamais fait, et qu'il n'y avait personne pour le voir. Dans le miroir, son visage était intact. Ses cheveux, sur la tempe gauche, avaient roussi. Elle les coupa avec les ciseaux à pansement.
 
 Puis elle remit sa coiffe et remonta.
 
@@ -152,7 +152,7 @@ Bonaria mourut un peu avant cinq heures.
 
 Elle ne souffrait plus ; le professeur était passé à minuit et avait dit *morphine*, et ce mot-là, Efisia l'avait entendu comme on entend une sentence. Elle dormait. Elle respirait de plus en plus doucement, avec de longues pauses entre les souffles, et le vieux Melis, au pied du lit, avait cessé de lever la main quand Efisia entrait. Il la regardait seulement, avec ses yeux de pêcheur, pâles, délavés par cinquante ans de soleil sur l'eau.
 
-Efisia lui prit la main. Elle lui caressa les cheveux. Ils étaient pleins d'une poussière de verre, de petits grains noirs, brillants, qui glissaient entre les doigts et tombaient sur l'oreiller. Efisia les ôta un à un, avec patience, comme on ôte, à la sortie de l'église, les grains de blé qu'on lance aux mariés. Elle se rappela que Bonaria, le soir, sur la terrasse, faisait des vœux pour qu'elle se marie avec un aviateur. Elle continua d'ôter les grains.
+Efisia prit la main de Bonaria. Elle lui caressa les cheveux. Ils étaient pleins d'une poussière de verre, de petits grains noirs, brillants, qui glissaient entre les doigts et tombaient sur l'oreiller. Efisia les ôta un à un, avec patience, comme on ôte, à la sortie de l'église, les grains de blé qu'on lance aux mariés. Elle se rappela que Bonaria, le soir, sur la terrasse, faisait des vœux pour qu'elle se marie avec un aviateur. Elle continua d'ôter les grains.
 
 À un moment, il n'y eut plus de souffle, et il n'en revint pas.
 

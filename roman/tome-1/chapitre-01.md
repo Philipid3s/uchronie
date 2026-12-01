@@ -99,7 +99,7 @@ Puis il sortit, et le ventilateur reprit tout le bruit de la pièce.
 
 ---
 
-Le commandant le reçut à seize heures, dans sa chambre, une cabine à peine plus grande que celle des officiers, avec un bureau, une couchette, un hublot et une photographie de femme dans un cadre de cuir. Sur le bureau, sous un presse-papier de cuivre, il y avait une liasse de feuilles que Jean reconnut à la première : la sienne, vingt-cinq mots pour Brest, déposés le 21 au bureau de l'officier en second, à faire passer par l'Amirauté si elle le pouvait.
+Le commandant le reçut à seize heures, dans sa chambre, une cabine à peine plus grande que celle des officiers, avec un bureau, une couchette, un hublot et une photographie de femme dans un cadre de cuir. Sur le bureau, sous un presse-papier de cuivre, il y avait une liasse de feuilles dont Jean reconnut la première : la sienne, vingt-cinq mots pour Brest, déposés le 21 au bureau de l'officier en second, à faire passer par l'Amirauté si elle le pouvait.
 
 — Asseyez-vous. Elle est revenue, dit Jacquinet. Toutes sont revenues. L'Amirauté ne transmet rien vers la zone occupée, ni pour vous ni pour personne. Les hommes recevront les leurs du second. Celles des officiers, j'ai préféré les rendre moi-même.
 
@@ -151,7 +151,7 @@ Puis, après un moment, il ajouta en bas de la page, d'une écriture plus petite
 
 *Ici, le soir, la lumière est d'or et on pourrait croire que rien n'arrivera jamais.*
 
-Il plia la lettre en trois, la glissa dans une enveloppe, écrivit l'adresse, *Monsieur et Madame Yves de Kerangal, 14, rue de la Porte, Brest (Finistère)*, et regarda l'enveloppe posée sur son genou. Il n'y avait plus de timbre pour l'affranchir, plus de bureau de poste pour la prendre. Il y avait une enveloppe blanche, avec une adresse, dans une chambre de contre-torpilleur, à près de deux mille kilomètres d'une ville où les Allemands faisaient peut-être, en ce moment même, la queue devant la boulangerie de la rue de Siam.
+Il plia la lettre en trois, la glissa dans une enveloppe, écrivit l'adresse, *Monsieur et Madame Yves de Kerangal, 14, rue de la Porte, Brest (Finistère)*, et regarda l'enveloppe posée sur son genou. Il n'y avait plus de courrier pour la zone occupée, plus de bureau de poste pour la prendre. Il y avait une enveloppe blanche, avec une adresse, dans une chambre de contre-torpilleur, à près de deux mille kilomètres d'une ville où les Allemands faisaient peut-être, en ce moment même, la queue devant la boulangerie de la rue de Siam.
 
 On frappa à la porte. Garrec entra sans attendre la réponse.
 

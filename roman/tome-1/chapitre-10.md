@@ -43,7 +43,7 @@ Il ne dit rien d'autre, et Jean comprit qu'il n'y avait rien d'autre à dire, et
 
 La vedette de l'arsenal le déposa au quai de Mers el-Kébir à cinq heures. C'était l'heure où le jour aurait dû se lever, et il ne vint pas.
 
-Il faisait noir comme dans une cave. On marchait aux lanternes. Sur le quai, les quatre camions attendaient, moteur arrêté, phares voilés de bleu, et les hommes s'y rassemblaient par petits groupes, en tenue de travail, le fusil à la bretelle, avec leurs bidons et leurs musettes. Les fusiliers marins du *Dunkerque* se tenaient à part, sous les ordres d'un grand quartier-maître au visage de pierre. Le Floc'h faisait l'appel à mi-voix. C'était le second-maître canonnier du Guilvinec, celui de la tourelle 2, qui avait passé la nuit de feu dans la cave du café du port, et qui avait dit à Jean, le 2 au matin, que Garrec avait pris le car. Jean ne savait pas si le commandant l'avait choisi pour cela. Il ne le lui demanda pas.
+Il faisait aussi noir qu'à minuit. On marchait aux lanternes. Sur le quai, les quatre camions attendaient, moteur arrêté, phares voilés de bleu, et les hommes s'y rassemblaient par petits groupes, en tenue de travail, le fusil à la bretelle, avec leurs bidons et leurs musettes. Les fusiliers marins du *Dunkerque* se tenaient à part, sous les ordres d'un grand quartier-maître au visage de pierre. Le Floc'h faisait l'appel à mi-voix. C'était le second-maître canonnier du Guilvinec, celui de la tourelle 2, qui avait passé la nuit de feu dans la cave du café du port, et qui avait dit à Jean, le 2 au matin, que Garrec avait pris le car. Jean ne savait pas si le commandant l'avait choisi pour cela. Il ne le lui demanda pas.
 
 Il lut l'article 3 aux hommes, à la lanterne. *Il ne sera fait usage des armes qu'en riposte à un feu ouvert sur le détachement.* Puis il le redit en clair : on ne tire que si l'on nous tire dessus. Personne ne dit rien. Un fusilier cracha par terre, sans insolence, comme on crache avant un travail.
 
@@ -65,7 +65,7 @@ Le car était arrêté dans un virage, au-dessus de la mer, de travers, une roue
 
 Jean fit arrêter la colonne.
 
-Il descendit avec Le Floc'h et le médecin du *Volta*, qu'on lui avait adjoint pour l'eau et qui voyageait dans le deuxième camion. Les hommes restèrent dans les camions. Personne ne le leur avait ordonné. Ils restèrent, et l'on n'entendit plus, pendant un long moment, que les moteurs des camions qui tournaient au ralenti.
+Il descendit avec Le Floc'h et le médecin du *Volta*, qu'on lui avait adjoint pour l'eau et qui voyageait dans le deuxième camion. Les hommes restèrent dans les camions. Personne ne le leur avait ordonné. Ils restèrent, et l'on n'entendit plus, pendant un long moment, que les moteurs qui tournaient au ralenti.
 
 Le car était parti de Mers el-Kébir à huit heures et quart, le 1er juillet au soir. Jean l'avait appris le 2 par les hommes revenus du village : c'était le car qu'on prenait d'habitude après un verre au café du port, et les permissionnaires du *Volta* l'avaient attendu une heure et demie, pour être à Oran à la nuit, quand les bars s'allumaient derrière leurs rideaux bleus. À huit heures trente-six, il devait être ici, ou à peu près. Au virage. Sous la pinède. Sous le ciel.
 
@@ -103,9 +103,9 @@ Le silo se dressait au fond du quai Henri-Beaupuy, entre les hangars et la mer. 
 
 Devant lui, il y avait la foule.
 
-On ne la voyait pas tout entière. On voyait les premiers rangs, dans la lumière des projecteurs, et derrière, une masse sombre qui allait jusqu'aux hangars, jusqu'au boulevard, jusqu'aux rues qui descendaient vers le port, et qu'on devinait au bruit : un murmure énorme, continu, sans éclats, comme celui d'une mer qui monte sur une grève de galets. Il y avait des hommes en bras de chemise, des femmes en noir, des vieillards assis sur leurs talons, des enfants sur les épaules. Il y avait des Européens et des Arabes, des Espagnols, des Juifs du quartier de la Marine, des paysans de la plaine encore couverts de cendre, avec leurs ânes. Ils n'étaient pas venus voler. Ils étaient venus parce que c'était là qu'était le blé, et qu'il n'y en avait plus ailleurs.
+On ne la voyait pas tout entière. On voyait les premiers rangs, dans la lumière des projecteurs, et derrière, une masse sombre qui allait jusqu'aux hangars, jusqu'au boulevard, jusqu'aux rues qui descendaient vers le port, et qu'on devinait au bruit : un murmure énorme, continu, sans éclats, comme celui d'une mer qui monte sur une grève de galets. Il y avait des hommes en bras de chemise, des femmes en noir, des vieillards assis sur leurs talons, des enfants sur les épaules. Il y avait des Européens et des Arabes, des Espagnols, des Juifs du Derb, des paysans de la plaine encore couverts de cendre, avec leurs ânes. Ils n'étaient pas venus voler. Ils étaient venus parce que c'était là qu'était le blé, et qu'il n'y en avait plus ailleurs.
 
-Entre eux et le silo, il y avait une barrière de chevaux de frise, une vingtaine de marins de la *Provence*, un enseigne qui avait l'air de ne pas avoir dormi depuis la veille, et qui vint au-devant de Jean en courant presque.
+Entre eux et le silo, il y avait une barrière de chevaux de frise, une vingtaine de marins de la *Provence*, un enseigne qui avait l'air de ne pas avoir dormi depuis deux jours, et qui vint au-devant de Jean en courant presque.
 
 — Vous me relevez ?
 
@@ -113,7 +113,7 @@ Entre eux et le silo, il y avait une barrière de chevaux de frise, une vingtain
 
 — Dieu merci.
 
-Il lui passa les consignes en deux minutes. Les cargos arrivaient dans la matinée, deux au silo, les autres aux grues du quai voisin. Le personnel du silo, ou ce qu'il en restait, était là, dans la galerie des machines : un contremaître, six ouvriers, des Espagnols, qui savaient faire tourner les élévateurs et qu'on avait payés en farine. Le courant venait d'un cargo amarré depuis la veille au quai voisin. La foule était là depuis la veille. Elle n'avait rien fait. Elle attendait.
+Il lui passa les consignes en deux minutes. Les cargos arrivaient dans la matinée, deux au silo, les autres aux grues du quai voisin. Le personnel du silo, ou ce qu'il en restait, était là, dans la galerie des machines : un contremaître, six ouvriers, des Espagnols, qui savaient faire tourner les élévateurs et qu'on avait payés en farine. Le courant venait d'un cargo amarré au quai voisin. La foule était là depuis la veille. Elle n'avait rien fait. Elle attendait.
 
 — Elle attend quoi ? demanda Jean.
 
@@ -155,7 +155,7 @@ Personne ne lança plus de pierre ce jour-là. Mais personne ne partit. La foule
 
 Les relevés des Anglais arrivèrent le samedi à l'aube, dans une voiture de l'armée de l'Air venue de La Sénia.
 
-C'était la copie à la plume, faite à La Sénia par un officier aviateur, des notes de l'observateur anglais : six feuilles de papier quadrillé, l'anglais recopié lettre à lettre, et, en marge, une traduction française griffonnée. Une carte de la plaine, avec des croix, des cercles, des flèches. *Port d'Oran : grand silo intact. Foule estimée 5 à 10 000.* Jean lut cela debout dans la galerie des machines, à la lampe, et il leva les yeux vers la porte, au-delà de laquelle il y avait la foule estimée, et il pensa que l'observateur, là-haut, avait dû la voir à la lueur d'une fusée, d'un seul coup, comme une photographie, et qu'il avait écrit un nombre parce qu'il n'y avait rien d'autre à écrire.
+C'était la copie à la plume, faite sur le terrain par un officier aviateur, des notes de l'observateur anglais : six feuilles de papier quadrillé, l'anglais recopié lettre à lettre, et, en marge, une traduction française griffonnée. Une carte de la plaine, avec des croix, des cercles, des flèches. *Port d'Oran : grand silo intact. Foule estimée 5 à 10 000.* Jean lut cela debout dans la galerie des machines, à la lampe, et il leva les yeux vers la porte, au-delà de laquelle il y avait la foule estimée, et il pensa que l'observateur, là-haut, avait dû la voir à la lueur d'une fusée, d'un seul coup, comme une photographie, et qu'il avait écrit un nombre parce qu'il n'y avait rien d'autre à écrire.
 
 Plus bas, il y avait les silos de la plaine : Sainte-Barbe-du-Tlélat, Saint-Denis-du-Sig. L'état des routes. Les ponts debout, les ponts tombés. Une ligne, soulignée deux fois : *Voie ferrée praticable jusqu'à Tlélat*. Et une autre, que l'observateur avait écrite plus petit, et que le traducteur n'avait pas traduite : *Train stopped near Sidi-Bel-Abbès line. People on wagon roofs. Not moving.*
 
@@ -293,7 +293,7 @@ Il ne sut jamais combien de temps dura le grain. Une semaine, disait-on plus tar
 
 Le *Volta* était venu s'amarrer au quai d'Oran dans la soirée, pour prendre ses passagers et sa colonne. Il appareilla à onze heures, le dernier des contre-torpilleurs de l'escorte.
 
-On avait pris soixante civils à bord, les familles de quatre officiers mariniers et deux des mères du tirage. On les avait logés où l'on avait pu, dans le carré des officiers, dans les postes, dans l'infirmerie, sur la plage arrière sous des tauds neufs. Quand Jean monta à la passerelle, à minuit, pour prendre le quart, il trouva sur l'aileron, contre la rambarde, assis par terre, un petit garçon.
+On avait pris soixante civils à bord : les familles d'une douzaine d'officiers mariniers, et deux des mères du tirage avec leurs enfants. On les avait logés où l'on avait pu, dans le carré des officiers, dans les postes, dans l'infirmerie, sur la plage arrière sous des tauds neufs. Quand Jean monta à la passerelle, à minuit, pour prendre le quart, il trouva sur l'aileron, contre la rambarde, assis par terre, un petit garçon.
 
 Il avait six ou sept ans. Il portait une culotte courte, un tricot trop grand, des sandales, et il tenait dans son poing fermé un morceau de papier. Il ne pleurait pas. Il regardait la mer, ou ce qui en tenait lieu, par les barreaux de la rambarde.
 
@@ -305,9 +305,9 @@ Jean s'accroupit près de l'enfant. Il lui demanda son nom, en français, puis e
 
 Il se redressa et alla relever Rousseau.
 
-Le *Volta* rallia le convoi au large d'Oran, dans le noir, et prit sa place sur le flanc nord, à deux milles des cargos, dont on ne voyait que les feux de position, rouges, verts, blancs, en longues files sur l'eau, comme les lumières d'une rue qui s'en va. Derrière eux, la côte brûlait encore. Les braises du Murdjadjo palpitaient dans la nuit, et celles du Santon ; sur la droite, plus loin, celles des collines d'Arzew. Oran, au pied du Murdjadjo, n'était plus qu'une tache sombre où rougeoyaient quelques points. Mais au fond du port, au pied de la masse invisible du silo, une lumière était restée allumée, un projecteur qu'on avait oublié, ou qu'on avait laissé exprès, et qui éclairait encore la grande porte ouverte. Jean le vit longtemps, petit, blanc, immobile. Puis la pointe de Canastel le cacha.
+Le *Volta* rallia le convoi au large d'Oran, dans le noir, et prit sa place sur le flanc nord, à deux milles des cargos, dont on ne voyait que les feux de position, rouges, verts, blancs, en longues files sur l'eau, comme les lumières d'une rue qui s'en va. Derrière eux, la côte brûlait encore. Les braises du Murdjadjo palpitaient dans la nuit, et celles du Santon ; sur la droite, plus loin, celles des collines d'Arzew. Oran, au pied de la montagne, n'était plus qu'une tache sombre où rougeoyaient quelques points. Mais au fond du port, au pied de la masse invisible du silo, une lumière était restée allumée, un projecteur qu'on avait oublié, ou qu'on avait laissé exprès, et qui éclairait encore la grande porte ouverte. Jean le vit longtemps, petit, blanc, immobile. Puis la pointe de Canastel le cacha.
 
-Il reprit la mer par secteurs, de droite à gauche, comme on le lui avait appris : les feux du convoi, le noir, la côte, le noir. Vers deux heures, il sentit quelque chose contre sa jambe. Le petit garçon s'était endormi, assis, la tête appuyée contre sa botte, le poing toujours fermé sur son papier.
+Il reprit la surveillance de la mer par secteurs, de droite à gauche, comme on le lui avait appris : les feux du convoi, le noir, la côte, le noir. Vers deux heures, il sentit quelque chose contre sa jambe. Le petit garçon s'était endormi, assis, la tête appuyée contre sa botte, le poing toujours fermé sur son papier.
 
 Jean ne bougea pas. Il garda le quart debout, au même endroit, sans changer de pied, jusqu'à la relève.
 
@@ -315,7 +315,7 @@ Jean ne bougea pas. Il garda le quart debout, au même endroit, sans changer de 
 
 La flotte les rattrapa le jeudi, vers quatre heures de l'après-midi.
 
-On la vit venir de l'arrière, du côté de l'ouest, longtemps avant d'entendre ses machines : une ligne de feux sur l'horizon noir, qui grandit, se sépara en points, et devint des navires. Elle avait quitté Mers el-Kébir la veille au soir, réunie, et elle filait dix-huit nœuds quand le convoi en faisait huit. Elle passa au nord des cargos, à trois milles, tous feux allumés, dans l'ordre où l'avaient rangée les deux amiraux : le *Dunkerque* en tête, puis le *Hood*, puis le *Strasbourg*, puis les vieux cuirassés, français et anglais mêlés, puis la longue masse plate de l'*Ark Royal*, puis les autres, les croiseurs, les destroyers, à perte de vue. Cela dura près d'une heure. Sur les cargos, les civils étaient montés sur les ponts, et ils regardaient passer ces lumières sans rien dire, comme on regarde passer une procession dont on ne connaît pas le saint.
+On la vit venir de l'arrière, du côté de l'ouest, longtemps avant d'entendre ses machines : une ligne de feux sur l'horizon noir, qui grandit, se sépara en points, et devint des navires. Elle avait quitté Mers el-Kébir la veille au soir, réunie, et elle filait dix-huit nœuds quand le convoi en faisait huit. Elle passa au nord des cargos, à trois milles, tous feux allumés, dans l'ordre où l'avaient rangée les deux amiraux : le *Dunkerque* en tête, puis le *Hood*, puis le *Strasbourg*, puis les vieux cuirassés, français et anglais mêlés, puis les feux bas et réguliers de l'*Ark Royal*, puis les autres, les croiseurs, les destroyers, à perte de vue. Cela dura près d'une heure. Sur les cargos, les civils étaient montés sur les ponts, et ils regardaient passer ces lumières sans rien dire, comme on regarde passer une procession dont on ne connaît pas le saint.
 
 Puis la flotte fut devant, et il n'en resta que des feux de poupe, de plus en plus serrés, de plus en plus bas, et la houle de ses sillages, qui arriva sur le convoi longtemps après elle et fit rouler les cargos l'un après l'autre, doucement, comme on berce.
 
