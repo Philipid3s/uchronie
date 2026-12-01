@@ -88,6 +88,7 @@ Somerville et Gensoul font chacun le même constat : **leurs flottes sont peut-�
 - **Le sens de la dernière phrase** : c'était le but même de l'opération Catapult, prévue pour le lendemain : empêcher la flotte française de passer aux Allemands ou aux Italiens [histoire].
 - **La lecture de Somerville** : en fusionnant avec Gensoul, **il remplit sa mission sans tirer un coup de canon**. Les navires français ne tomberont aux mains de personne : ils seront sous un commandement commun dont il est l'un des deux chefs.
 - **[histoire] L'homme** : dans notre histoire, Somerville trouve Catapult odieuse. Il le fait savoir à Londres avant l'ultimatum, il fait traîner les négociations du 3 juillet et ne tire qu'à contrecœur, sur ordre répété de l'Amirauté et de Churchill 🔎. L'uchronie lui offre ce que l'histoire lui a refusé.
+- **Catapult dévoilée** [canon, décision de l'auteur, 1er décembre 2026] : le 2 juillet au soir, à bord du *Dunkerque*, Somerville dit à Gensoul ce qui était prévu pour le lendemain. La date du 3 juillet descend jusqu'aux escadrilles françaises : le lieutenant de La Sénia la cite à Tom (roman, chapitre 8), et l'on boit « au 3 juillet qui n'a pas eu lieu » (chapitres 8 et 11).
 
 **C. Le blé et les familles** [estimation]. La raison la plus prosaïque est aussi la plus forte :
 - **la Force H n'a pas de vivres** au-delà de quelques mois : les **stocks de siège de Gibraltar** sont faits pour la garnison, pas pour 8 000 marins de plus pendant trois ans ;
