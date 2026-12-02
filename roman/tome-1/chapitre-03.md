@@ -26,7 +26,7 @@ Efisia Deiana écoutait en changeant le pansement du vieux Melis, un pêcheur de
 
 — Je n'en sais rien. Ne bougez pas.
 
-La voix continuait. Sollum, Sidi Omar, Sidi el-Barrani, des noms qui ne voulaient rien dire, des automitrailleuses mises hors de combat, des avions abattus, Aden, Port-Soudan, la ville de Harar bombardée par l'ennemi. Rien sur Cagliari. Il n'y avait jamais rien sur Cagliari, sauf les jours où les Français l'avaient bombardée, et alors on avait dit six aviateurs morts et quelques hangars touchés, ou quelques blessés et aucun dégât, comme si la ville elle-même n'avait pas eu peur, comme si personne n'était monté sur les terrasses pour voir brûler les hydravions sur l'étang.
+La voix continuait. Sollum, Sidi Omar, Sidi el-Barrani, des noms qui ne voulaient rien dire, des automitrailleuses mises hors de combat, des avions abattus, Aden, Port-Soudan, la ville de Harar bombardée par l'ennemi. Rien sur Cagliari. La radio avait une langue à elle, qu'Efisia avait apprise en juin. Dans cette langue, une trentaine de bombes ne faisaient aucun dégât, un hangar n'était que touché, et l'on ne disait pas qu'une ville avait eu peur. On n'y disait pas non plus que des gens étaient montés sur les terrasses, en chemise de nuit, pour voir brûler les hydravions sur l'étang.
 
 Le bulletin finit. Quelqu'un tourna le bouton, et une chanson de Rabagliati remplit la salle, gaie, sautillante, absurde. Le vieux Melis ferma les yeux.
 
@@ -38,7 +38,7 @@ Efisia noua le pansement. Elle pensa aux Français, et sa bouche se durcit.
 
 Elle avait vingt et un ans. Elle était infirmière à San Giovanni di Dio depuis deux ans, après l'école des sœurs, et elle connaissait l'hôpital comme sa propre maison : ses longues salles voûtées, ses fenêtres hautes, ses cours à arcades où séchaient les draps, la pharmacie qui sentait l'éther et la cire, la chapelle où les religieuses chantaient matines dans le noir. C'était un grand bâtiment classique, blanc et ocre, élevé au siècle dernier sur le flanc de Stampace, à l'ouest du Castello. De ses fenêtres, on voyait toute la ville descendre vers le port, et au-delà, le golfe, et au-delà encore, par temps clair, les montagnes bleues du Sulcis.
 
-Elle avait grandi à la Marina, en bas, dans le quartier du port, entre un père docker et une mère qui faisait des ménages chez les dames du Castello. On l'avait appelée Efisia à cause du saint : elle était née un 1er mai, le jour où l'on porte saint Éphise jusqu'à Nora, et sa mère avait entendu passer la procession sous ses fenêtres en la mettant au monde. Elle n'avait pas la piété de sa mère. Elle avait la sienne, faite d'arrangements et de reproches, comme avec un parent qui ne tient pas toujours ses promesses. Mais elle aimait le saint. Il avait sauvé la ville de la peste, une fois. Elle ne voyait pas pourquoi il n'en ferait pas autant pour d'autres choses.
+Elle avait grandi à la Marina, en bas, dans le quartier du port, entre un père docker, une mère qui faisait des ménages chez les dames du Castello, un grand frère, Gigi, et une petite sœur, Bonaria, venue sur le tard. On l'avait appelée Efisia à cause du saint : elle était née un 1er mai, le jour où l'on porte saint Éphise jusqu'à Nora, et sa mère avait entendu passer la procession sous ses fenêtres en la mettant au monde. Elle n'avait pas la piété de sa mère. Elle avait la sienne, faite d'arrangements et de reproches, comme avec un parent qui ne tient pas toujours ses promesses. Mais elle aimait le saint. Il avait sauvé la ville de la peste, une fois. Elle ne voyait pas pourquoi il n'en ferait pas autant pour d'autres choses.
 
 À quatre heures, le professeur Pinna fit sa visite.
 
@@ -54,17 +54,17 @@ Il s'arrêta au lit du vieux Melis, souleva le pansement, regarda la plaie, rega
 
 Le vieux Melis avait entendu. Il ne dit rien. Il fixait le plafond.
 
-Dans le couloir, Pinna s'arrêta devant une fenêtre et retira ses lunettes. Le golfe, en bas, était d'un bleu dur, et le port presque vide. Depuis le 10 juin, les navires ne venaient plus guère : quelques caboteurs, quelques torpilleurs, un sous-marin parfois, gris et bas, qui se glissait à la tombée du jour entre les môles et repartait la nuit.
+Efisia suivit Pinna dans le couloir, avec le plateau des pansements. Il s'arrêta devant une fenêtre et retira ses lunettes. Le golfe, en bas, était d'un bleu dur, et le port presque vide. Depuis le 10 juin, les navires ne venaient plus guère : quelques caboteurs, quelques torpilleurs, un sous-marin parfois, gris et bas, qui se glissait à la tombée du jour entre les môles et repartait la nuit.
 
-— Vous avez entendu le bulletin, Deiana ?
+— Vous avez entendu le bulletin, Deiana ? demanda-t-il sans se retourner.
 
 — Oui, Professeur.
 
-— L'*Espero*. Trois croiseurs. *Eroicamente*.
+— L'*Espero*, dit-il. Trois croiseurs. *Eroicamente*.
 
 Il remit ses lunettes.
 
-— Bien sûr, dit-il.
+— Bien sûr.
 
 Et il repartit vers la salle des femmes.
 
@@ -72,11 +72,11 @@ Et il repartit vers la salle des femmes.
 
 Elle sortit à huit heures, après la relève.
 
-Dans la cour, la chaleur l'attendait comme une bête couchée au soleil. Il avait fait trente-trois degrés à l'ombre des arcades, et le soir n'y avait rien changé. L'air sentait la pierre chaude, le jasmin d'un jardin de couvent, et, venant du port, l'odeur douceâtre et lourde de la mer d'été. Elle enleva sa coiffe, la plia dans son sac, défit ses cheveux et les renoua plus haut sur sa nuque, pour sentir un peu d'air. Suor Giuseppina, qui traversait la cour, la vit faire et ne dit rien. Elle avait soixante ans, une cornette blanche aux grandes ailes empesées qui tremblaient quand elle marchait vite, et l'indulgence sévère des femmes qui ont tout vu. Elle se contenta de lever un sourcil, puis la main, pour une bénédiction rapide, comme on chasse une mouche.
+Dans la cour, la chaleur l'attendait comme une bête couchée au soleil. Il avait fait trente-trois degrés à l'ombre des arcades, et le soir n'y avait rien changé. L'air sentait la pierre chaude, le jasmin d'un jardin de couvent, et, venant du port, l'odeur douceâtre et lourde de la mer d'été. Elle enleva sa coiffe, la plia dans son sac, défit ses cheveux et les renoua plus haut, et l'air du soir, un instant, passa sur sa nuque. Suor Giuseppina, qui traversait la cour, la vit faire et ne dit rien. Elle avait soixante ans, une cornette blanche aux grandes ailes empesées qui tremblaient quand elle marchait vite, et l'indulgence sévère des femmes qui ont tout vu. Elle se contenta de lever un sourcil, puis la main, pour une bénédiction rapide, comme on chasse une mouche.
 
 Efisia descendit à pied à travers Stampace.
 
-La ville était belle à cette heure, d'une beauté qu'elle ne voyait plus à force de la voir, et que ce soir, pourtant, elle voyait. Le soleil était bas sur l'étang de Santa Gilla, à l'ouest, et la lumière remontait les rues en pente comme une eau qui serait montée de l'étang. Elle dorait les façades, faisait flamber les balcons de fer, allumait au passage une fenêtre, un cuivre, une vitre. Au-dessus, sur le rocher, les murailles du Castello étaient roses, et la tour de l'Éléphant avait la couleur d'une brique qu'on sort du four. Les rues étaient pleines d'ombre bleue au ras du sol et d'or à la hauteur des toits, et l'on marchait dans le bleu en regardant l'or.
+La ville était belle à cette heure. Efisia l'oubliait d'ordinaire, comme on oublie ce qu'on a toujours eu ; ce soir, elle s'en souvint. Le soleil était bas sur l'étang de Santa Gilla, à l'ouest, et la lumière remontait les rues en pente comme une eau qui débordait. Elle dorait les façades, faisait flamber les balcons de fer, allumait au passage une fenêtre, un cuivre, une vitre. Au-dessus, sur le rocher, les murailles du Castello étaient roses, et la tour de l'Éléphant avait la couleur d'une brique qu'on sort du four. Les rues étaient pleines d'ombre bleue au ras du sol et d'or à la hauteur des toits.
 
 Dans la via Sant'Efisio, la porte de l'église était ouverte.
 
@@ -100,7 +100,7 @@ Il l'attendait, comme souvent quand il prenait la garde de nuit, appuyé à un p
 
 — Dix heures. J'ai le temps.
 
-Ils marchèrent un moment sous les arcades, lui poussant sa bicyclette, elle tenant son sac contre sa hanche. La via Roma était longue, droite, bordée d'un côté de ses hautes façades à balcons, ouverte de l'autre sur le port. Le soleil venait de passer derrière les collines de l'ouest, et la lumière, à présent, ne venait plus de nulle part : elle flottait dans l'air, rose, poudreuse, sans ombres. Les eaux du port étaient d'un mauve laiteux. Sur le môle, un pêcheur repliait sa ligne. Des enfants couraient sous les arcades en criant, des vieux étaient assis devant les portes sur des chaises de paille, des femmes s'éventaient. Aucune lampe ne brillait, ni aux fenêtres ni aux réverbères : l'obscurcissement était de règle depuis le 10 juin, et les ampoules de la rue étaient peintes en bleu.
+Ils marchèrent un moment sous les arcades, lui poussant sa bicyclette, elle tenant son sac contre sa hanche. La via Roma était longue, droite, bordée d'un côté de ses hautes façades à balcons, ouverte de l'autre sur le port. Le soleil venait de passer derrière les collines de l'ouest, et la lumière, à présent, ne venait plus de nulle part : elle flottait dans l'air, rose, poudreuse, sans ombres. Les eaux du port étaient d'un mauve laiteux. Sur le môle, un pêcheur repliait sa ligne. Des enfants couraient sous les arcades en criant, des vieux étaient assis devant les portes sur des chaises de paille, des femmes s'éventaient. Aucune lampe ne brillait, ni aux fenêtres ni aux réverbères : l'obscurcissement était obligatoire depuis le 10 juin, et l'on avait peint en bleu les ampoules de la rue.
 
 — Maman a fait des *culurgiones*, dit Gigi. Garde-m'en.
 
@@ -118,7 +118,7 @@ Au-dessus de la ville, très haut, une ligne rose passa lentement dans le ciel :
 
 — C'est vrai. Mais c'est joli.
 
-Elle ne répondit pas. Elle se souvenait du 24. C'était un lundi, et c'était la nuit. Les sirènes avaient hurlé vers onze heures, puis il y avait eu le bourdonnement des moteurs, très haut, et les explosions sur le port, sourdes, l'une après l'autre, comme des portes qu'on claque dans une maison vide. Les réservoirs de Monte Urpinu avaient brûlé toute la nuit d'une grande lueur orange, qui éclairait le ciel au-dessus de Villanova. Une bombe était tombée sur une villa près de la basilique de Bonaria, par erreur, disait-on, comme si une bombe pouvait tomber autrement que par erreur. On avait amené dix blessés à San Giovanni di Dio. Elle avait passé la nuit à recoudre des bras et des visages coupés par les vitres. L'un d'eux était un enfant de six ans. Deux heures après les bombes, l'armistice avec la France était entré en vigueur, et les Français n'étaient plus des ennemis. Personne n'était venu le dire à l'enfant.
+Elle ne répondit pas. Elle se souvenait du 24. Un lundi, comme aujourd'hui. Les sirènes avaient hurlé vers onze heures, puis il y avait eu le bourdonnement des moteurs, très haut, et les explosions sur le port, sourdes, l'une après l'autre, comme des portes qu'on claque dans une maison vide. Les réservoirs de Monte Urpinu avaient brûlé toute la nuit d'une grande lueur orange, qui éclairait le ciel au-dessus de Villanova. Une bombe était tombée sur une villa près de la basilique de Bonaria, par erreur, disait-on, comme si une bombe pouvait tomber autrement que par erreur. On avait amené dix blessés à San Giovanni di Dio. Elle avait passé la nuit à recoudre des bras et des visages coupés par les vitres. L'un d'eux était un enfant de six ans. Deux heures après les bombes, l'armistice avec la France était entré en vigueur, et les Français n'étaient plus des ennemis. Personne n'était venu le dire à l'enfant.
 
 — Ils ne reviendront pas, dit Gigi. C'est fini, avec eux. On ne se bat plus que contre les Anglais.
 
@@ -134,7 +134,7 @@ Ils étaient arrivés au bout des arcades, là où la via Roma rejoint la route 
 
 — Alors qu'elle en refasse.
 
-Il lui pinça la joue, comme quand elle avait dix ans, et partit en pédalant debout, en zigzaguant entre les charrettes, vers le bout de la ville, vers les salines, vers la grande masse sombre du capo Sant'Elia, qui fermait le golfe à l'est. Dans cette lumière, le promontoire ressemblait à une selle posée sur la mer ; c'est de là que lui venait son autre nom, la Sella del Diavolo. Elle regarda son frère s'éloigner. Il se retourna une fois, leva un bras, faillit tomber, se rattrapa. Puis il disparut au tournant.
+Il lui pinça la joue, comme quand elle avait dix ans, et partit en pédalant debout, en zigzaguant entre les charrettes, vers le bout de la ville, vers les salines, vers la grande masse sombre du capo Sant'Elia, qui fermait le golfe à l'est. Dans cette lumière, le promontoire ressemblait à une selle posée sur la mer ; de là lui venait son autre nom, la Sella del Diavolo. Elle regarda son frère s'éloigner. Il se retourna une fois, leva un bras, faillit tomber, se rattrapa. Puis il disparut au tournant.
 
 Elle resta un moment sur le trottoir. Elle ne savait pas pourquoi elle restait.
 
@@ -164,7 +164,7 @@ Quelqu'un cria. Puis plusieurs. Une femme appela un enfant par son nom, deux foi
 
 Efisia courut.
 
-Elle courut par la via Sardegna, puis par la ruelle qui montait vers la via Napoli, en se cognant aux gens qui descendaient, en glissant sur les pavés, son sac battant contre sa hanche. Elle ne pensait à rien. Elle courait vers la maison. La chaleur lui brûlait la nuque. Dans les passages les plus étroits, là où les toits se touchaient presque, la brûlure faiblissait ; au carrefour, sous le ciel ouvert, elle redoublait d'un coup, main de feu plaquée sur la peau. Elle comprit sans le formuler que c'était le ciel qui brûlait, et elle pensa à la terrasse. Au-dessus des toits, le ciel était tout entier rouge, d'un bord à l'autre, et les étoiles y tombaient encore, et il n'y avait plus de bruit que les cris, et son souffle, et ses pas.
+Elle courut par la via Sardegna, puis par la ruelle qui montait vers la via Napoli, en se cognant aux gens qui descendaient, en glissant sur les pavés, son sac battant contre sa hanche. Elle ne pensait à rien. Elle courait vers la maison. La chaleur lui brûlait la nuque. Dans les passages les plus étroits, là où les toits se touchaient presque, la brûlure faiblissait ; au carrefour, sous le ciel ouvert, elle redoublait d'un coup, main de feu plaquée sur la peau. Elle comprit sans le formuler que c'était le ciel qui brûlait. Sa mère et Bonaria étaient sur la terrasse. Au-dessus des toits, le ciel était tout entier rouge, d'un bord à l'autre, et les étoiles y tombaient encore, et il n'y avait plus de bruit que les cris, et son souffle, et ses pas.
 
 La porte de la maison était ouverte.
 
