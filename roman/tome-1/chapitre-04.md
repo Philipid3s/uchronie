@@ -243,7 +243,7 @@ Jean se tenait derrière le commandant. Il écoutait les noms. Il en connaissait
 
 Treize tués à bord. Vingt et un brûlés, dont six gravement. Deux hommes de la vedette perdus en rade. Trente-sept hommes à terre qui n'étaient pas revenus, dont un officier.
 
-On ne dit pas « morts » pour ceux-là. On dit « disparus ». Le commandant le voulut ainsi, et personne ne le contredit, et Jean lui en fut reconnaissant, sans savoir si c'était de la prudence ou de la pitié.
+On ne dit pas « morts » pour ceux-là. On dit « disparus ». Le commandant le voulut ainsi, et personne ne le contredit. Jean lui en sut gré, sans savoir si c'était prudence ou pitié.
 
 Après l'appel, le commandant le fit venir dans sa chambre. La photographie de femme, dans son cadre de cuir, avait glissé sur le bureau à neuf heures quatorze, et il la redressa avant de parler.
 
