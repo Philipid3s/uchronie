@@ -23,7 +23,7 @@ Il la lui donna le vendredi soir, dans la petite pièce du dépôt, sans lever l
 
 — Une heure, ce n'est pas long pour aller à Teulada et revenir.
 
-— C'est soixante gallons, dit Halloran. Tu trouveras le temps d'être bref.
+— C'est trente gallons, dit Halloran. Tu trouveras le temps d'être bref.
 
 ---
 
@@ -35,15 +35,15 @@ Les lanternes défilèrent sous la roue, de plus en plus vite, puis cessèrent d
 
 En l'air, l'étang disparut. Il n'en resta que la vapeur, qui faisait sous lui une longue tache plus pâle que la terre, et sur la tache, en grappe, les lanternes de la base, celles de la rampe, celles du hangar, et la petite lueur du brasero des hommes de garde. La ville passa à gauche : une ville de lampes, rien que des lampes, posées de loin en loin dans des fenêtres, en lignes là où il y avait des rues, en amas là où il y avait la Marina, et autour, l'obscurité. Il en compta une trentaine, par habitude, puis il cessa, parce qu'il fallait virer.
 
-Gray donna la route : deux-trois-zéro, le long de la côte, jusqu'à Spartivento.
+Gray donna la route : deux-zéro-cinq, le long de la côte, jusqu'à Spartivento.
 
-C'était son premier vol depuis le 12 juillet. Il ne l'avait dit à personne, mais il avait eu peur, les jours d'avant, d'avoir perdu la main : ce que la main sait, dans le noir, de la tension du manche et du moindre glissement de l'appareil. Il ne l'avait pas perdue. Il retrouva tout, d'un seul coup, à la première rafale, et il sentit monter en lui une joie qu'il eut honte d'éprouver, une joie d'écolier lâché dans la cour, qui n'avait rien à faire avec ce qu'on lui demandait et que rien de ce qu'il voyait ne justifiait.
+C'était son premier vol depuis le 12 juillet. Il ne l'avait dit à personne, mais il avait eu peur, les jours d'avant, d'avoir perdu la main : ce que la main sait, dans le noir, de la tension du manche et du moindre glissement de l'appareil. Il ne l'avait pas perdue. Tout revint d'un seul coup, à la première rafale, et avec elle une chose plus simple que la joie : le sentiment d'être de nouveau à sa place, comme un outil qu'on remet dans sa boîte, au creux qui a sa forme.
 
 Car il n'y avait rien à voir. La mer était noire, la côte était noire, le ciel était noir, et entre les trois il n'y avait pas de bord. Le phare de Spartivento passa sous l'aile droite, fidèle, son pinceau tournant sur une eau qu'il ne parvenait pas à faire luire, et Tom le salua sans y penser, d'un battement d'ailes, comme on salue au passage un homme de quart. Après lui, il n'y eut plus que l'eau.
 
-Il volait à mille pieds, sur la foi des instruments, la tête penchée sur les cadrans phosphorescents qui étaient, dans tout ce noir, la seule chose qui eût une couleur. L'altimètre, l'anémomètre, le compas : trois petits cercles verts, comme trois hublots ouverts sur un monde où l'on savait encore où était le haut et où était le bas. Il pensa aux pilotes de la poste, en Amérique du Sud, dont on lui avait parlé à l'école de pilotage, ceux qui volaient de nuit au-dessus des Andes sans autre chose que ces cadrans, et qui disaient qu'on finit par ne plus voir la nuit, à force de la regarder. Il ne la voyait plus. Il voyait le compas.
+Il volait à mille pieds, sur la foi des instruments, la tête penchée sur les cadrans phosphorescents qui étaient, dans tout ce noir, la seule chose qui eût une couleur. L'altimètre, l'anémomètre, le compas : trois petits cercles verts, comme trois hublots ouverts sur un monde où l'on savait encore où était le haut et où était le bas. Il pensa aux pilotes de la poste, en Amérique du Sud, dont on parlait à l'école de pilotage, qui passaient les Andes de nuit avec ces cadrans pour toute compagnie. Il avait cru, alors, que c'était une histoire pour impressionner les élèves. Il ne voyait plus la nuit. Il voyait le compas.
 
-— Teulada par le travers, dit Gray. Cherchez à droite. Ils doivent faire route au un-quatre-zéro, à dix nœuds, pas plus. Ils économisent.
+— Teulada par le travers, dit Gray. Cherchez à droite. Ils doivent faire route au un-cinq-cinq, à dix nœuds, pas plus. Ils économisent.
 
 Tom chercha.
 
@@ -63,7 +63,7 @@ Tom passa le long du croiseur, à la hauteur de ses mâts.
 
 Les ponts étaient pleins de monde. Il ne s'y attendait pas. Il avait pensé à des marins, et c'étaient des gens. Ils étaient sur la plage arrière, sur les plages des tourelles, contre les rambardes, partout où il y avait une place pour se tenir debout, et sous les lampes il vit des manteaux, des châles, des couvertures, des valises ficelées, des enfants qu'on tenait dans les bras et des enfants qu'on tenait par la main, une voiture d'enfant, un vélo attaché à un chandelier. Au bruit du moteur, toutes les têtes se levèrent ensemble. Il vit les visages se tourner vers lui, pâles, blancs dans la lumière jaune, comme un champ de fleurs que le vent retourne, et des bras se levèrent, d'abord quelques-uns, puis beaucoup, et un enfant, sur les épaules d'un homme, agita quelque chose de clair, un mouchoir, une écharpe.
 
-Ils ne savaient pas qui il était. Ils voyaient un avion, la nuit, au-dessus d'eux, et un avion voulait dire qu'il y avait quelque part une terre, un terrain, de l'essence, des hommes qui savaient encore faire voler des avions. Ils le saluaient pour cela. Tom battit des ailes, deux fois, et il fit le tour du convoi, et il repassa le long de l'*Algérie*, plus bas, plus près, aussi près qu'il l'osa, parce qu'il voulait revoir les visages, et parce qu'il savait qu'il ne reviendrait pas.
+Ils ne savaient pas qui il était. Ils voyaient un avion, la nuit, au-dessus d'eux, et un avion voulait dire qu'il y avait quelque part une terre, un terrain, de l'essence, des hommes qui savaient encore faire voler des avions. Ils le saluaient pour cela. Tom battit des ailes, deux fois, et il fit le tour du convoi, et il repassa le long de l'*Algérie*, plus bas, plus près, aussi près qu'il l'osa, parce qu'il voulait revoir les visages, et parce qu'il savait qu'il ne repasserait pas.
 
 — Cinq navires, dit Gray dans son dos. Tous identifiés. Clark envoie. Rentrez, maintenant.
 
@@ -73,7 +73,7 @@ Au retour, il ne regarda presque pas les cadrans. Il les avait dans l'oreille. I
 
 Il posa le Swordfish à quatre heures trente-huit. Il était resté en l'air une heure et huit minutes.
 
-Halloran l'attendait au bout de la piste, les mains dans les poches de sa canadienne. Il regarda sa montre, puis Tom, et ne dit rien. Il nota l'heure dans son carnet. Le soir, sur le registre, Tom vit qu'il avait inscrit soixante-huit gallons, et qu'il avait souligné le chiffre deux fois.
+Halloran l'attendait au bout de la piste, les mains dans les poches de sa canadienne. Il regarda sa montre, puis Tom, et ne dit rien. Il nota l'heure dans son carnet. Le soir, sur le registre, Tom vit qu'il avait inscrit trente-quatre gallons, et qu'il avait souligné le chiffre deux fois.
 
 ---
 
@@ -81,21 +81,21 @@ Arnaud l'emmena au port.
 
 Ils ne s'étaient jamais parlé, faute de langue. Depuis juillet, ils se croisaient chaque jour dans le hangar, où la section du *Strasbourg* entretenait ses deux Loire 130 à côté des Swordfish, et ils s'étaient fait, de loin, ces signes que se font les gens du même métier : un hochement de tête devant un moteur ouvert, un pouce levé quand un moteur reprenait. Arnaud était un homme d'une trentaine d'années, brun, maigre, qui parlait peu à ses propres hommes et ne parlait pas du tout aux autres. Il avait le teint des gens du Midi, et des yeux très clairs, et une façon de se tenir près des appareils, la main posée sur une coque ou sur un mât d'aile, comme on se tient près d'un cheval qu'on connaît.
 
-Ce matin-là, il était à la rampe quand Tom revint. Il avait attendu le Swordfish. Il vint droit à lui, et lui dit une seule chose, en français, que Tom ne comprit pas, mais dont il comprit le dernier mot, parce que c'était un nom de ville : *Toulon*. Et Tom leva la main, les doigts écartés, et compta : cinq. Puis il dessina dans l'air, à l'intention d'Arnaud, une cheminée, puis deux, puis trois petits navires effilés. Arnaud le regarda faire sans un mot. Puis il hocha la tête, et dit *merci*, et alla chercher le camion.
+Ce matin-là, il était devant le hangar quand Tom revint. Il avait attendu le Swordfish. Il vint droit à lui, et lui dit une seule chose, en français, que Tom ne comprit pas, mais dont il comprit le dernier mot, parce que c'était un nom de ville : *Toulon*. Et Tom leva la main, les doigts écartés, et compta : cinq. Puis il dessina dans l'air, à l'intention d'Arnaud, une cheminée, puis deux, puis trois petits navires effilés. Arnaud le regarda faire sans un mot. Puis il hocha la tête, et dit *merci*, et alla chercher le camion.
 
 Il y fit monter Tom d'un geste, sans lui demander son avis.
 
 ---
 
-Le quai de la Darsena était noir de monde, et la foule n'était pas venue pour voir.
+Le quai de la via Roma était noir de monde, et la foule n'était pas venue pour voir.
 
-Elle attendait. Il y avait là des marins du *Dunkerque*, du *Provence*, de tous les bords d'Oran, et des femmes, des familles venues d'Oran sur les cargos de juillet, qui avaient presque toutes quelqu'un à Toulon ou ailleurs, au nord, dont elles ne savaient plus rien depuis le 1er juillet. Elles se tenaient le long du quai, sous les lampes à arc que la flotte avait tirées d'un câble du *Dunkerque*, serrées les unes contre les autres pour se tenir chaud, et elles regardaient la mer. Personne ne parlait fort. On entendait les pas, les toux, un enfant qui pleurait, et l'eau du port contre les pierres.
+Elle attendait. Il y avait là des marins du *Dunkerque*, de la *Provence*, de tous les bords d'Oran, et des femmes, des familles venues d'Oran sur les cargos de juillet, qui avaient presque toutes quelqu'un à Toulon ou ailleurs, au nord, dont elles ne savaient plus rien depuis le 1er juillet. Elles se tenaient le long du quai, sous les lampes à arc qu'on avait branchées sur la dynamo d'un navire à quai, serrées les unes contre les autres pour se tenir chaud, et elles regardaient la mer. Personne ne parlait fort. On entendait les pas, les toux, un enfant qui pleurait, et l'eau du port contre les pierres.
 
 Les navires de Toulon entrèrent à huit heures et demie, l'un derrière l'autre, avec leurs lampes de paquebot, et la foule ne cria pas. Elle avança, d'un même mouvement, jusqu'au bord du quai, et des marins durent la retenir, les bras écartés.
 
 Tom resta en arrière, contre une pile de caisses. Il n'avait rien à faire là. Il le savait, et il resta. Arnaud s'était avancé au premier rang, et Tom le voyait de dos, immobile, la casquette à la main, sa tête nue un peu inclinée, comme un homme qui écoute.
 
-À côté de lui, un enseigne français en caban noir, très jeune, tenait sous une lampe une liasse de feuilles dactylographiées, les listes que les navires de Toulon avaient passées par radio dans la nuit, et parlait anglais avec un lieutenant-commander de l'état-major : un anglais d'école, propre, appliqué, avec un accent que Tom ne parvint pas à situer et qui lui sembla pourtant familier, comme une voix qu'on aurait entendue dans un autre pays. Le jeune homme lisait des chiffres, des noms de navires, *Algérie, Dupleix*, des nombres de passagers, et l'Anglais les notait. Puis le Français leva les yeux de ses feuilles et regarda Arnaud. Il chercha sur une page, avec le doigt, s'arrêta sur une ligne, et resta un moment sans rien dire. Puis il replia la liasse et alla se placer derrière Arnaud, un peu de côté, sans un mot, pour être à portée, au cas où.
+À côté de lui, un enseigne français en caban noir, très jeune, tenait sous une lampe une liasse de feuilles dactylographiées, les listes que les navires de Toulon avaient passées par radio dans la nuit, et parlait anglais avec un lieutenant-commander de l'état-major : un anglais d'école, propre, appliqué, avec un accent que Tom ne parvint pas à situer et qui lui sembla pourtant familier, comme une voix qu'on aurait entendue dans un autre pays. Le jeune homme lisait des chiffres, des noms de navires, *Algérie, Dupleix*, des nombres de passagers, et l'Anglais les notait. Arnaud alla vers lui et lui dit quelques mots, un nom. Le Français chercha sur une page, avec le doigt, s'arrêta sur une ligne et la lut à mi-voix. Arnaud hocha la tête et retourna au premier rang. Le jeune homme resta un moment sans rien dire. Puis il replia la liasse et alla se placer derrière Arnaud, un peu de côté, pour être à portée, au cas où.
 
 L'*Algérie* accosta à neuf heures et quart. On mit la coupée à terre. Les passagers descendirent.
 
@@ -113,7 +113,7 @@ Arnaud ne déplia pas le mouchoir. Il resta là, au pied de la coupée, les main
 
 Le jeune enseigne était toujours derrière Arnaud. Il avait tout entendu. Tom le vit baisser les yeux, puis se détourner vers la mer, pour ne pas être de trop.
 
-Tom regarda longtemps. Il ne savait pas ce qu'il regardait, ni pourquoi il ne pouvait pas s'en aller. Il pensait à Plymouth. Il pensait à sa mère, au coin de la rue de la Hoe, avec son filet à provisions, et à Billy sur le mur du port, les jambes pendantes. Il pensa que c'était cela, attendre une famille : se tenir au premier rang toute une matinée, la tête nue, pour voir descendre une seule personne, et regarder derrière elle, et qu'il n'y ait plus personne.
+Tom regarda longtemps. Il ne savait pas ce qu'il regardait, ni pourquoi il ne pouvait pas s'en aller. Il pensait à Plymouth. Il pensait à sa mère, au coin de Durnford Street, avec son filet à provisions, et à Billy sur le mur du port, les jambes pendantes. Il pensa que c'était cela, attendre une famille : se tenir au premier rang toute une matinée, la tête nue, pour voir descendre une seule personne, et regarder derrière elle, et qu'il n'y ait plus personne.
 
 Ce fut Pellizzari qui le ramena à Elmas. Arnaud resta en ville avec sa mère. On ne le revit au hangar que le lundi.
 
@@ -133,7 +133,7 @@ Le lundi 26, il alla trouver Arnaud.
 
 Il le trouva dans le hangar, assis sur une caisse, devant le moteur ouvert de son Loire, qui démontait un carburateur pièce par pièce et les alignait sur un chiffon, dans un ordre parfait. Tom s'assit en face de lui, sur une autre caisse. Il montra le Loire. Puis il se montra lui-même. Puis il fit, avec ses deux mains, le geste d'un manche qu'on tire, et l'eau qui s'écarte, et l'appareil qui monte.
 
-Arnaud le regarda faire. Il reposa sa pièce sur le chiffon, à sa place. Il dit quelque chose de court, en français, qui pouvait être n'importe quoi. Puis il haussa les épaules, et il dit, en anglais, avec un accent terrible, les deux seuls mots d'anglais que Tom lui entendit jamais :
+Arnaud attendit la fin. Il reposa sa pièce sur le chiffon, à sa place. Il dit quelque chose de court, en français, qui pouvait être n'importe quoi. Puis il haussa les épaules, et il dit, en anglais, avec un accent terrible, les deux seuls mots d'anglais que Tom lui entendit cet été-là :
 
 — Tomorrow. Interpreter.
 
@@ -141,13 +141,13 @@ Arnaud le regarda faire. Il reposa sa pièce sur le chiffon, à sa place. Il dit
 
 Le lendemain, l'interprète descendit du camion de la base à huit heures, et c'était l'enseigne du quai.
 
-Il se présenta à la rampe, en caban, la casquette à la main. Il dit son nom, *Kerangal, enseigne de vaisseau, contre-torpilleur* Volta, et Tom, en lui serrant la main, sut enfin d'où venait l'accent qu'il n'avait pas su situer le samedi : le jeune homme parlait l'anglais de quelqu'un qui l'avait appris dans le Devon. Il le lui dit. Kerangal sourit pour la première fois.
+Il se présenta à la rampe, en caban, la casquette à la main. Il dit son nom, *Kerangal, enseigne de vaisseau, contre-torpilleur* Volta, et Tom, en lui serrant la main, sut enfin d'où venait l'accent qu'il n'avait pas su situer le samedi. Ce n'était pas celui des écoles : c'était celui des quais et des tramways de chez lui, avec ses voyelles qui traînent. Il le lui dit. Kerangal sourit pour la première fois.
 
 — Plymouth, dit-il. Trois étés, quand j'étais au collège. Chez des amis de mon père, sur la Hoe.
 
 — Sur la Hoe ?
 
-— Une grande maison blanche, avec une grille verte. Au-dessus du Citadel Road. On voyait le Sound de la chambre.
+— Une grande maison blanche, avec une grille verte. Sur Citadel Road. On voyait le Sound de la chambre.
 
 Tom la voyait. Il passait devant chaque jour, à bicyclette, quand il allait en classe, et il ne savait pas qu'un garçon de Brest y dormait l'été. Il avait peut-être joué au cricket avec lui sur la pelouse de la Hoe, un dimanche, sans le savoir. Ils cherchèrent, un moment, en riant, les noms qu'ils avaient en commun, une boutique de bonbons de Union Street, un bateau d'excursion qui allait à Cawsand, un marchand de glaces italien, et ils en trouvèrent plusieurs, et chaque nom les rendait plus contents et plus graves.
 
@@ -213,7 +213,7 @@ Ils se regardèrent. Il manquait quelqu'un qui sût compter.
 
 Gray vint le soir, avec sa règle, son compas et une bouteille de vin sarde que Pellizzari lui avait donnée pour une raison que personne ne connaissait.
 
-Avant la guerre, Gray avait enseigné les mathématiques dans une *grammar school* de Leeds, à des garçons de quatorze ans qui n'aimaient pas les mathématiques, et il en avait gardé une façon de poser les problèmes au tableau, posément, en commençant par les données, qui avait fait de lui le meilleur observateur de la 810 et le plus lent. Il écouta Tom et Jean sans les interrompre. Puis il prit une feuille blanche et il y écrivit trois lignes.
+Avant la guerre, Gray avait enseigné les mathématiques dans un collège de jeunes filles d'Aberdeen, à des élèves de quatorze ans qui ne les aimaient pas, et il en avait gardé une façon de poser les problèmes au tableau, posément, en commençant par les données, qui avait fait de lui le meilleur observateur de la 810 et le plus lent. Il écouta Tom et Jean sans les interrompre. Puis il prit une feuille blanche et il y écrivit trois lignes.
 
 *Cagliari : 10 h 00, heure italienne.*
 *Mers el-Kébir : 9 h 14, heure française.*
@@ -249,7 +249,7 @@ Le cercle tenait entre Chartres et Paris.
 
 Jean se pencha. Il lut les noms qui étaient sous le crayon, à voix basse, en français : *Rambouillet, Chartres, Versailles*. Puis il se redressa, et Tom vit qu'il avait regardé, sans le vouloir, plus à gauche sur la carte, vers la pointe de la Bretagne, et qu'il mesurait des yeux la distance.
 
-— Sept heures moins deux, au temps universel, dit Gray. Le 2 juillet au matin. Douze heures après le ciel rouge.
+— Sept heures moins deux, au temps universel, dit Gray. Le 2 juillet au matin. Onze heures et demie après le ciel rouge.
 
 Personne ne parla. Le sergent regardait la carte sans comprendre, et il comprit pourtant quelque chose, car il se signa.
 
@@ -265,7 +265,7 @@ Il tapota la carte, du bout du crayon, au milieu du petit cercle.
 
 Ils sortirent dans la nuit, Tom et Jean, et descendirent jusqu'à la rampe.
 
-L'étang fumait. La vapeur montait de l'eau en colonnes molles, que l'air froid tordait et défaisait, et les lanternes des hommes de garde y découpaient deux ronds jaunes où l'on voyait passer la brume, comme une fumée de pipe dans la lumière d'une lampe. Les deux Loire 130 étaient tirés sur la rampe, côte à côte, leurs moteurs bâchés, et l'eau dégouttait encore de leurs ailes. Il faisait quatre degrés. Le sergent l'avait lu à voix haute, en descendant, comme chaque soir.
+L'étang fumait. La vapeur montait de l'eau en colonnes molles, que l'air froid tordait et défaisait, et les lanternes des hommes de garde y découpaient deux ronds jaunes où l'on voyait passer la brume, comme une fumée de pipe dans la lumière d'une lampe. Les deux Loire 130 étaient tirés sur la rampe, côte à côte, leurs moteurs bâchés, et l'eau dégouttait encore de leurs ailes. Il faisait quatre degrés. Le sergent l'avait lu à voix haute avant qu'ils descendent, comme chaque soir.
 
 Ils restèrent un moment au bord de l'eau, les mains dans les poches.
 
