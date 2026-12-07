@@ -204,8 +204,8 @@ Vingt-sept chapitres en **quatre parties**, en **alternance des trois points de 
 - L'essence fond. Fin août, Tom demande à Arnaud de lui apprendre le **Loire 130** ; Arnaud, ancien de la HS 1, accepte, peut-être parce qu'il a besoin de s'occuper ; les leçons dureront tout l'automne. On a besoin d'un interprète : c'est **Jean**. **Rencontre de Jean et de Tom**. Toulon, Brest, Plymouth : leurs trois familles, hors d'atteinte. *« Un jour, on ira voir. »*
 - **Le calcul du souffle** [canon roman : B118 option B] : au bureau météorologique d'Elmas, Tom trouve la trace du 2 juillet sur le barographe ; Jean a l'heure du journal du *Volta* (9 h 14), Tom celle de Gibraltar (9 h 16). Gray, l'ancien professeur de mathématiques, fait le calcul : trois heures, trois cercles, un point dans le nord de la France, vers Paris, et une heure, le matin du 2. Il y a donc eu deux choses. *« Un jour, on ira voir »* prend une direction.
 
-**17. Jean — fin août, la Marina** [validé]
-- **L'Inscription générale** : chacun est rattaché à un bord. Jean est détaché à terre pour recenser la Marina et réquisitionner : le grain, mais aussi, dans le froid, les couvertures, le bois, les poêles. Il entre chez les Deiana. Efisia lui fait face. Il leur laisse leur poêle : il cède sur ce qu'il peut, sans le dire.
+**17. Jean — début septembre, la Marina** [validé ; dates ajustées après le chapitre 16 : Jean sert d'interprète aux leçons d'Elmas chaque matin jusqu'au 31 août]
+- **L'Inscription générale** : chacun est rattaché à un bord. Jean est détaché à terre pour recenser la Marina et réquisitionner (à partir du lundi 2 septembre ; il ne monte plus à Elmas que le dimanche, et Arnaud et Tom font la leçon avec les mains et le calepin de Jean) : le grain, mais aussi, dans le froid, les couvertures, le bois, les poêles. Il entre chez les Deiana. Efisia lui fait face. Il leur laisse leur poêle : il cède sur ce qu'il peut, sans le dire.
 - Il voit Tom et elle ensemble. Il se tait.
 
 **18. Efisia — fin août – septembre** [validé]
