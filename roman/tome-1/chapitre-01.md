@@ -13,7 +13,7 @@
 
 À midi, la lumière ne tombait plus du ciel : elle montait de partout à la fois, de la mer, des tôles, de la pierre blanche de la jetée, et l'on ne savait plus où poser les yeux.
 
-L'enseigne de vaisseau Jean de Kerangal avait pris le quart à onze heures quarante-cinq. Il se tenait à l'ombre étroite de l'abri de navigation, sur l'aileron tribord de la passerelle du *Volta*, et il balayait la rade selon la règle apprise à l'École, par secteurs, de droite à gauche, sans s'attarder, en revenant toujours au point de départ. Au point de départ, il y avait le *Dunkerque*.
+L'enseigne de vaisseau Jean de Kerangal avait pris le quart à onze heures quarante-cinq. Il se tenait à l'ombre étroite de l'abri de navigation, sur l'aileron tribord de la passerelle du *Volta*, ce balcon d'acier ouvert sur la mer, et il balayait la rade selon la règle apprise à l'École, par secteurs, de droite à gauche, sans s'attarder, en revenant toujours au point de départ. Au point de départ, il y avait le *Dunkerque*.
 
 Les grands bâtiments étaient amarrés en ligne, l'arrière à la jetée, l'avant tourné vers les montagnes : le *Dunkerque*, puis la *Provence*, puis le *Strasbourg*, puis la *Bretagne*, avec la masse claire du *Commandant Teste* un peu plus loin. Vus de la passerelle d'un contre-torpilleur, ils n'avaient pas l'air de navires. Ils avaient l'air de quartiers d'une ville grise, posés sur l'eau, avec leurs rues de coursives, leurs places de pont, leurs clochers de télémètres. Des tauds de toile tendus sur les plages arrière donnaient un peu d'ombre aux hommes de service. Rien ne bougeait, sinon la fumée légère des cheminées, qui montait droit, sans un souffle pour la coucher, et se perdait dans le blanc.
 

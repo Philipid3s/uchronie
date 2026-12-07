@@ -41,9 +41,9 @@ Il porta lui-même au journal l'heure du débarquement, parce que l'officier de 
 
 Il prit le quart à vingt heures.
 
-La journée n'avait rien apporté. Le commandant était revenu à onze heures de la réunion du *Dunkerque* avec le visage qu'il avait eu en partant : on attendait les ordres de l'Amirauté sur Toulon, on attendait la commission d'armistice italienne, on attendait. Dans l'après-midi, un avion de reconnaissance avait tourné très haut au-dessus de la rade, et l'on s'était disputé au carré pour savoir s'il était anglais ou italien. Personne n'avait pu le dire. Le soir était venu comme la veille, avec la même lumière d'or qui séparait les choses, la même ombre bleue qui les rassemblait, et Jean, sur l'aileron de la passerelle, avait éprouvé ce plaisir un peu coupable qu'on prend aux journées qui se ressemblent.
+La journée n'avait rien apporté. Le commandant était revenu à onze heures de la réunion du *Dunkerque* et avait seulement dit, au carré, en passant : « Rien. » On attendait les ordres de l'Amirauté sur Toulon, on attendait la commission d'armistice italienne, on attendait. Dans l'après-midi, un avion de reconnaissance avait tourné très haut au-dessus de la rade, et l'on s'était disputé au carré pour savoir s'il était anglais ou italien. Personne n'avait pu le dire. Le soir était venu comme la veille, avec la même lumière d'or qui séparait les choses, la même ombre bleue qui les rassemblait, et Jean, sur l'aileron de la passerelle, avait éprouvé ce plaisir un peu coupable qu'on prend aux journées qui se ressemblent.
 
-Peu avant huit heures, le soleil passa derrière le Santon. À vingt heures vingt-cinq, sur les cuirassés, les clairons sonnèrent les couleurs, l'un après l'autre, et l'écho fit le tour de la montagne. Jean salua le pavillon. Au moment où il baissait la main, il sentit sur sa nuque la fraîcheur que la nuit amène, et il pensa que ce serait une nuit agréable, la première depuis longtemps.
+Peu avant huit heures, le soleil passa derrière le Santon. À vingt heures vingt-cinq, sur les cuirassés, les clairons sonnèrent les couleurs, l'un après l'autre, et l'écho fit le tour de la montagne. Jean salua le pavillon. Au moment où il baissait la main, il la posa sur la rambarde, et sentit que le fer avait enfin cessé d'être chaud. Il pensa que ce serait une nuit agréable, la première depuis longtemps.
 
 Il aimait cette heure pour une autre raison encore. Sur un bâtiment au mouillage, le soir, l'officier de quart est le seul homme qui veille pour tous les autres. Deux cents hommes dînaient, jouaient aux cartes, écrivaient, dormaient déjà, et leur repos tenait à lui, à ses yeux, à cette passerelle. Il n'en tirait aucun orgueil. Il y trouvait une sorte de paix : celle d'avoir, dans un monde sans nouvelles, une chose exacte à faire.
 
@@ -65,13 +65,13 @@ Sur la plage arrière du *Strasbourg*, des hommes s'étaient arrêtés, le nez e
 
 Puis il vit que le ciel changeait.
 
-Il était bleu, d'un bleu de soir, et il pâlit, comme si l'on avait remonté derrière lui une lampe ; puis il se teinta, très vite, de rose, puis d'un orange sale, puis d'un rouge épais qui gagna d'un bord à l'autre. Les étoiles filantes s'y noyèrent. Le Santon devint noir sur ce fond, découpé net, comme une montagne en papier. L'eau de la rade, qui avait gardé un peu de bleu, devint rouge à son tour, d'un rouge sans reflet, et les coques grises des cuirassés y prirent une couleur de brique.
+Il était bleu, d'un bleu de soir, et il pâlit, comme si l'on avait remonté derrière lui une lampe ; puis il se teinta, très vite, de rose, puis d'un orange sale, puis d'un rouge épais qui gagna d'un bord à l'autre. Les étoiles filantes s'y noyèrent. Le Santon devint noir sur ce fond, découpé net, comme une montagne en papier. La mer, qui gardait encore un peu de bleu, le perdit à son tour, et les coques grises des cuirassés y prirent une couleur de brique.
 
 Et Jean sentit la chaleur sur le dos de ses mains.
 
 C'était une chaleur qui n'avait rien à voir avec celle du jour. Elle ne venait pas des tôles. Elle tombait d'en haut, droite, sèche, comme celle d'un projecteur qu'on aurait braqué sur lui à bout portant, et elle grandissait. En quelques secondes, ses mains, posées sur la rambarde, lui firent mal. Il les retira. La rambarde elle-même, qui était à peine tiède un instant plus tôt, chauffait.
 
-Il ne réfléchit pas. Ou plutôt, plus tard, quand il essaya de se rappeler ce qu'il avait pensé à cet instant, il ne retrouva qu'une phrase du manuel des officiers de quart, apprise trois ans plus tôt et qui n'avait jamais servi : *en cas d'attaque aérienne ou de danger imminent, l'officier de quart fait battre le branle-bas de combat sans attendre l'ordre du commandant, et rend compte.* Il ne savait pas si c'était une attaque. Il ne savait pas ce que c'était. Il savait que c'était un danger, et qu'il était imminent.
+Il ne réfléchit pas. De cet instant, il ne garda qu'une phrase du manuel des officiers de quart, apprise à l'École et qui n'avait jamais servi : *en cas d'attaque aérienne ou de danger imminent, l'officier de quart fait battre le branle-bas de combat sans attendre l'ordre du commandant, et rend compte.* Il ne savait pas si c'était une attaque. Il ne savait pas ce que c'était. Il savait que c'était un danger, et qu'il était imminent.
 
 — Branle-bas de combat, dit-il. Le Bihan, la sonnerie.
 
@@ -95,8 +95,6 @@ Jacquinet regarda par les vitres de la timonerie, une seconde, pas plus.
 
 Jean n'avait pas remarqué qu'il était resté sur le seuil de la porte, à moitié dehors. Il recula dans la timonerie. Le Bihan fit coulisser la porte d'acier derrière lui.
 
-Alors le bruit commença.
-
 D'abord, il crut à de la pluie. Un crépitement léger, sur le toit de la timonerie, sur les tôles du pont, sur les vitres, comme une averse d'été sur un toit de zinc. Mais il n'y avait pas de nuages. Le crépitement grossit, devint régulier, serré, un grésillement qui couvrait tout, et Jean, collé à la vitre avant, vit tomber sur la plage avant, devant la tourelle 1, une grêle très fine qui rebondissait sur la tôle et roulait dans les dalots. Des grains, petits comme des têtes d'épingle, qui brillaient d'une lueur orange quand ils touchaient le pont et s'éteignaient en roulant. Il y en avait des millions. Ils tintaient contre les vitres avec un bruit de sable qu'on jette, et Jean recula sans le vouloir quand une poignée vint frapper la glace à la hauteur de son visage.
 
 — Du verre, dit le commandant derrière lui. On dirait du verre.
@@ -117,13 +115,13 @@ Le second l'ignorait. On n'avait pas encore compté.
 
 Jean pensa à la vedette.
 
-Elle avait quitté le quai vers vingt heures et demie pour rentrer à bord, avec ses trois hommes d'équipage et un patron, un vieux second-maître de Paimpol qui l'avait conduite tout l'hiver dans la rade de Brest, par tous les temps. Elle était dans la rade quand le ciel avait rougi. Il la chercha par les vitres et ne la vit pas. Il vit l'eau rouge, les cuirassés couleur de brique, une embarcation, plus loin, qui flottait sans personne à bord, peut-être un canot de la *Provence*, et, contre la coque du *Mogador*, de petites têtes noires qui sortaient de l'eau, respiraient, et replongeaient.
+Elle avait quitté le quai vers vingt heures et demie pour rentrer à bord, avec ses trois hommes d'équipage et un patron, un vieux second-maître de Paimpol qui l'avait conduite tout l'hiver dans la rade de Brest, par tous les temps. Elle était à mi-chemin quand le ciel avait rougi. Il la chercha par les vitres et ne la vit pas. Il vit l'eau rouge, les cuirassés couleur de brique, une embarcation, plus loin, qui flottait sans personne à bord, peut-être un canot de la *Provence*, et, contre la coque du *Mogador*, de petites têtes noires qui sortaient de l'eau, respiraient, et replongeaient.
 
 — Ils se sont mis à l'eau, dit-il. Commandant, il y a des hommes à l'eau, le long du *Mogador*. Ils plongent.
 
 Jacquinet vint voir. Les têtes sortaient, disparaissaient, ressortaient.
 
-— Ils ont raison, dit-il. La mer ne brûle pas.
+— Ils ont raison, dit-il. Sous l'eau, ils sont à l'abri.
 
 Il ne dit pas ce qu'ils pensaient tous les deux : qu'il fallait savoir nager, et tenir. Que le ciel resterait rouge on ne savait combien de temps. Que l'on ne pouvait rien pour eux.
 
@@ -131,7 +129,7 @@ Puis il retourna au téléphone et reprit ses ordres, de la même voix égale.
 
 ---
 
-Il n'y avait plus de couchant, plus de soir, plus d'heure. Il n'y avait que cette lumière rouge, partout égale, qui ne venait de nulle part et ne faisait pas d'ombre, et dans laquelle les choses perdaient leur relief : les tourelles, les mâts, les canots sur leurs portemanteaux semblaient découpés dans une même tôle et collés sur un fond peint. Jean se força à reprendre la rade secteur par secteur, comme on le lui avait appris : droite, gauche, point de départ. Il n'y avait pas de point de départ. Le *Dunkerque* était un bloc noir sur une eau rouge, sans un homme à son bord, sans un feu.
+Il n'y avait plus de couchant, plus de soir, plus d'heure. Il n'y avait que cette lumière rouge, partout égale, qui ne venait de nulle part et ne faisait pas d'ombre, et dans laquelle les choses perdaient leur relief : les tourelles, les mâts, les canots sur leurs portemanteaux semblaient découpés dans une même tôle et collés sur un fond peint. Jean se força à reprendre la rade secteur par secteur, comme on le lui avait appris : droite, gauche, point de départ. Il n'y avait pas de point de départ. Le *Dunkerque* était un bloc noir sur une eau rouge, ses ponts vides, ses hublots fermés, sans un feu.
 
 À terre, la montagne brûlait.
 
@@ -147,9 +145,9 @@ Jean regarda Oran jusqu'à ce que ses yeux lui fassent mal. Il ne pria pas. Il a
 
 ---
 
-Vers vingt et une heures vingt, le rouge se mit à pâlir.
+Vers vingt et une heures vingt, le ciel commença de se ternir.
 
-Ce fut aussi lent que l'avait été la montée, et il crut d'abord que ses yeux s'habituaient. Puis il vit que le crépitement s'espaçait sur le toit de la timonerie, que les grains ne rebondissaient plus sur la plage avant mais tombaient un à un, que le ciel passait du rouge au brun, comme une braise qui se couvre. La chaleur ne baissa pas tout de suite dans les tôles : les tôles la gardaient. Mais sur sa joue, contre la vitre, Jean sentit qu'elle ne venait plus d'en haut.
+Cela vint lentement, autrement que la montée, et il crut d'abord que ses yeux s'habituaient. Puis il vit que le crépitement s'espaçait sur le toit de la timonerie, que les grains ne rebondissaient plus sur la plage avant mais tombaient un à un, que le ciel passait du rouge au brun, comme une braise qui se couvre. La chaleur ne baissa pas tout de suite dans les tôles : les tôles la gardaient. Mais sur sa joue, contre la vitre, Jean sentit qu'elle ne venait plus d'en haut.
 
 À vingt et une heures vingt-quatre, le commandant décrocha le téléphone.
 
@@ -167,17 +165,15 @@ La vedette ne revint pas. On apprit que le *Mogador* avait tiré de l'eau, avec 
 
 ---
 
-Le reste de la nuit fut une longue besogne.
-
-Jean la vécut comme il avait vécu ses quarts les plus durs, l'automne dernier, dans l'Atlantique Nord, dans la brume et le noir, une heure après l'autre, un geste après l'autre, sans regarder plus loin que la tâche suivante. Faire relever le pont par secteurs. Faire jeter à la mer les tauds brûlés. Faire balayer en tas, contre les rambardes, avec des balais de chiendent qui s'usaient en une heure, les grains de verre qui roulaient sous les pieds et faisaient tomber les hommes. Vérifier les sabords. Vérifier les tourelles : la peinture y avait brûlé par grandes plaques, et la tôle, en dessous, était bleue. Faire monter de l'eau aux hommes des chaufferies, qui sortaient l'un après l'autre sur le pont pour respirer, livides, et s'asseyaient sur la tôle mouillée, la tête entre les genoux. Tenir le journal. Il y porta les heures, les ordres, les faits, de son écriture d'élève, lente, appliquée. Il n'y porta pas ce qu'il voyait. Il n'y avait pas de mots pour cela dans un journal de bord.
+Jean vécut le reste de la nuit comme il avait vécu ses quarts les plus durs, l'automne dernier, dans l'Atlantique Nord, dans la brume et le noir, une heure après l'autre, un geste après l'autre, sans regarder plus loin que la tâche suivante. Faire relever le pont par secteurs. Faire jeter à la mer les tauds brûlés. Faire balayer les grains de verre qui roulaient sous les pieds et faisaient tomber les hommes. On les poussait en tas contre les rambardes, avec des balais de chiendent qui s'usaient en une heure. Vérifier les sabords. Vérifier les tourelles : la peinture y avait brûlé par grandes plaques, et la tôle, en dessous, était bleue. Faire monter de l'eau aux hommes des chaufferies, qui sortaient l'un après l'autre sur le pont pour respirer, livides, et s'asseyaient sur la tôle mouillée, la tête entre les genoux. Tenir le journal. Il y porta les heures, les ordres, les faits, de son écriture d'élève, lente, appliquée. Il n'y porta pas les hommes qui marchaient vers l'infirmerie sans crier. Il n'y avait pas de colonne pour cela dans un journal de bord.
 
 Il découvrit que la tâche protège. Tant qu'il restait un pont à relever, un sabord à vérifier, un homme à faire boire, il n'y avait pas de place pour le reste ; et le reste attendait, patient, au bord de chaque geste.
 
-À l'intérieur du bâtiment, on avait allumé les fanaux de combat, et les coursives baignaient dans une lumière bleue de veilleuse qui donnait aux hommes des visages de noyés. Dehors, il n'y avait plus que la lueur des incendies. Le ciel était resté d'un brun sourd, sans étoiles, sans lune, avec, très haut, quelque chose qui luisait encore faiblement. Sur ce fond, le Santon brûlait, et le Murdjadjo, et la côte jusqu'au cap Falcon. Oran brûlait. Les feux se reflétaient dans la rade, et la rade, qui était noire, était pleine de feux. Sur la plage arrière du *Strasbourg*, un hydravion resté sur sa catapulte avait flambé d'un coup ; il n'en restait qu'une carcasse rougeoyante, que des hommes arrosaient. On ne voyait aucune autre lumière : pas un feu de mouillage, pas un hublot.
+À l'intérieur du bâtiment, on avait allumé les fanaux de combat, et les coursives baignaient dans une lumière bleue de veilleuse qui donnait aux hommes des visages de noyés. Dehors, il n'y avait plus que la lueur des incendies. Le ciel était resté d'un brun sourd, sans étoiles, sans lune, avec, très haut, quelque chose qui luisait encore faiblement. Sur ce fond brûlaient le Santon, le Murdjadjo, toute la côte jusqu'au cap Falcon. Oran brûlait. La rade, toute noire, était pleine de leurs reflets. Sur la plage arrière du *Strasbourg*, un hydravion resté sur sa catapulte avait flambé d'un coup ; il n'en restait qu'une carcasse rougeoyante, que des hommes arrosaient. On ne voyait aucune autre lumière : pas un feu de mouillage, pas un hublot.
 
 À minuit, Jean était sur la coupée.
 
-Il n'aurait pas su dire pourquoi il y était allé. Il n'attendait plus la vedette, et le commandant avait interdit qu'on mît à l'eau une autre embarcation avant le jour : la route de la corniche était en feu, le quai de Mers el-Kébir aussi, et il n'y avait rien à aller chercher dans la nuit qu'on pût ramener. Mais l'ordre était qu'on fût à bord à minuit, et il était minuit. Il resta là, la main sur la rambarde, à regarder l'eau noire et pleine de feux, en direction du quai qu'on ne voyait pas.
+Il n'aurait pas su dire pourquoi il y était allé. Il n'attendait plus la vedette, et le commandant avait interdit qu'on mît à l'eau une autre embarcation avant le jour : la route de la corniche était en feu, le quai de Mers el-Kébir aussi, et ce qu'on serait allé chercher dans cette nuit-là, on ne l'aurait pas ramené. Mais l'ordre était qu'on fût à bord à minuit, et il était minuit. Il resta là, la main sur la rambarde, tourné vers le quai qu'on ne voyait pas.
 
 Au-dessous de lui, il entendit le bruit léger de la mer contre la coque. Il se souvint de la phosphorescence de la veille, qui s'allumait et s'éteignait comme une respiration. Il n'y en avait pas ce soir. Ou il y en avait, et la lumière des incendies la couvrait.
 
@@ -187,11 +183,11 @@ Au-dessous de lui, il entendit le bruit léger de la mer contre la coque. Il se 
 
 Le jour se leva mal.
 
-Il n'y eut pas d'aube, au sens où Jean l'entendait, cette ligne pâle qui monte de l'est et sépare la mer du ciel. Il y eut, vers cinq heures, une clarté diffuse, qui ne venait d'aucun côté, d'abord grise, puis jaune, puis d'une couleur de cuivre terni. Elle monta très lentement. Elle n'apporta pas le soleil. À sept heures, on ne savait pas encore où il était : quelque part derrière Oran, derrière cette couche uniforme, cuivrée, qui avait remplacé le ciel et qui ne ressemblait à aucun nuage, car elle n'avait ni forme, ni épaisseur, ni bords. La lumière qui en tombait n'avait pas de direction. Elle posait sur toute chose un même voile jaune, sale, qui rendait les visages malades et les tôles malades.
+Il n'y eut pas d'aube, au sens où Jean l'entendait, cette ligne pâle qui monte de l'est et sépare la mer du ciel. Il y eut, vers cinq heures, une clarté diffuse, qui ne venait d'aucun côté, d'abord grise, puis jaune, puis d'une couleur de cuivre terni. Elle monta très lentement. Elle n'apporta pas le soleil. À sept heures, on ne savait pas encore où il était : quelque part derrière Oran, derrière cette couche uniforme, sans couleur franche, qui avait remplacé le ciel et qui ne ressemblait à aucun nuage, car elle n'avait ni forme, ni épaisseur, ni bords. La lumière qui en tombait n'avait pas de direction. Elle posait sur toute chose un même voile jaune, sale, qui donnait aux visages et aux tôles la même couleur de malade.
 
 Avec le jour, on vit ce que la nuit avait caché.
 
-La montagne était noire. Le Santon, le Murdjadjo, les collines jusqu'au cap Falcon, tout ce qui avait été brun de vieux cuir et vert de pinède n'était plus qu'une même pente de charbon d'où montaient encore des fumées. Sur la crête, quelques arbres brûlaient toujours, isolés, comme des cierges. Le fort espagnol, au bout de la pointe, était intact et noirci. Sur la jetée, il y avait des formes couchées, qu'on ne regardait pas. Et de l'autre côté de la baie, Oran fumait. On ne voyait pas de flammes, maintenant, mais une fumée grise et lourde qui montait de toute la ville, s'étalait sous le ciel de cuivre et redescendait sur la mer. La chapelle de Santa Cruz était toujours sur son rocher. Jean la chercha et la trouva, toute petite, noire sur la fumée, et il en éprouva un soulagement absurde, comme si elle avait été une personne.
+La montagne était noire. Le Santon, le Murdjadjo, les collines jusqu'au cap Falcon, tout ce qui avait été brun de vieux cuir et vert de pinède n'était plus qu'une même pente de charbon d'où montaient encore des fumées. Sur la crête, quelques arbres brûlaient toujours, isolés, comme des cierges. Le fort espagnol, au bout de la pointe, était intact et noirci. Sur la jetée, il y avait des formes couchées, qu'on ne regardait pas. Et de l'autre côté de la baie, Oran fumait. On ne voyait pas de flammes, maintenant, mais une fumée grise et lourde qui montait de toute la ville, s'étalait sous ce ciel bas et redescendait sur la mer. La chapelle de Santa Cruz était toujours sur son rocher. Jean la chercha et la trouva, toute petite, noire sur la fumée, et il en éprouva un soulagement absurde, comme si elle avait été une personne.
 
 Les cuirassés étaient à leur place, tous, en ligne, l'arrière à la jetée. Leur peinture avait brûlé par plaques, leurs tauds avaient disparu, et ils avaient l'air, dans cette lumière, de navires très anciens, revenus d'un long voyage. Des hommes y lavaient les ponts. On entendait, d'un bâtiment à l'autre, le chuintement des lances et le grattement des balais, et c'étaient presque les bruits d'un matin ordinaire.
 
@@ -201,9 +197,9 @@ Il tombait, très doucement, une poussière fine et grise, qui se posait sur les
 
 À neuf heures, la vedette du *Mogador* ramena du quai onze hommes du *Volta*.
 
-C'étaient des permissionnaires qui n'avaient pas pris le car d'Oran. Ils étaient restés au village de Mers el-Kébir, dans un café du port, et quand le ciel avait rougi, le patron les avait fait descendre dans sa cave, avec sa famille et des pêcheurs, une trentaine de personnes dans le noir, au milieu des tonneaux. Ils y étaient restés jusqu'au jour. Ils avaient le visage gris de fumée et les yeux rouges, et deux d'entre eux étaient brûlés aux mains, pour avoir voulu rentrer une femme restée dans la rue. Ils ne parlaient presque pas.
+C'étaient des permissionnaires qui n'avaient pas pris le car d'Oran. Ils étaient restés au village de Mers el-Kébir, dans un café du port, et quand le ciel avait rougi, le patron les avait fait descendre dans sa cave, avec sa famille et des pêcheurs, une trentaine de personnes dans le noir, au milieu des tonneaux, jusqu'au jour. Ils avaient le visage gris de fumée et les yeux rouges, et deux d'entre eux étaient brûlés aux mains, pour avoir voulu rentrer une femme restée dans la rue. Ils ne parlaient presque pas.
 
-Jean descendit les attendre à la coupée. Il connaissait le plus âgé, un second-maître canonnier du Guilvinec, qui servait la tourelle 2.
+Jean descendit les attendre à la coupée. Il connaissait le plus âgé, un second-maître canonnier du Guilvinec, Le Floc'h, qui servait la tourelle 2.
 
 — L'enseigne Garrec ? demanda Jean.
 
@@ -223,13 +219,13 @@ Jean le remercia. Il ne sut jamais de quoi.
 
 Les vitres de la timonerie se mirent à vibrer.
 
-Ce ne fut pas un choc. Ce fut un frémissement, d'abord léger, puis plus fort, un tremblement long et sourd qui passa dans les vitres, dans les montants, dans la tôle sous leurs pieds, comme le passage d'un très grand navire, très loin, dont on ne verrait que la houle. Les règles de navigation glissèrent sur la table à cartes. Le commandant posa la main à plat sur la carte, pour la tenir. Cela dura une minute, peut-être un peu plus. Il n'y eut aucun bruit, aucune lueur, rien. Le ciel de cuivre ne bougea pas.
+Ce ne fut pas un choc. Ce fut un frémissement, d'abord léger, puis plus fort, un tremblement long et sourd qui passa dans les carreaux, dans les montants, dans la tôle sous leurs pieds, comme le passage d'un très grand navire, très loin, dont on ne verrait que la houle. Les règles de navigation glissèrent sur la table à cartes. Le commandant posa la main à plat sur la carte, pour la tenir. Cela dura une minute, peut-être un peu plus. Il n'y eut aucun bruit, aucune lueur. Au-dehors, rien n'avait changé.
 
 Puis les vitres se turent, et il ne resta que le chuintement des lances sur le pont.
 
 — Qu'est-ce que c'était ? demanda le second.
 
-Personne ne répondit. Le commandant regardait par la vitre avant, vers le nord, vers la mer, vers la France, qu'on ne voyait pas. Il garda la main sur la carte longtemps après que tout eut cessé.
+Personne ne répondit. Le commandant regardait par la vitre avant, vers le nord, vers la mer, vers la France, très loin derrière l'horizon de fumée. Il garda la main sur la carte longtemps après que tout eut cessé.
 
 — C'est venu de loin, dit-il enfin. De très loin.
 
@@ -249,7 +245,7 @@ Treize tués à bord. Vingt et un brûlés, dont six gravement. Deux hommes de l
 
 On ne dit pas « morts » pour ceux-là. On dit « disparus ». Le commandant le voulut ainsi, et personne ne le contredit, et Jean lui en fut reconnaissant, sans savoir si c'était de la prudence ou de la pitié.
 
-Après l'appel, le commandant le fit venir dans sa chambre. La photographie de femme, dans son cadre de cuir, avait glissé sur le bureau quand les vitres avaient tremblé, et il la redressa avant de parler.
+Après l'appel, le commandant le fit venir dans sa chambre. La photographie de femme, dans son cadre de cuir, avait glissé sur le bureau à neuf heures quatorze, et il la redressa avant de parler.
 
 — Vous avez fait battre le branle-bas à vingt heures quarante et une, dit-il. Sans m'attendre.
 
@@ -271,13 +267,13 @@ Jacquinet hocha la tête. Il ne dit pas qu'il était désolé. Il ne dit rien. I
 
 ---
 
-Il retourna dans sa chambre. Rousseau dormait sur sa couchette, tout habillé, ses chaussures aux pieds, une main sur les yeux. Jean ne fit pas de bruit. Il ouvrit le tiroir de la table, par habitude, et y trouva ce qu'il y avait rangé l'avant-veille : son livre de prières, ses tables de logarithmes. Rien d'autre. L'enveloppe n'y était plus, bien sûr, et il resta pourtant un long moment devant le tiroir ouvert, comme devant une place vide à table.
+Il retourna dans sa chambre. Rousseau dormait sur sa couchette, tout habillé, ses chaussures aux pieds, une main sur les yeux. Jean ne fit pas de bruit. Il ouvrit le tiroir de la table, par habitude, et y trouva ce qu'il y avait rangé le dimanche soir : son livre de prières, ses tables de logarithmes. Rien d'autre. L'enveloppe n'y était plus, bien sûr, et il resta pourtant un long moment devant le tiroir ouvert, comme devant une place vide à table.
 
 Il pensa qu'à l'heure qu'il était, sa lettre était quelque part dans la fumée, avec ses mots maladroits et vrais, avec la plaisanterie sur la chaleur qu'on mettrait en bouteille pour l'hiver, avec la phrase du bas de la page sur la lumière d'or, et qu'elle n'arriverait jamais à Brest, ni nulle part. Et il pensa, pour la première fois, sans savoir pourquoi cette idée lui venait, que Brest, peut-être, avait vu le même ciel.
 
 Il referma le tiroir.
 
-Au plafond, aucun reflet ne dansait plus : l'eau de la rade était trop terne pour en renvoyer par le hublot. La lumière de cuivre entrait dans la chambre, égale, sans ombre, et posait sur toute chose ce même voile jaune : une lumière de fin d'après-midi en plein midi, comme si le jour, à peine levé, se préparait déjà à finir.
+Au plafond, aucun reflet ne dansait plus : l'eau de la rade était trop terne pour en renvoyer par le hublot. La lumière de cuivre entrait dans la chambre, égale, sans ombre, et posait sur toute chose son voile jaune : une lumière de fin d'après-midi en plein midi, comme si le jour, à peine levé, se préparait déjà à finir.
 
 Là-haut, sur la passerelle, il y avait une rade à surveiller, des hommes qui dormaient, un journal à tenir. C'était peu de chose. C'était ce qui restait, et pour cette heure-ci, cela suffisait.
 
